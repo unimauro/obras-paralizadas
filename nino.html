@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El Niño y las obras paralizadas — Obras Paralizadas</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="canonical" href="https://unimauro.github.io/obras-paralizadas/nino.html">
+<meta name="description" content="Las obras de la Reconstrucción tras El Niño Costero 2017, de protección contra inundaciones y las paralizadas por eventos climáticos: cuántas están detenidas, dónde y por qué (Contraloría, corte 30/09/2026).">
+<script>(function(){try{var t=localStorage.getItem('op_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="El Niño y las obras paralizadas: la reconstrucción y la prevención que siguen detenidas">
+<meta property="og:description" content="189 obras de la Reconstrucción con Cambios siguen paralizadas, entre ellas 11 defensas contra inundaciones del convenio Gobierno a Gobierno. Mapa, causas y lista completa.">
+<meta property="og:image" content="https://unimauro.github.io/obras-paralizadas/assets/og.png">
+<meta property="og:url" content="https://unimauro.github.io/obras-paralizadas/nino.html">
+<meta property="og:locale" content="es_PE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/nino.css">
+</head>
+<body>
+<!-- shell:head -->
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="tape"></div>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="index.html">Obras <b>Paralizadas</b></a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">☰</button>
+  <nav class="nav" id="mainNav" aria-label="Secciones"><a class="nav-top" href="index.html">Panorama</a><details class="nav-group active"><summary>Explorar</summary><div class="nav-menu"><a href="nino.html" aria-current="page">El Niño y las obras</a><a href="explorador.html">Buscar una obra</a></div></details><details class="nav-group"><summary>Análisis</summary><div class="nav-menu"><a href="contratistas.html">Contratistas</a><a href="costo.html">Costo de oportunidad</a><a href="control.html">Control de la Contraloría</a></div></details><details class="nav-group"><summary>Contexto</summary><div class="nav-menu"><a href="informe.html">Lo que dice la Contraloría</a><a href="propuestas.html">Qué hacer</a><a href="metodologia.html">Metodología</a></div></details><a class="nav-top nav-apoya" href="#apoya">♥ Apoyar</a></nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">◐</button>
+</div></header>
+<!-- /shell:head -->
+<div id="main" tabindex="-1"></div>
+
+<section class="hero-n"><div class="wrap">
+  <div class="eyebrow">El Niño · prevención y reconstrucción</div>
+  <h1>Las obras contra El Niño también están paralizadas</h1>
+  <p class="lead">Después de El Niño Costero de 2017 el Estado lanzó la <b>Reconstrucción con Cambios</b>, y luego contrató obras de <b>protección contra inundaciones</b>. Al 30 de setiembre de 2026, la Contraloría reporta paralizadas <b id="k-total">—</b> obras vinculadas a El Niño y a las lluvias.</p>
+  <div class="card resumen30">
+    <h2 class="h30">En 30 segundos</h2>
+    <div class="grid g4" id="kpis"></div>
+  </div>
+  <nav class="chips" aria-label="Secciones de esta página">
+    <a href="#rcc">Reconstrucción</a><a href="#g2g">Gobierno a Gobierno</a><a href="#mapa">Mapa</a><a href="#proteccion">Protección</a><a href="#clima">Paradas por el clima</a><a href="#costa">Costa norte</a><a href="#lista">Lista completa</a><a href="#notas">Cómo se hizo</a>
+  </nav>
+</div></section>
+
+<section id="rcc"><div class="wrap">
+  <div class="eyebrow">1 · Reconstrucción con Cambios</div>
+  <h2>La reconstrucción después de 2017 sigue con obras detenidas</h2>
+  <p class="lead" id="rcc-lead"></p>
+  <div class="grid g2">
+    <div class="card"><h3>¿Dónde?</h3><div id="chRccDep" class="chart" role="img" aria-label="Obras de Reconstrucción con Cambios paralizadas por departamento"></div><p class="note">Barras: nº de obras. Etiqueta: costo de las obras según expediente técnico.</p></div>
+    <div class="card"><h3>¿Por qué se pararon?</h3><div id="chRccCausal" class="chart" role="img" aria-label="Causales de paralización de las obras de Reconstrucción con Cambios"></div></div>
+    <div class="card"><h3>¿Cuándo empezaron?</h3><div id="chRccAnio" class="chart" role="img" aria-label="Año de inicio de las obras de Reconstrucción con Cambios paralizadas"></div><p class="note">Año de inicio de la obra. El anexo no trae la fecha de paralización.</p></div>
+    <div class="card"><h3>¿Cuánto avanzaron?</h3><div id="chRccAvance" class="chart" role="img" aria-label="Avance físico de las obras de Reconstrucción con Cambios paralizadas"></div></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>¿Quién las ejecuta?</h3><div id="chRccEnt" class="chart" role="img" aria-label="Entidades con más obras de reconstrucción paralizadas"></div></div>
+</div></section>
+
+<section id="g2g" class="alt"><div class="wrap">
+  <div class="eyebrow">2 · Gobierno a Gobierno</div>
+  <h2>Casi todas las obras Gobierno a Gobierno paralizadas son defensas contra inundaciones</h2>
+  <p class="lead" id="g2g-lead"></p>
+  <div class="card table-scroll"><table class="data" id="tG2g"><thead><tr><th>Obra</th><th>Dep.</th><th>Avance</th><th class="num">Expediente (S/ M)</th><th>Causal</th></tr></thead><tbody></tbody></table></div>
+  <p class="note">Ejecutadas por la Autoridad Nacional de Infraestructura (ANIN) en el marco del acuerdo Gobierno a Gobierno con el Reino Unido para soluciones integrales contra inundaciones. Varias filas comparten código de inversión (CUI) y costo de expediente: en los totales de esta página ese costo se cuenta una sola vez.</p>
+</div></section>
+
+<section id="mapa"><div class="wrap">
+  <div class="eyebrow">3 · Mapa</div>
+  <h2>¿Dónde se concentran?</h2>
+  <div class="seg" role="group" aria-label="Qué mostrar en el mapa" id="segMapa">
+    <button data-v="todas" aria-pressed="true">Todas las vinculadas</button><button data-v="rcc" aria-pressed="false">Reconstrucción</button><button data-v="proteccion" aria-pressed="false">Protección</button><button data-v="climaticos" aria-pressed="false">Paradas por el clima</button>
+  </div>
+  <div class="card"><div id="chMapa" class="chart tall" role="img" aria-label="Mapa del Perú con obras paralizadas vinculadas a El Niño por departamento"></div>
+  <details><summary class="note">Ver como tabla</summary><div class="table-scroll"><table class="data" id="tMapa"><thead><tr><th>Departamento</th><th class="num">Obras</th><th class="num">Expediente (S/ M)</th></tr></thead><tbody></tbody></table></div></details></div>
+</div></section>
+
+<section id="proteccion" class="alt"><div class="wrap">
+  <div class="eyebrow">4 · Prevención</div>
+  <h2>Defensas ribereñas, drenaje pluvial y protección contra inundaciones</h2>
+  <p class="lead" id="prot-lead"></p>
+  <div class="grid g2">
+    <div class="card"><h3>Por departamento</h3><div id="chProtDep" class="chart" role="img" aria-label="Obras de protección contra inundaciones paralizadas por departamento"></div></div>
+    <div class="card"><h3>Por causal</h3><div id="chProtCausal" class="chart" role="img" aria-label="Causales de paralización de las obras de protección"></div></div>
+  </div>
+</div></section>
+
+<section id="clima"><div class="wrap">
+  <div class="eyebrow">5 · Paradas por el clima</div>
+  <h2>Obras que el propio clima detuvo</h2>
+  <p class="lead" id="clima-lead"></p>
+  <div class="grid g2">
+    <div class="card"><h3>Por departamento</h3><div id="chClimaDep" class="chart" role="img" aria-label="Obras paralizadas por eventos climáticos por departamento"></div></div>
+    <div class="card"><h3>Por tipo de obra</h3><div id="chClimaTipo" class="chart" role="img" aria-label="Obras paralizadas por eventos climáticos por tipo"></div></div>
+  </div>
+</div></section>
+
+<section id="costa" class="alt"><div class="wrap">
+  <div class="eyebrow">6 · Costa norte</div>
+  <h2>Lo que está detenido donde El Niño golpea más fuerte</h2>
+  <p class="lead" id="costa-lead"></p>
+  <div class="card"><div id="chCosta" class="chart tall" role="img" aria-label="Todas las obras paralizadas en la costa norte por tipo de servicio"></div>
+  <p class="note">Todas las obras paralizadas (no solo las vinculadas a El Niño) en Tumbes, Piura, Lambayeque, La Libertad y Áncash. Es una aproximación por departamento: no todo el departamento es costa.</p></div>
+</div></section>
+
+<section id="lista"><div class="wrap">
+  <div class="eyebrow">7 · Lista completa</div>
+  <h2>Busca las obras de tu zona</h2>
+  <div class="filtros">
+    <label>Buscar <input id="q" type="search" placeholder="Obra, entidad, distrito…"></label>
+    <label>Grupo <select id="fGrupo"><option value="">Todos</option><option value="rcc">Reconstrucción con Cambios</option><option value="proteccion">Protección contra inundaciones</option><option value="climaticos">Paradas por eventos climáticos</option></select></label>
+    <label>Departamento <select id="fDep"><option value="">Todos</option></select></label>
+  </div>
+  <p class="note" id="cuenta" role="status" aria-live="polite"></p>
+  <div id="lista-out" class="lista"></div>
+  <div class="pager" id="pager"></div>
+</div></section>
+
+<section id="notas" class="alt"><div class="wrap">
+  <h2>Cómo se hizo</h2>
+  <ul class="metodo">
+    <li><b>Reconstrucción con Cambios:</b> obras cuyo campo «evento» del Anexo 01 de la Contraloría dice «Reconstrucción con Cambios», el programa creado tras El Niño Costero de 2017. Es el marcador oficial.<sup class="fn"><a href="#r1">1</a></sup></li>
+    <li><b>Protección contra inundaciones:</b> clasificación propia por palabras del nombre de la obra (defensa ribereña, encauzamiento, drenaje pluvial, protección contra inundaciones, huaicos) o tipo de obra «Defensa Ribereña»/«Drenaje»; se revisó la lista y se excluyeron falsos positivos (cosecha de agua de lluvia, pararrayos). Incluye obras de la sierra y la selva: no todas responden a El Niño.</li>
+    <li><b>Paradas por el clima:</b> causal de paralización «Eventos climáticos» reportada por las entidades.</li>
+    <li>Los grupos se superponen; el total cuenta cada obra una vez. Los montos son el <b>costo de la obra según expediente técnico</b>; cuando varias filas comparten código de inversión y el mismo costo, se cuenta una vez. El «costo actualizado» del anexo es el de la inversión completa y aquí se informa solo como referencia (ver <a href="metodologia.html">Metodología</a>).</li>
+    <li>Paralizada no significa corrupta. Esta página no evalúa el riesgo climático actual; para escenarios de El Niño, ver el <a href="https://unimauro.github.io/nino-2046/" target="_blank" rel="noopener">Observatorio El Niño 2046</a>.</li>
+  </ul>
+  <ol class="refs">
+    <li id="r1">Contraloría General de la República, <a href="https://www.gob.pe/institucion/contraloria/informes-publicaciones/8855208" target="_blank" rel="noopener">Informe de obras paralizadas en el territorio nacional a setiembre de 2026</a>, Anexo 01 (corte 30/09/2026).</li>
+    <li id="r2">Autoridad Nacional de Infraestructura (ANIN), <a href="https://www.gob.pe/anin" target="_blank" rel="noopener">gob.pe/anin</a>.</li>
+  </ol>
+  <p class="note">Datos: <a href="data/nino.json">data/nino.json</a> · Código: <code>etl/build_nino.py</code>.</p>
+</div></section>
+
+<!-- shell:foot -->
+<section class="apoya" id="apoya" aria-labelledby="apoya-t"><div class="wrap">
+  <div class="apoya-txt">
+    <h2 id="apoya-t">¿Te sirvió? Apoya este observatorio</h2>
+    <p>Proyecto ciudadano, abierto y sin fines de lucro. Tu aporte cubre datos, hosting y el tiempo para mantenerlo actualizado con cada nuevo informe de la Contraloría.</p>
+  </div>
+  <div class="apoya-btns">
+    <button type="button" class="pay pay-yape" data-op-toggle="yapeBox" aria-expanded="false">Yape</button>
+    <button type="button" class="pay pay-plin" data-op-copy="940584307">Plin · 940 584 307</button>
+    <a class="pay pay-paypal" href="https://paypal.me/unimauro" target="_blank" rel="noopener">PayPal</a>
+    <a class="pay pay-cafe" href="https://buymeacoffee.com/unimauro" target="_blank" rel="noopener">Invítame un café</a>
+    <a class="pay pay-wa" href="https://wa.me/51940584307" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+    <button type="button" class="pay pay-share" data-op-share>Compartir esta página</button>
+  </div>
+  <div class="yape-box" id="yapeBox" hidden>
+    <img src="assets/yape.png" alt="Código QR de Yape" width="180" height="180" loading="lazy">
+    <p>Yape o Plin al <b>940 584 307</b> (Carlos Cárdenas). <button type="button" class="link-btn" data-op-copy="940584307">Copiar número</button></p>
+  </div>
+  <p class="apoya-msg" role="status" aria-live="polite"></p>
+</div></section>
+<footer class="site-foot"><div class="wrap">
+  <div class="foot-grid">
+    <div><b>Obras Paralizadas</b><br>Fuente: Contraloría General de la República — <a href="https://www.gob.pe/institucion/contraloria/informes-publicaciones/8855208" target="_blank" rel="noopener">Informe de obras paralizadas a setiembre de 2026</a> (corte 30/09/2026) e Infobras. Elaboración propia.</div>
+    <div>Datos y código abiertos: <a href="https://github.com/unimauro/obras-paralizadas" target="_blank" rel="noopener">GitHub</a> · <a href="metodologia.html">Metodología</a> · Licencia CC BY 4.0.<br>Una obra paralizada no implica corrupción; las cifras propias están marcadas como estimaciones.</div>
+  </div>
+</div></footer>
+<script src="assets/shell.js" defer></script>
+<!-- /shell:foot -->
+<script>
+(function(){var b=document.getElementById('themeBtn');if(!b)return;b.addEventListener('click',function(){var h=document.documentElement,d=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',d);try{localStorage.setItem('op_theme',d);}catch(e){}document.dispatchEvent(new Event('themechange'));});})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<script src="assets/nino.js"></script>
+</body>
+</html>

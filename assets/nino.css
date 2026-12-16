@@ -1,0 +1,34 @@
+.hero-n{padding-top:36px}
+.resumen30{margin:18px 0}
+.h30{font-size:1.05rem;font-family:var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:12px}
+.resumen30 .kpi .l{font-size:.9rem;color:var(--ink-2)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{white-space:nowrap;text-decoration:none;font-size:.85rem;font-weight:600;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink-2)}
+.chips a:hover{border-color:var(--ink)}
+section.alt{background:var(--paper-2)}
+.card h3{font-family:var(--sans);font-size:1rem;margin-bottom:6px}
+.bar{height:8px;background:var(--line);border-radius:999px;overflow:hidden;min-width:70px}
+.bar span{display:block;height:100%;background:var(--ok)}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.seg button{font:600 .85rem var(--sans);border:1px solid var(--line);background:var(--card);color:var(--ink-2);padding:8px 14px;border-radius:999px;cursor:pointer;min-height:40px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.filtros{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:10px}
+.filtros label{display:flex;flex-direction:column;gap:4px;font-size:.82rem;font-weight:600;color:var(--muted)}
+.lista{display:grid;gap:12px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+.item h3{font-family:var(--sans);font-size:.98rem;line-height:1.35;margin:6px 0 4px}
+.item h3 a{color:var(--ink);text-decoration:none} .item h3 a:hover{text-decoration:underline}
+.item .tags{display:flex;flex-wrap:wrap;gap:6px}
+.item .row{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-top:8px}
+.item .row .bar{width:110px}
+.item small{color:var(--muted)}
+.pill.g-rcc{background:color-mix(in srgb,var(--alert) 16%,transparent);color:var(--alert)}
+.pill.g-proteccion{background:color-mix(in srgb,var(--steel) 18%,transparent);color:var(--steel)}
+.pill.g-climaticos{background:color-mix(in srgb,var(--tape) 30%,transparent);color:var(--ink)}
+.pager{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:14px}
+.pager button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:10px;cursor:pointer;min-height:40px}
+.pager button:disabled{opacity:.4;cursor:default}
+.metodo li{margin-bottom:8px}
+#tG2g td{font-size:.86rem}
+@media (max-width:600px){.chart{height:320px}.chart.tall{height:420px}}

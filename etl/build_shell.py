@@ -4,7 +4,7 @@ import pathlib, re
 R = pathlib.Path(__file__).resolve().parent.parent
 NAV = [
     ('Panorama', 'index.html', None),
-    ('Explorar', None, [('Por región', 'mapa.html'), ('Causas y modalidad', 'causas.html'), ('Buscar una obra', 'explorador.html')]),
+    ('Explorar', None, [('El Niño y las obras', 'nino.html'), ('Por región', 'mapa.html'), ('Causas y modalidad', 'causas.html'), ('Buscar una obra', 'explorador.html')]),
     ('Análisis', None, [('Contratistas', 'contratistas.html'), ('Costo de oportunidad', 'costo.html'), ('Control de la Contraloría', 'control.html')]),
     ('Contexto', None, [('Lo que dice la Contraloría', 'informe.html'), ('Qué hacer', 'propuestas.html'), ('Mitos y la ley', 'mitos.html'), ('Metodología', 'metodologia.html')]),
 ]
