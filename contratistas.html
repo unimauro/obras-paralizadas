@@ -22,16 +22,17 @@
 <link rel="stylesheet" href="assets/contratistas.css">
 </head>
 <body>
+<!-- shell:head -->
+<a class="skip" href="#main">Saltar al contenido</a>
 <div class="tape"></div>
 <header class="site-head"><div class="wrap">
   <a class="brand" href="index.html">Obras <b>Paralizadas</b></a>
-  <nav class="nav">
-    <a href="index.html">Panorama</a><a href="explorador.html">Explorador</a><a href="contratistas.html" aria-current="page">Contratistas</a>
-    <a href="costo.html">Costo de oportunidad</a><a href="control.html">Control</a><a href="informe.html">Lo que dice la Contraloría</a>
-    <a href="propuestas.html">Qué hacer</a><a href="metodologia.html">Metodología</a>
-  </nav>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">☰</button>
+  <nav class="nav" id="mainNav" aria-label="Secciones"><a class="nav-top" href="index.html">Panorama</a><details class="nav-group"><summary>Explorar</summary><div class="nav-menu"><a href="explorador.html">Buscar una obra</a></div></details><details class="nav-group active"><summary>Análisis</summary><div class="nav-menu"><a href="contratistas.html" aria-current="page">Contratistas</a><a href="costo.html">Costo de oportunidad</a><a href="control.html">Control de la Contraloría</a></div></details><details class="nav-group"><summary>Contexto</summary><div class="nav-menu"><a href="informe.html">Lo que dice la Contraloría</a><a href="propuestas.html">Qué hacer</a><a href="metodologia.html">Metodología</a></div></details><a class="nav-top nav-apoya" href="#apoya">♥ Apoyar</a></nav>
   <button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">◐</button>
 </div></header>
+<!-- /shell:head -->
+<div id="main" tabindex="-1"></div>
 
 <main>
 <section class="ct-hero"><div class="wrap">
@@ -40,7 +41,23 @@
   <p class="lead">El anexo de la Contraloría lista 2,238 obras paralizadas, pero no dice qué empresa las ejecutaba. Para las <b id="k-total">1,077</b> obras hechas <em>por contrata</em> buscamos el contratista en Infobras y lo cruzamos con los datos abiertos de contrataciones del Estado (OECE) para obtener el RUC, los integrantes de cada consorcio y las sanciones oficiales.<sup class="fn"><a href="#r1">1</a></sup><sup class="fn"><a href="#r2">2</a></sup></p>
 </div></section>
 
-<section id="cobertura" style="padding-top:8px"><div class="wrap">
+<section id="resumen" style="padding:8px 0 0"><div class="wrap">
+  <div class="card en30">
+    <h2 class="en30-t">En 30 segundos</h2>
+    <ul class="en30-l">
+      <li><b data-m="con_nombre_contratista.n">—</b> de <span data-m="obras_contrata">—</span> obras por contrata tienen un contratista registrado en Infobras. En el resto no figura ninguno.</li>
+      <li><b data-m="por_tipo.consorcio">—</b> de esos contratistas son <b>consorcios</b>, la forma más común de contratar obras públicas.</li>
+      <li><b data-m="con_sancion_vigente">—</b> empresas o personas vinculadas a estas obras tienen hoy una <b>sanción vigente</b> del Tribunal de Contrataciones, por resolución publicada.</li>
+      <li>Solo <b data-m="infobras_estado.Paralizada">—</b> de las obras que la Contraloría reportó paralizadas figuran así en Infobras. Las demás aparecen como “Finalizado” o “En Ejecución”.</li>
+    </ul>
+  </div>
+  <nav class="chips" aria-label="Secciones de esta página">
+    <a href="#cobertura">Cobertura</a><a href="#estados">Estados</a><a href="#consorcio">Qué es un consorcio</a><a href="#ranking">Ranking</a>
+    <a href="#repetidores">Repetidores</a><a href="#red">Red</a><a href="#sanciones">Sanciones</a><a href="#tabla">Todas las obras</a><a href="#refs">Método</a>
+  </nav>
+</div></section>
+
+<section id="cobertura" style="padding-top:28px"><div class="wrap">
   <h2>Primero, cuánto sabemos</h2>
   <div id="cov" class="grid g4">
     <div class="card kpi"><div class="v" id="k-nombre">—</div><div class="l" id="k-nombre-l">obras con contratista identificado</div></div>
@@ -66,6 +83,17 @@
   </div>
 </div></section>
 
+<section id="estados" style="padding-top:0"><div class="wrap">
+  <h2>Paralizadas según la Contraloría, otra cosa en Infobras</h2>
+  <p class="lead" style="font-size:1rem">Las 1,077 obras de esta página están paralizadas según el informe de la Contraloría al 30/09/2026. En Infobras, en cambio, el estado lo registra cada entidad, y para la mayoría dice otra cosa. Eso no prueba que hayan terminado: puede ser un registro desactualizado o reflejar que el contrato registrado no es el que se paralizó. Por eso el ranking muestra el estado en Infobras de cada contratista.</p>
+  <div class="grid g2">
+    <div class="card"><h3>Estado en Infobras de obras que la CGR reportó paralizadas</h3><div id="ch-estado" class="chart" role="img" aria-label="Estado en Infobras de las obras por contrata reportadas paralizadas"></div>
+      <div class="src">Estado: Infobras (consulta del <span data-m="generado">—</span>). Universo: Anexo 01 de la CGR, modalidad contrata.</div></div>
+    <div class="card"><h3>¿Consorcio o empresa? Monto de contrato</h3><div id="ch-tipo" class="chart" role="img" aria-label="Monto de contrato por tipo de contratista"></div>
+      <div class="src">Monto de contrato según Infobras, contando una sola vez las obras que comparten entidad y fecha de inicio de contrato. Estimación propia.</div></div>
+  </div>
+</div></section>
+
 <section id="consorcio" style="padding-top:0"><div class="wrap">
   <h2>Qué es un consorcio y por qué hay tantos</h2>
   <div class="card explain">
@@ -79,11 +107,11 @@
 <section id="ranking" style="padding-top:0"><div class="wrap">
   <h2>Contratistas registrados en Infobras para obras que la Contraloría reportó paralizadas</h2>
   <p class="note">Corte 30/09/2026. Varias obras pueden corresponder a un mismo contrato, y el estado actual en Infobras puede diferir del reporte de la Contraloría (ver arriba). Aparecer aquí no implica responsabilidad del contratista en la paralización.</p>
-  <p class="lead" style="font-size:1rem">Contratista tal como figura en Infobras. Las empresas se agrupan por RUC o, si no hay RUC, por nombre exacto. Los consorcios solo cuentan como uno cuando coincide el código del SEACE: si no, cada uno va por separado, porque muchos grupos distintos usan el mismo nombre. Una misma contratación puede abarcar varias obras (por ejemplo, un paquete de puentes), así que el monto de contrato se suma <b>sin duplicar</b> los contratos con el mismo monto y la misma fecha de inicio.</p>
+  <p class="lead" style="font-size:1rem">Solo entran los contratistas cuyo RUC o código de consorcio se verificó en el SEACE por el CUI de la obra, por el RUC registrado en Infobras o por nombre más entidad o monto. Quedan fuera los cruces <b>solo por nombre</b>. Un contrato es la combinación de una entidad y una fecha de inicio registradas en Infobras: un paquete de obras con la misma fecha (por ejemplo, 9 puentes de Provías en La Libertad) cuenta como <b>un</b> contrato y su monto se toma una sola vez. Los consorcios se identifican por un código del SEACE, no por RUC, y van marcados como “sin RUC verificado”.</p>
   <div class="toolbar"><div class="seg" id="rank-seg" role="group" aria-label="Ordenar por">
-    <button data-v="n" aria-pressed="true">N.º de obras (≥2)</button><button data-v="c" aria-pressed="false">Monto de contrato</button></div></div>
+    <button data-v="n" aria-pressed="true">N.º de contratos (≥2)</button><button data-v="c" aria-pressed="false">Monto de contrato</button></div></div>
   <div class="card"><div id="ch-rank" class="chart tall" role="img" aria-label="Ranking de contratistas"></div>
-    <details><summary class="note">Ver como tabla</summary><div class="table-scroll"><table class="data"><thead><tr><th>Contratista</th><th class="num">Obras</th><th class="num">Monto contrato</th></tr></thead><tbody id="rank-tbl"></tbody></table></div></details>
+    <details><summary class="note">Ver como tabla</summary><div class="table-scroll"><table class="data"><thead><tr><th>Contratista</th><th class="num">Contratos</th><th class="num">Obras</th><th class="num">Monto contrato</th><th>Estado en Infobras</th></tr></thead><tbody id="rank-tbl"></tbody></table></div></details>
     <div class="src">Contratista y monto de contrato: Infobras.<sup class="fn"><a href="#r1">1</a></sup> No se usa el “costo actualizado” del Anexo 01 porque corresponde a la inversión completa (CUI) y no al contrato paralizado. Por ejemplo, una obra de la ATU figura con los S/ 17,105 M de toda la Línea 2 del Metro, cuando el expediente de la obra paralizada es de S/ 19.1 M.</div></div>
 </div></section>
 
@@ -91,7 +119,7 @@
   <h2>Las mismas empresas, varias obras detenidas</h2>
   <p class="lead" style="font-size:1rem"><b id="rep-n">—</b> empresas o personas, identificadas por RUC, aparecen en dos o más obras paralizadas, sea como contratista directo o como integrante de un consorcio. Repetirse no prueba ninguna irregularidad: también puede reflejar que se trata de contratistas grandes con muchas obras.</p>
   <div class="toolbar"><input type="search" id="rep-q" placeholder="Buscar empresa o RUC…" aria-label="Buscar empresa"></div>
-  <div class="card table-scroll"><table class="data"><thead><tr><th>Empresa / RUC</th><th class="num">Obras</th><th class="num">Costo obra (exp.)</th><th>Sanciones OECE</th></tr></thead><tbody id="rep-body"></tbody></table></div>
+  <details class="fold" open><summary>Mostrar u ocultar la tabla</summary><div class="card table-scroll"><table class="data"><thead><tr><th>Empresa / RUC</th><th class="num">Obras</th><th class="num">Costo obra (exp.)</th><th>Estado en Infobras</th><th>Sanciones OECE</th></tr></thead><tbody id="rep-body"></tbody></table></div></details>
 </div></section>
 
 <section id="red" style="padding-top:0"><div class="wrap">
@@ -104,11 +132,11 @@
 
 <section id="sanciones" style="padding-top:0"><div class="wrap">
   <h2>Sanciones oficiales del Tribunal de Contrataciones</h2>
-  <p class="lead" style="font-size:1rem">Cruce exacto por RUC con el registro de proveedores sancionados del OECE (inhabilitaciones y multas, historial completo; corte <span data-m="corte_sancionados">—</span>).<sup class="fn"><a href="#r6">6</a></sup> Hay <b data-m="con_sancion_historica">—</b> empresas o personas vinculadas a obras paralizadas con alguna sanción en su historial, de las cuales <b data-m="con_sancion_vigente">—</b> tienen hoy una sanción vigente con fecha de fin futura, y <b data-m="con_sancion_sin_fin">—</b> tienen alguna sanción sin fecha de fin en el registro, lo que podría ser una inhabilitación definitiva, aunque el registro no lo aclara. En <b id="sanc-res">—</b> casos el motivo incluye <em>“ocasionar que la Entidad resuelva el contrato”</em>.</p>
+  <p class="lead" style="font-size:1rem">Cruce exacto por RUC con el registro de proveedores sancionados del OECE (inhabilitaciones y multas, historial completo; corte <span data-m="corte_sancionados">—</span>).<sup class="fn"><a href="#r6">6</a></sup> Hay <b data-m="con_sancion_historica">—</b> empresas o personas vinculadas a obras paralizadas con alguna sanción en su historial, de las cuales <b data-m="con_sancion_vigente">—</b> tienen hoy una sanción vigente con fecha de fin futura, y <b data-m="con_sancion_sin_fin">—</b> tienen alguna sanción sin fecha de fin en el registro (ver la resolución). En <b id="sanc-res">—</b> casos el motivo incluye <em>“ocasionar que la Entidad resuelva el contrato”</em>.</p>
   <div class="callout" style="margin-bottom:14px"><b>Cómo leer esto:</b> las sanciones del registro las impone el Tribunal de Contrataciones, órgano resolutivo del OECE.<sup class="fn"><a href="#r5">5</a></sup> Son <b>administrativas</b>; la mayoría corresponde a documentos falsos, información inexacta o contratos resueltos por incumplimiento. No es una condena penal y puede referirse a otro contrato, no a la obra paralizada.</div>
   <div class="toolbar"><input type="search" id="sanc-q" placeholder="Buscar empresa o RUC…" aria-label="Buscar empresa sancionada">
     <label class="note"><input type="checkbox" id="sanc-vig"> Solo sanciones vigentes</label></div>
-  <div class="card table-scroll"><table class="data"><thead><tr><th>Empresa / RUC</th><th class="num">Obras paralizadas</th><th>Sanciones (clic para detalle)</th></tr></thead><tbody id="sanc-body"></tbody></table></div>
+  <details class="fold" open><summary>Mostrar u ocultar la tabla</summary><div class="card table-scroll"><table class="data"><thead><tr><th>Empresa / RUC</th><th class="num">Obras paralizadas</th><th>Sanciones (clic para detalle)</th></tr></thead><tbody id="sanc-body"></tbody></table></div></details>
 </div></section>
 
 
@@ -118,11 +146,11 @@
   <div class="toolbar">
     <input type="search" id="t-q" placeholder="Buscar obra, entidad, contratista, RUC, CUI…" aria-label="Buscar">
     <select id="t-niv" aria-label="Nivel de gobierno"><option value="">Todos los niveles</option><option>GOBIERNO NACIONAL</option><option>GOBIERNO REGIONAL</option><option>GOBIERNO LOCAL</option></select>
-    <select id="t-tipo" aria-label="Tipo de contratista"><option value="">Todo tipo</option><option value="consorcio">Consorcio</option><option value="empresa">Empresa (RUC 20)</option><option value="persona_natural">Persona natural (RUC 10)</option><option value="none">No identificado</option></select>
+    <select id="t-tipo" aria-label="Tipo de contratista"><option value="">Todo tipo</option><option value="consorcio">Consorcio</option><option value="empresa">Empresa (RUC 20)</option><option value="persona_natural">Persona natural</option><option value="none">No identificado</option></select>
   </div>
-  <div class="card table-scroll"><table class="data"><thead><tr><th>Obra</th><th>Contratista</th><th class="num">Monto contrato</th><th class="num">Costo obra (exp.)</th><th>Estado Infobras / fuente</th></tr></thead><tbody id="t-body"></tbody></table>
+  <details class="fold" open><summary>Mostrar u ocultar la tabla</summary><div class="card table-scroll"><table class="data"><thead><tr><th>Obra</th><th>Contratista</th><th class="num">Monto contrato</th><th class="num">Costo obra (exp.)</th><th>Estado Infobras / fuente</th></tr></thead><tbody id="t-body"></tbody></table>
     <div class="pager" id="t-pg"></div>
-    <div class="src">Monto del contrato: Infobras. Costo de obra según expediente técnico (costo_et): Anexo 01 de la CGR. Orden: mayor costo de obra. “Consultorías de obra con este CUI” son procesos de consultoría (supervisión o expediente técnico) adjudicados en el SEACE cuya descripción cita el mismo CUI: <b>no se confirmó</b> que sean la supervisión de la obra. Descarga: <a href="data/contratistas.json">contratistas.json</a> · <a href="data/contratistas_meta.json">metadatos</a>.</div></div>
+    <div class="src">Monto del contrato: Infobras. Costo de obra según expediente técnico (costo_et): Anexo 01 de la CGR. Orden: mayor costo de obra. “Consultorías de obra con este CUI” son procesos de consultoría (supervisión o expediente técnico) adjudicados en el SEACE cuya descripción cita el mismo CUI: <b>no se confirmó</b> que sean la supervisión de la obra. Descarga: <a href="data/contratistas.json">contratistas.json</a> · <a href="data/contratistas_meta.json">metadatos</a>. Personas naturales: sin nombre y con RUC enmascarado, porque el RUC 10 contiene el DNI.</div></div></details>
 </div></section>
 
 <section id="refs" style="padding-top:0"><div class="wrap">
@@ -139,7 +167,34 @@
 </div></section>
 </main>
 
-<footer class="site-foot"><div class="wrap">Fuente: Contraloría General de la República — Informe de obras paralizadas a setiembre 2026 (corte 30/09/2026), Infobras. Elaboración propia. Datos y código abiertos.</div></footer>
+<!-- shell:foot -->
+<section class="apoya" id="apoya" aria-labelledby="apoya-t"><div class="wrap">
+  <div class="apoya-txt">
+    <h2 id="apoya-t">¿Te sirvió? Apoya este observatorio</h2>
+    <p>Proyecto ciudadano, abierto y sin fines de lucro. Tu aporte cubre datos, hosting y el tiempo para mantenerlo actualizado con cada nuevo informe de la Contraloría.</p>
+  </div>
+  <div class="apoya-btns">
+    <button type="button" class="pay pay-yape" data-op-toggle="yapeBox" aria-expanded="false">Yape</button>
+    <button type="button" class="pay pay-plin" data-op-copy="940584307">Plin · 940 584 307</button>
+    <a class="pay pay-paypal" href="https://paypal.me/unimauro" target="_blank" rel="noopener">PayPal</a>
+    <a class="pay pay-cafe" href="https://buymeacoffee.com/unimauro" target="_blank" rel="noopener">Invítame un café</a>
+    <a class="pay pay-wa" href="https://wa.me/51940584307" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+    <button type="button" class="pay pay-share" data-op-share>Compartir esta página</button>
+  </div>
+  <div class="yape-box" id="yapeBox" hidden>
+    <img src="assets/yape.png" alt="Código QR de Yape" width="180" height="180" loading="lazy">
+    <p>Yape o Plin al <b>940 584 307</b> (Carlos Cárdenas). <button type="button" class="link-btn" data-op-copy="940584307">Copiar número</button></p>
+  </div>
+  <p class="apoya-msg" role="status" aria-live="polite"></p>
+</div></section>
+<footer class="site-foot"><div class="wrap">
+  <div class="foot-grid">
+    <div><b>Obras Paralizadas</b><br>Fuente: Contraloría General de la República — <a href="https://www.gob.pe/institucion/contraloria/informes-publicaciones/8855208" target="_blank" rel="noopener">Informe de obras paralizadas a setiembre de 2026</a> (corte 30/09/2026) e Infobras. Elaboración propia.</div>
+    <div>Datos y código abiertos: <a href="https://github.com/unimauro/obras-paralizadas" target="_blank" rel="noopener">GitHub</a> · <a href="metodologia.html">Metodología</a> · Licencia CC BY 4.0.<br>Una obra paralizada no implica corrupción; las cifras propias están marcadas como estimaciones.</div>
+  </div>
+</div></footer>
+<script src="assets/shell.js" defer></script>
+<!-- /shell:foot -->
 
 <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
 <script src="assets/contratistas.js"></script>

@@ -29,16 +29,17 @@
 <script src="assets/app.js" defer></script>
 </head>
 <body>
+<!-- shell:head -->
+<a class="skip" href="#main">Saltar al contenido</a>
 <div class="tape"></div>
 <header class="site-head"><div class="wrap">
   <a class="brand" href="index.html">Obras <b>Paralizadas</b></a>
-  <nav class="nav">
-    <a href="index.html" aria-current="page">Panorama</a><a href="explorador.html">Explorador</a><a href="contratistas.html">Contratistas</a>
-    <a href="costo.html">Costo de oportunidad</a><a href="control.html">Control</a><a href="informe.html">Lo que dice la Contraloría</a>
-    <a href="propuestas.html">Qué hacer</a><a href="metodologia.html">Metodología</a>
-  </nav>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">☰</button>
+  <nav class="nav" id="mainNav" aria-label="Secciones"><a class="nav-top" href="index.html" aria-current="page">Panorama</a><details class="nav-group"><summary>Explorar</summary><div class="nav-menu"><a href="explorador.html">Buscar una obra</a></div></details><details class="nav-group"><summary>Análisis</summary><div class="nav-menu"><a href="contratistas.html">Contratistas</a><a href="costo.html">Costo de oportunidad</a><a href="control.html">Control de la Contraloría</a></div></details><details class="nav-group"><summary>Contexto</summary><div class="nav-menu"><a href="informe.html">Lo que dice la Contraloría</a><a href="propuestas.html">Qué hacer</a><a href="metodologia.html">Metodología</a></div></details><a class="nav-top nav-apoya" href="#apoya">♥ Apoyar</a></nav>
   <button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">◐</button>
 </div></header>
+<!-- /shell:head -->
+<div id="main" tabindex="-1"></div>
 
 <main>
 <!-- 1. Hero -->
@@ -264,7 +265,34 @@
 </section>
 </main>
 
-<footer class="site-foot"><div class="wrap">Fuente: Contraloría General de la República — Informe de obras paralizadas a setiembre 2026 (corte 30/09/2026), Infobras. Elaboración propia. Datos y código abiertos.</div></footer>
+<!-- shell:foot -->
+<section class="apoya" id="apoya" aria-labelledby="apoya-t"><div class="wrap">
+  <div class="apoya-txt">
+    <h2 id="apoya-t">¿Te sirvió? Apoya este observatorio</h2>
+    <p>Proyecto ciudadano, abierto y sin fines de lucro. Tu aporte cubre datos, hosting y el tiempo para mantenerlo actualizado con cada nuevo informe de la Contraloría.</p>
+  </div>
+  <div class="apoya-btns">
+    <button type="button" class="pay pay-yape" data-op-toggle="yapeBox" aria-expanded="false">Yape</button>
+    <button type="button" class="pay pay-plin" data-op-copy="940584307">Plin · 940 584 307</button>
+    <a class="pay pay-paypal" href="https://paypal.me/unimauro" target="_blank" rel="noopener">PayPal</a>
+    <a class="pay pay-cafe" href="https://buymeacoffee.com/unimauro" target="_blank" rel="noopener">Invítame un café</a>
+    <a class="pay pay-wa" href="https://wa.me/51940584307" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+    <button type="button" class="pay pay-share" data-op-share>Compartir esta página</button>
+  </div>
+  <div class="yape-box" id="yapeBox" hidden>
+    <img src="assets/yape.png" alt="Código QR de Yape" width="180" height="180" loading="lazy">
+    <p>Yape o Plin al <b>940 584 307</b> (Carlos Cárdenas). <button type="button" class="link-btn" data-op-copy="940584307">Copiar número</button></p>
+  </div>
+  <p class="apoya-msg" role="status" aria-live="polite"></p>
+</div></section>
+<footer class="site-foot"><div class="wrap">
+  <div class="foot-grid">
+    <div><b>Obras Paralizadas</b><br>Fuente: Contraloría General de la República — <a href="https://www.gob.pe/institucion/contraloria/informes-publicaciones/8855208" target="_blank" rel="noopener">Informe de obras paralizadas a setiembre de 2026</a> (corte 30/09/2026) e Infobras. Elaboración propia.</div>
+    <div>Datos y código abiertos: <a href="https://github.com/unimauro/obras-paralizadas" target="_blank" rel="noopener">GitHub</a> · <a href="metodologia.html">Metodología</a> · Licencia CC BY 4.0.<br>Una obra paralizada no implica corrupción; las cifras propias están marcadas como estimaciones.</div>
+  </div>
+</div></footer>
+<script src="assets/shell.js" defer></script>
+<!-- /shell:foot -->
 <script>(function(){var b=document.getElementById('themeBtn');if(!b)return;b.addEventListener('click',function(){var h=document.documentElement,d=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',d);try{localStorage.setItem('op_theme',d);}catch(e){}document.dispatchEvent(new CustomEvent('op:theme',{detail:d}));});})();</script>
 </body>
 </html>
