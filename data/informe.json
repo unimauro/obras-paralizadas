@@ -1,0 +1,1731 @@
+{
+ "documento": {
+  "titulo": "Informe de obras paralizadas en el territorio nacional — setiembre 2026",
+  "numero": "N° 003-2026-CG/SESNC",
+  "emisor": "Contraloría General de la República — Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control (SESNC)",
+  "lugar_fecha": "Lima, noviembre 2026",
+  "firma": "Documento firmado digitalmente por la Subgerente de Seguimiento y Evaluación del Sistema Nacional de Control",
+  "fecha_corte": "2026-09-30",
+  "paginas": 17,
+  "pdf_local": "data/raw/informe_obras_paralizadas_set2026.pdf",
+  "pdf_sha256": "4bae3ab79cdf3113c829d5d1b7817236d19dc437825cbdef88003de0db013448",
+  "pdf_creado": "2026-11-23 (metadatos del PDF)",
+  "anexos": [
+   {
+    "n": "01",
+    "titulo": "Base de datos con la lista de obras públicas paralizadas en el territorio nacional",
+    "archivo": "data/raw/anexo01_obras_paralizadas.xlsx",
+    "filas": 2238
+   },
+   {
+    "n": "02",
+    "titulo": "Base de datos con el listado de servicios de control efectuados a las obras públicas paralizadas",
+    "archivo": "data/raw/anexo02_servicios_control.xlsx",
+    "filas": 3975
+   }
+  ]
+ },
+ "objetivo": {
+  "texto": "El informe no contiene una sección titulada \"objetivo\". Su propósito se infiere de la sección 2.1: el seguimiento del estado de las obras públicas paralizadas en los tres niveles de gobierno, y de la sección 1.4: la revisión del estado de las obras contenidas en el documento con datos de SSI, SIAF e INFOBRAS.",
+  "cita": "Para los fines de revisión del estado de las obras contenidas en el presente documento, se consultaron las siguientes plataformas oficiales […]",
+  "pagina": 7,
+  "inferido": true
+ },
+ "alcance": {
+  "texto": "A partir de la información recopilada por las unidades orgánicas de la Contraloría General de la República6, y los datos registrados en el Sistema Nacional de Información de Obras Públicas (INFOBRAS), el Sistema de Seguimiento de Inversiones (SSI), el Sistema Integrado de Administración Financiera (SIAF) y el Inventario de obras públicas paralizadas del Banco de Inversiones, al 30 de setiembre de 2026 se identificaron 2,238 obras públicas paralizadas en los tres niveles de gobierno, por un costo de inversión actualizado superior a S/ 67,852 millones; de los cuales falta ejecutar un saldo de más de S/ 30,700 millones.",
+  "pagina": 8,
+  "fuentes_de_datos": [
+   "INFOBRAS (Contraloría)",
+   "Sistema de Seguimiento de Inversiones — SSI (MEF)",
+   "SIAF (MEF)",
+   "Inventario de obras públicas paralizadas del Banco de Inversiones (MEF)",
+   "Consulta Avanzada de Inversiones del Banco de Inversiones (costo actualizado y PIM 2026)",
+   "Sistemas de servicios de control de la CGR"
+  ]
+ },
+ "definicion_paralizada": {
+  "texto": "• No registra avance físico en un periodo mínimo de seis (6) meses, o cuenta con un contrato resuelto o nulo no culminado5, debido a controversias, abandono, deficiencias en el expediente técnico, factores climáticos, situaciones imprevisibles posteriores al perfeccionamiento del contrato u otras causas que ocasionen la suspensión prolongada de su ejecución física. • Se ejecuta bajo las modalidades por contrata, administración directa, Asociaciones Público-Privadas, Obras por Impuestos, núcleos ejecutores u otras modalidades establecidas por ley, que contenga un componente de edificación o infraestructura.",
+  "pagina": 8,
+  "nota_pie": {
+   "n": 5,
+   "texto": "5 De acuerdo a la Directiva N° 004-2025-CG/VCST “Control Preventivo a las Obras Públicas Paralizadas” aprobada mediante Resolución de Contraloría N° 220-2025-CG del 6 de junio de 2025.",
+   "pagina": 8
+  }
+ },
+ "definiciones": [
+  {
+   "termino": "Obra pública",
+   "texto": "• Obra pública: Comprende la construcción, reconstrucción, mejoramiento, ampliación, rehabilitación, demolición, remodelación, refacción y cualquier contratación que requiera expediente técnico, dirección técnica, mano de obra, materiales y/o equipos, relacionados al componente de edificación o infraestructura4.",
+   "pagina": 7
+  },
+  {
+   "termino": "Brecha de infraestructura o de acceso a servicios",
+   "texto": "• Brecha de infraestructura o de acceso a servicios: Es la diferencia entre la demanda del servicio público y su oferta optimizada disponible, en un determinado momento y ámbito geográfico, que puede ser expresada en términos de cobertura y calidad.",
+   "pagina": 6
+  },
+  {
+   "termino": "IOARR",
+   "texto": "• Inversiones de Optimización, de Ampliación Marginal, de Rehabilitación y de Reposición (IOARR): Son intervenciones puntuales sobre uno o más activos estratégicos (AE) que integran una Unidad Productora (UP) en funcionamiento, orientadas a adaptar el nivel de utilización de la capacidad actual o evitar la interrupción del servicio público.",
+   "pagina": 6
+  },
+  {
+   "termino": "PIM",
+   "texto": "El Presupuesto Institucional Modificado (PIM) constituye el presupuesto actualizado de la entidad pública a consecuencia de las modificaciones presupuestarias, tanto a nivel institucional como a nivel funcional programático, efectuadas durante el año fiscal, a partir del Presupuesto Institucional de Apertura (PIA).",
+   "pagina": 12
+  },
+  {
+   "termino": "Administración directa",
+   "texto": "a) Administración Directa: La entidad pública ejecuta la obra utilizando sus propios recursos presupuestales, personal técnico-administrativo, infraestructura, equipos y maquinaria.",
+   "pagina": 4
+  },
+  {
+   "termino": "Por contrata",
+   "texto": "▪ Por Contrata: La entidad pública selecciona y contrata a una empresa privada (contratista) para ejecutar una obra, bajo el marco de la Ley General de Contrataciones Públicas1.",
+   "pagina": 4
+  }
+ ],
+ "marco_normativo": {
+  "pagina": "3-6, 8",
+  "nota": "El informe no cita la Ley N° 31589 (reactivación de obras paralizadas) ni la norma del Inventario del MEF; sí usa el Inventario de obras públicas paralizadas del Banco de Inversiones como fuente (p. 8).",
+  "normas": [
+   {
+    "norma": "D. L. N° 1252 (Invierte.pe) y su Reglamento (D. S. N° 140-2026-EF, según nota 2)",
+    "pagina": "3, 6"
+   },
+   {
+    "norma": "R. D. N° 001-2019-EF/63.01 — Directiva General del Invierte.pe",
+    "pagina": "3, 6"
+   },
+   {
+    "norma": "Ley N° 32441 (APP y Proyectos en Activos) y D. S. N° 316-2025-EF",
+    "pagina": 3
+   },
+   {
+    "norma": "D. L. N° 1362 y D. S. N° 240-2018-EF",
+    "pagina": 3
+   },
+   {
+    "norma": "Ley N° 29230 (Obras por Impuestos), D. S. N° 294-2018-EF, D. S. N° 038-2026-EF",
+    "pagina": "3-4"
+   },
+   {
+    "norma": "Ley N° 32069, Ley General de Contrataciones Públicas; Reglamento D. S. N° 009-2025-EF",
+    "pagina": 5
+   },
+   {
+    "norma": "Directiva N° 017-2023-CG/GMPL (R. C. N° 432-2023-CG) — ejecución por administración directa",
+    "pagina": 5
+   },
+   {
+    "norma": "Leyes N° 31015 y N° 30533 — núcleos ejecutores",
+    "pagina": 5
+   },
+   {
+    "norma": "Directiva N° 005-2023-CG/GMPL — registro mensual en INFOBRAS",
+    "pagina": 7
+   },
+   {
+    "norma": "Directiva N° 004-2025-CG/VCST \"Control Preventivo a las Obras Públicas Paralizadas\" (R. C. N° 220-2025-CG, 6-jun-2025) — base de la definición",
+    "pagina": 8
+   }
+  ]
+ },
+ "cifras_clave_texto": [
+  {
+   "texto": "Los departamentos que concentran la mayor cantidad de obras públicas paralizadas son: Cusco (364), Puno (232), Lima (177), Áncash (172) y Ayacucho (165), los cuales en conjunto representan el 49.60% del total nacional.",
+   "pagina": 8
+  },
+  {
+   "texto": "Según el nivel de gobierno, el Gobierno Local concentra la mayor cantidad con 1,581 obras paralizadas (70.64% del total), por un costo de inversión actualizado de S/ 12,262 millones. Le sigue el Gobierno Nacional con 363 obras paralizadas (16.22%), aunque reúne el mayor costo de inversión actualizado de S/ 42,530 millones (62.68% de la inversión total). Por su parte, el Gobierno Regional registra 294 obras paralizadas (13.14%), con una inversión actualizada de S/ 13 060 millones, conforme se detalla en la siguiente tabla:",
+   "pagina": 9
+  },
+  {
+   "texto": "Como se observa en la tabla anterior, el 97.99% del total de obras paralizadas se concentran en dos modalidades: Administración directa con 1116 obras (49.87%) y Por Contrata con 1077 obras (48.12%). No obstante, en términos financieros, la modalidad de ejecución Por Contrata representa el 82.2% del costo de inversión actualizado total (S/ 55,774.12 millones). Dentro de esta última modalidad, 576 obras corresponden a entidades de Gobierno Local, 299 obras a entidades del Gobierno Nacional y 202 obras a entidades del Gobierno Regional.",
+   "pagina": 10
+  },
+  {
+   "texto": "En la tabla 7 se clasifican las obras públicas paralizadas según su costo de inversión actualizado. Destaca que la mayor cantidad de intervenciones corresponden a obras menores o iguales a un millón de soles (763 obras, equivalentes al 34.09% del total); sin embargo, en conjunto apenas representa el 0.43% del costo actualizado nacional. Por el contrario, los 10 megaproyectos mayores a S/ 1,000 millones (0.45% del total de obras) concentran el 42.38% del costo de inversión actualizado (S/ 28,755.30 millones) y el 39.81% del saldo pendiente por ejecutar.",
+   "pagina": 10
+  },
+  {
+   "texto": "Respecto al avance físico registrado en INFOBRAS y el Banco de Inversiones, la Tabla 8 muestra que 261 obras públicas paralizadas presentan un avance físico en el rango de 80 % a 90 %, con un costo de inversión actualizado de S/ 4,941.41 millones, mientras que 259 obras se encuentran en el rango de 90 % a 100 %, con un costo actualizado de S/ 7,031.62 millones. En conjunto, estas 520 obras representan el 23,24 % del total nacional, lo que evidencia la existencia de inversiones con un elevado avance físico cuya ejecución permanece paralizada.",
+   "pagina": 10
+  },
+  {
+   "texto": "De acuerdo con las causales declaradas por las entidades ejecutoras en INFOBRAS y el Banco de Inversiones, la falta de recursos financieros y liquidez constituye el motivo más frecuente en número de obras (622 obras, equivalentes al 27.79%), seguido por el incumplimiento de contrato (551 obras, 24.62%) y las discrepancias, controversias y arbitrajes (168 obras, 7.51%). Cabe resaltar que, desde la perspectiva financiera, el incumplimiento de contrato concentra el 57.82% del costo actualizado total (S/ 39,231.47 millones) y el 52.32% del saldo pendiente por ejecutar, conforme se detalla en la",
+   "pagina": 11
+  },
+  {
+   "texto": "Cabe señalar que, provenientes de la Reconstrucción con Cambios, existen 189 obras públicas paralizadas con un importe de inversión de S/ 7,798 millones.",
+   "pagina": 12
+  },
+  {
+   "texto": "De acuerdo con la información obtenida de la Consulta Avanzada de Inversiones del Banco de Inversiones, de las 2,238 obras públicas paralizadas, 763 (34,09%) registran un Presupuesto Institucional Modificado (PIM) para el año fiscal 2026, por un monto total de S/ 3,534.76 millones. Por su parte, 1,475 obras (65,91%) no registran asignación presupuestal en la fuente consultada, grupo que incluye aquellas que no cuentan con Código Único de Inversiones (CUI).",
+   "pagina": 12
+  },
+  {
+   "texto": "De acuerdo con la información registrada en los sistemas de la Contraloría General de la República, se identificaron 3,581 servicios de control concluidos y vinculados a las obras públicas paralizadas comprendidas en el presente informe. De este total, 3,383 corresponden a servicios de Control Simultáneo (94,47%), 155 a Control Posterior (4,33%) y 43 a Control Previo (1,20%), conforme se detalla en la",
+   "pagina": 13
+  }
+ ],
+ "tablas": [
+  {
+   "num": 3,
+   "pagina": 8,
+   "titulo": "Ubicación geográfica de las obras públicas paralizadas y costos de inversión",
+   "fuente": "Infobras y Banco de Inversiones del MEF",
+   "filas": [
+    {
+     "fila": "Cusco",
+     "n": 364,
+     "pct_n": 0.1626,
+     "costo_act": 3419630976.89,
+     "pct_costo": 0.0504,
+     "saldo_inv": 980693544.5,
+     "pct_saldo": 0.0319
+    },
+    {
+     "fila": "Puno",
+     "n": 232,
+     "pct_n": 0.1037,
+     "costo_act": 3335547285.71,
+     "pct_costo": 0.0492,
+     "saldo_inv": 2224478776.29,
+     "pct_saldo": 0.0725
+    },
+    {
+     "fila": "Lima",
+     "n": 177,
+     "pct_n": 0.0791,
+     "costo_act": 24888359976.36,
+     "pct_costo": 0.3668,
+     "saldo_inv": 8672708376.69,
+     "pct_saldo": 0.2825
+    },
+    {
+     "fila": "Ancash",
+     "n": 172,
+     "pct_n": 0.0769,
+     "costo_act": 2648250489.96,
+     "pct_costo": 0.039,
+     "saldo_inv": 1055057703.47,
+     "pct_saldo": 0.0344
+    },
+    {
+     "fila": "Ayacucho",
+     "n": 165,
+     "pct_n": 0.0737,
+     "costo_act": 808746063.09,
+     "pct_costo": 0.0119,
+     "saldo_inv": 367028603.03,
+     "pct_saldo": 0.012
+    },
+    {
+     "fila": "Cajamarca",
+     "n": 128,
+     "pct_n": 0.0571,
+     "costo_act": 2828956331.3,
+     "pct_costo": 0.0417,
+     "saldo_inv": 1677422062.39,
+     "pct_saldo": 0.0546
+    },
+    {
+     "fila": "Piura",
+     "n": 109,
+     "pct_n": 0.0486,
+     "costo_act": 6916704740.26,
+     "pct_costo": 0.1019,
+     "saldo_inv": 4401444129.9,
+     "pct_saldo": 0.1434
+    },
+    {
+     "fila": "Arequipa",
+     "n": 100,
+     "pct_n": 0.0447,
+     "costo_act": 2585729806.98,
+     "pct_costo": 0.0381,
+     "saldo_inv": 1019513716.05,
+     "pct_saldo": 0.0332
+    },
+    {
+     "fila": "Huancavelica",
+     "n": 93,
+     "pct_n": 0.0416,
+     "costo_act": 702131951.99,
+     "pct_costo": 0.0103,
+     "saldo_inv": 316417596.17,
+     "pct_saldo": 0.0103
+    },
+    {
+     "fila": "Apurímac",
+     "n": 89,
+     "pct_n": 0.0398,
+     "costo_act": 1485285650.81,
+     "pct_costo": 0.0219,
+     "saldo_inv": 748181936.67,
+     "pct_saldo": 0.0244
+    },
+    {
+     "fila": "La Libertad",
+     "n": 89,
+     "pct_n": 0.0398,
+     "costo_act": 4031230335.54,
+     "pct_costo": 0.0594,
+     "saldo_inv": 1775659974.9,
+     "pct_saldo": 0.0578
+    },
+    {
+     "fila": "Junin",
+     "n": 86,
+     "pct_n": 0.0384,
+     "costo_act": 1263100328.47,
+     "pct_costo": 0.0186,
+     "saldo_inv": 715700690.31,
+     "pct_saldo": 0.0233
+    },
+    {
+     "fila": "Huánuco",
+     "n": 74,
+     "pct_n": 0.0331,
+     "costo_act": 4458230052.05,
+     "pct_costo": 0.0657,
+     "saldo_inv": 2545355788.95,
+     "pct_saldo": 0.0829
+    },
+    {
+     "fila": "Lambayeque",
+     "n": 66,
+     "pct_n": 0.0295,
+     "costo_act": 1070044509.52,
+     "pct_costo": 0.0158,
+     "saldo_inv": 265393089.94,
+     "pct_saldo": 0.0086
+    },
+    {
+     "fila": "Amazonas",
+     "n": 44,
+     "pct_n": 0.0197,
+     "costo_act": 1396691518.74,
+     "pct_costo": 0.0206,
+     "saldo_inv": 497683331.18,
+     "pct_saldo": 0.0162
+    },
+    {
+     "fila": "Moquegua",
+     "n": 41,
+     "pct_n": 0.0183,
+     "costo_act": 299073822.02,
+     "pct_costo": 0.0044,
+     "saldo_inv": 93347004.31,
+     "pct_saldo": 0.003
+    },
+    {
+     "fila": "Tacna",
+     "n": 41,
+     "pct_n": 0.0183,
+     "costo_act": 1278763906.71,
+     "pct_costo": 0.0188,
+     "saldo_inv": 731980556.27,
+     "pct_saldo": 0.0238
+    },
+    {
+     "fila": "Loreto",
+     "n": 34,
+     "pct_n": 0.0152,
+     "costo_act": 1031308453.01,
+     "pct_costo": 0.0152,
+     "saldo_inv": 683174366.81,
+     "pct_saldo": 0.0223
+    },
+    {
+     "fila": "Pasco",
+     "n": 30,
+     "pct_n": 0.0134,
+     "costo_act": 522189079.92,
+     "pct_costo": 0.0077,
+     "saldo_inv": 240131798.25,
+     "pct_saldo": 0.0078
+    },
+    {
+     "fila": "Ica",
+     "n": 29,
+     "pct_n": 0.013,
+     "costo_act": 1434914462.03,
+     "pct_costo": 0.0211,
+     "saldo_inv": 833234923.79,
+     "pct_saldo": 0.0271
+    },
+    {
+     "fila": "Ucayali",
+     "n": 24,
+     "pct_n": 0.0107,
+     "costo_act": 286651030.96,
+     "pct_costo": 0.0042,
+     "saldo_inv": 81481047.71,
+     "pct_saldo": 0.0027
+    },
+    {
+     "fila": "Madre de Dios",
+     "n": 23,
+     "pct_n": 0.0103,
+     "costo_act": 241213091.55,
+     "pct_costo": 0.0036,
+     "saldo_inv": 149283066.56,
+     "pct_saldo": 0.0049
+    },
+    {
+     "fila": "San Martin",
+     "n": 15,
+     "pct_n": 0.0067,
+     "costo_act": 611193052.77,
+     "pct_costo": 0.009,
+     "saldo_inv": 458708579.07,
+     "pct_saldo": 0.0149
+    },
+    {
+     "fila": "P. C. del Callao",
+     "n": 7,
+     "pct_n": 0.0031,
+     "costo_act": 142679324.64,
+     "pct_costo": 0.0021,
+     "saldo_inv": 81786681.75,
+     "pct_saldo": 0.0027
+    },
+    {
+     "fila": "Tumbes",
+     "n": 6,
+     "pct_n": 0.0027,
+     "costo_act": 166030584.05,
+     "pct_costo": 0.0024,
+     "saldo_inv": 84335693.66,
+     "pct_saldo": 0.0027
+    },
+    {
+     "fila": "Total",
+     "n": 2238,
+     "pct_n": 1.0,
+     "costo_act": 67852656825.33,
+     "pct_costo": 1.0,
+     "saldo_inv": 30700203038.62,
+     "pct_saldo": 1.0
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "pagina": 9,
+   "titulo": "Obras públicas paralizadas por nivel de gobierno",
+   "fuente": "Infobras – Banco de Inversiones/MEF",
+   "filas": [
+    {
+     "fila": "Gobierno Nacional",
+     "n": 363,
+     "pct_n": 0.1622,
+     "costo_act": 42530249525.58,
+     "pct_costo": 0.6268,
+     "saldo_inv": 16797713554.7,
+     "pct_saldo": 0.5472
+    },
+    {
+     "fila": "Gobierno Regional",
+     "n": 294,
+     "pct_n": 0.1314,
+     "costo_act": 13060384916.2,
+     "pct_costo": 0.1925,
+     "saldo_inv": 6948430234.55,
+     "pct_saldo": 0.2263
+    },
+    {
+     "fila": "Gobierno Local",
+     "n": 1581,
+     "pct_n": 0.7064,
+     "costo_act": 12262022383.55,
+     "pct_costo": 0.1807,
+     "saldo_inv": 6954059249.37,
+     "pct_saldo": 0.2265
+    },
+    {
+     "fila": "Total",
+     "n": 2238,
+     "pct_n": 1.0,
+     "costo_act": 67852656825.33,
+     "pct_costo": 1.0,
+     "saldo_inv": 30700203038.62,
+     "pct_saldo": 1.0
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "pagina": 9,
+   "titulo": "Obras públicas paralizadas por sector de gobierno",
+   "fuente": "Infobras – Banco de Inversiones/MEF",
+   "filas": [
+    {
+     "fila": "Transportes y Comunicaciones",
+     "gn_n": 75,
+     "gr_n": 66,
+     "gl_n": 469,
+     "n": 610,
+     "pct_n": 0.2726,
+     "costo_act": 33885522185.05,
+     "pct_costo": 0.4994
+    },
+    {
+     "fila": "Vivienda, Construcción y Saneamiento",
+     "gn_n": 71,
+     "gr_n": 40,
+     "gl_n": 377,
+     "n": 488,
+     "pct_n": 0.2181,
+     "costo_act": 10227761740.33,
+     "pct_costo": 0.1507
+    },
+    {
+     "fila": "Educación",
+     "gn_n": 62,
+     "gr_n": 57,
+     "gl_n": 215,
+     "n": 334,
+     "pct_n": 0.1492,
+     "costo_act": 3831303925.36,
+     "pct_costo": 0.0565
+    },
+    {
+     "fila": "Agricultura",
+     "gn_n": 65,
+     "gr_n": 65,
+     "gl_n": 162,
+     "n": 292,
+     "pct_n": 0.1305,
+     "costo_act": 6762733162.38,
+     "pct_costo": 0.0997
+    },
+    {
+     "fila": "Salud",
+     "gn_n": 8,
+     "gr_n": 30,
+     "gl_n": 41,
+     "n": 79,
+     "pct_n": 0.0353,
+     "costo_act": 4368545871.23,
+     "pct_costo": 0.0644
+    },
+    {
+     "fila": "Otros sectores",
+     "gn_n": 82,
+     "gr_n": 36,
+     "gl_n": 317,
+     "n": 435,
+     "pct_n": 0.1943,
+     "costo_act": 8776789940.99,
+     "pct_costo": 0.1293
+    },
+    {
+     "fila": "Total",
+     "gn_n": 363,
+     "gr_n": 294,
+     "gl_n": 1581,
+     "n": 2238,
+     "pct_n": 1.0,
+     "costo_act": 67852656825.33,
+     "pct_costo": 1.0
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "pagina": 10,
+   "titulo": "Obras públicas paralizadas por modalidad de ejecución",
+   "fuente": "Infobras",
+   "filas": [
+    {
+     "fila": "Contrata",
+     "gn_n": 299,
+     "gn_costo": 37984517402.65,
+     "gr_n": 202,
+     "gr_costo": 9876885816.9,
+     "gl_n": 576,
+     "gl_costo": 7912715222.49,
+     "n": 1077,
+     "pct_n": 0.4812,
+     "costo_act": 55774118442.04
+    },
+    {
+     "fila": "Administración directa",
+     "gn_n": 27,
+     "gn_costo": 393584833.52,
+     "gr_n": 90,
+     "gr_costo": 3164706069.39,
+     "gl_n": 999,
+     "gl_costo": 4196067480.99,
+     "n": 1116,
+     "pct_n": 0.4987,
+     "costo_act": 7754358383.9
+    },
+    {
+     "fila": "Por núcleo ejecutor",
+     "gn_n": 23,
+     "gn_costo": 23659383.94,
+     "gr_n": null,
+     "gr_costo": null,
+     "gl_n": null,
+     "gl_costo": null,
+     "n": 23,
+     "pct_n": 0.0103,
+     "costo_act": 23659383.94
+    },
+    {
+     "fila": "Gobierno a Gobierno",
+     "gn_n": 12,
+     "gn_costo": 3766041045.61,
+     "gr_n": null,
+     "gr_costo": null,
+     "gl_n": null,
+     "gl_costo": null,
+     "n": 12,
+     "pct_n": 0.0054,
+     "costo_act": 3766041045.61
+    },
+    {
+     "fila": "Con organismo internacional",
+     "gn_n": 2,
+     "gn_costo": 362446859.86,
+     "gr_n": null,
+     "gr_costo": null,
+     "gl_n": null,
+     "gl_costo": null,
+     "n": 2,
+     "pct_n": 0.0009,
+     "costo_act": 362446859.86
+    },
+    {
+     "fila": "Obras por impuestos",
+     "gn_n": null,
+     "gn_costo": null,
+     "gr_n": 1,
+     "gr_costo": 16652513.13,
+     "gl_n": 6,
+     "gl_costo": 153239680.07,
+     "n": 7,
+     "pct_n": 0.0031,
+     "costo_act": 169892193.2
+    },
+    {
+     "fila": "Por convenio entre entidades",
+     "gn_n": null,
+     "gn_costo": null,
+     "gr_n": 1,
+     "gr_costo": 2140516.78,
+     "gl_n": null,
+     "gl_costo": null,
+     "n": 1,
+     "pct_n": 0.0004,
+     "costo_act": 2140516.78
+    },
+    {
+     "fila": "Total",
+     "gn_n": 363,
+     "gn_costo": 42530249525.58,
+     "gr_n": 294,
+     "gr_costo": 13060384916.2,
+     "gl_n": 1581,
+     "gl_costo": 12262022383.55,
+     "n": 2238,
+     "pct_n": 1.0,
+     "costo_act": 67852656825.33
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "pagina": 10,
+   "titulo": "Obras públicas paralizadas por rango de costo actualizado",
+   "fuente": "Infobras",
+   "filas": [
+    {
+     "fila": "<= 1 millón",
+     "n": 763,
+     "pct_n": 0.3409,
+     "costo_act": 294056686.48,
+     "pct_costo": 0.0043,
+     "saldo_inv": 129296661.5,
+     "pct_saldo": 0.0042
+    },
+    {
+     "fila": "Entre 1 y 3 millones",
+     "n": 396,
+     "pct_n": 0.1769,
+     "costo_act": 738484688.11,
+     "pct_costo": 0.0109,
+     "saldo_inv": 312902439.71,
+     "pct_saldo": 0.0102
+    },
+    {
+     "fila": "Entre 3 y 10 millones",
+     "n": 569,
+     "pct_n": 0.2542,
+     "costo_act": 3297291451.85,
+     "pct_costo": 0.0486,
+     "saldo_inv": 1319868430.87,
+     "pct_saldo": 0.043
+    },
+    {
+     "fila": "Entre 10 y 100 millones",
+     "n": 420,
+     "pct_n": 0.1877,
+     "costo_act": 11842392194.5,
+     "pct_costo": 0.1745,
+     "saldo_inv": 5089524476.33,
+     "pct_saldo": 0.1658
+    },
+    {
+     "fila": "Entre 100 y 200 millones",
+     "n": 39,
+     "pct_n": 0.0174,
+     "costo_act": 4808564553.8,
+     "pct_costo": 0.0709,
+     "saldo_inv": 2440227267.44,
+     "pct_saldo": 0.0795
+    },
+    {
+     "fila": "Entre 200 y 1000 millones",
+     "n": 41,
+     "pct_n": 0.0184,
+     "costo_act": 18116565549.03,
+     "pct_costo": 0.267,
+     "saldo_inv": 9186401402.89,
+     "pct_saldo": 0.2992
+    },
+    {
+     "fila": ">1000 millones",
+     "n": 10,
+     "pct_n": 0.0045,
+     "costo_act": 28755301701.56,
+     "pct_costo": 0.4238,
+     "saldo_inv": 12221982359.88,
+     "pct_saldo": 0.3981
+    },
+    {
+     "fila": "Total",
+     "n": 2238,
+     "pct_n": 1.0,
+     "costo_act": 67852656825.33,
+     "pct_costo": 1.0,
+     "saldo_inv": 30700203038.62,
+     "pct_saldo": 1.0
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "pagina": 11,
+   "titulo": "Obras públicas paralizadas por rango de avance físico",
+   "fuente": "Infobras",
+   "filas": [
+    {
+     "fila": "90 - 100%",
+     "n": 259,
+     "pct_n": 0.1158,
+     "costo_act": 7031623737.96,
+     "pct_costo": 0.1036,
+     "saldo_inv": 2536861628.66,
+     "pct_saldo": 0.0826
+    },
+    {
+     "fila": "80 - 90%",
+     "n": 261,
+     "pct_n": 0.1166,
+     "costo_act": 4941408779.49,
+     "pct_costo": 0.0728,
+     "saldo_inv": 1175125087.42,
+     "pct_saldo": 0.0383
+    },
+    {
+     "fila": "70 - 80%",
+     "n": 223,
+     "pct_n": 0.0996,
+     "costo_act": 2215580161.59,
+     "pct_costo": 0.0327,
+     "saldo_inv": 938433203.8,
+     "pct_saldo": 0.0306
+    },
+    {
+     "fila": "60 - 70%",
+     "n": 253,
+     "pct_n": 0.113,
+     "costo_act": 4497723040.99,
+     "pct_costo": 0.0663,
+     "saldo_inv": 1186294315.86,
+     "pct_saldo": 0.0386
+    },
+    {
+     "fila": "50 - 60%",
+     "n": 222,
+     "pct_n": 0.0993,
+     "costo_act": 2885881991.38,
+     "pct_costo": 0.0425,
+     "saldo_inv": 1515824388.39,
+     "pct_saldo": 0.0494
+    },
+    {
+     "fila": "40 - 50%",
+     "n": 220,
+     "pct_n": 0.0983,
+     "costo_act": 22007912368.87,
+     "pct_costo": 0.3243,
+     "saldo_inv": 6465955656.94,
+     "pct_saldo": 0.2106
+    },
+    {
+     "fila": "30 - 40%",
+     "n": 206,
+     "pct_n": 0.092,
+     "costo_act": 4275627307.37,
+     "pct_costo": 0.063,
+     "saldo_inv": 2153062022.03,
+     "pct_saldo": 0.0701
+    },
+    {
+     "fila": "20 - 30%",
+     "n": 179,
+     "pct_n": 0.08,
+     "costo_act": 2719056378.63,
+     "pct_costo": 0.0401,
+     "saldo_inv": 1852983476.21,
+     "pct_saldo": 0.0604
+    },
+    {
+     "fila": "10 - 20%",
+     "n": 162,
+     "pct_n": 0.0724,
+     "costo_act": 9878273428.42,
+     "pct_costo": 0.1456,
+     "saldo_inv": 7861738316.29,
+     "pct_saldo": 0.2561
+    },
+    {
+     "fila": "0 - 10%",
+     "n": 253,
+     "pct_n": 0.113,
+     "costo_act": 7399569630.63,
+     "pct_costo": 0.1091,
+     "saldo_inv": 5013924943.02,
+     "pct_saldo": 0.1633
+    },
+    {
+     "fila": "Total",
+     "n": 2238,
+     "pct_n": 1.0,
+     "costo_act": 67852656825.33,
+     "pct_costo": 1.0,
+     "saldo_inv": 30700203038.62,
+     "pct_saldo": 1.0
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "pagina": 11,
+   "titulo": "Obras públicas paralizadas según causal de paralización reportada por las entidades públicas",
+   "fuente": "Infobras",
+   "filas": [
+    {
+     "fila": "Falta de recursos financieros y liquidez",
+     "n": 622,
+     "pct_n": 0.2779,
+     "costo_act": 3004870781.23,
+     "pct_costo": 0.0443,
+     "saldo_inv": 1255719937.35,
+     "pct_saldo": 0.0409
+    },
+    {
+     "fila": "Incumplimiento de contrato",
+     "n": 551,
+     "pct_n": 0.2462,
+     "costo_act": 39231470400.43,
+     "pct_costo": 0.5782,
+     "saldo_inv": 16062901057.04,
+     "pct_saldo": 0.5232
+    },
+    {
+     "fila": "Discrepancias, controversias y arbitraje",
+     "n": 168,
+     "pct_n": 0.0751,
+     "costo_act": 6693028659.22,
+     "pct_costo": 0.0986,
+     "saldo_inv": 2941979025.7,
+     "pct_saldo": 0.0958
+    },
+    {
+     "fila": "Deficiencias en el expediente técnico",
+     "n": 158,
+     "pct_n": 0.0706,
+     "costo_act": 5095400809.75,
+     "pct_costo": 0.0751,
+     "saldo_inv": 3390687768.88,
+     "pct_saldo": 0.1104
+    },
+    {
+     "fila": "Abandono de obra",
+     "n": 100,
+     "pct_n": 0.0447,
+     "costo_act": 1187764974.33,
+     "pct_costo": 0.0175,
+     "saldo_inv": 960176343.53,
+     "pct_saldo": 0.0313
+    },
+    {
+     "fila": "Incumplimiento del pago de valorizaciones u otros",
+     "n": 81,
+     "pct_n": 0.0362,
+     "costo_act": 3798759222.01,
+     "pct_costo": 0.056,
+     "saldo_inv": 2969988947.5,
+     "pct_saldo": 0.0967
+    },
+    {
+     "fila": "Conflictos sociales",
+     "n": 73,
+     "pct_n": 0.0326,
+     "costo_act": 771734754.74,
+     "pct_costo": 0.0114,
+     "saldo_inv": 380833898.91,
+     "pct_saldo": 0.0124
+    },
+    {
+     "fila": "Eventos climáticos",
+     "n": 73,
+     "pct_n": 0.0326,
+     "costo_act": 610801220.35,
+     "pct_costo": 0.009,
+     "saldo_inv": 225725111.42,
+     "pct_saldo": 0.0074
+    },
+    {
+     "fila": "Desabastecimiento sostenido de materiales",
+     "n": 70,
+     "pct_n": 0.0313,
+     "costo_act": 299877202.39,
+     "pct_costo": 0.0044,
+     "saldo_inv": 76680877.88,
+     "pct_saldo": 0.0025
+    },
+    {
+     "fila": "Disponibilidad de terreno",
+     "n": 55,
+     "pct_n": 0.0246,
+     "costo_act": 1215265668.41,
+     "pct_costo": 0.0179,
+     "saldo_inv": 802974630.62,
+     "pct_saldo": 0.0262
+    },
+    {
+     "fila": "Falta de permisos, licencias y autorizaciones",
+     "n": 40,
+     "pct_n": 0.0179,
+     "costo_act": 398907488.79,
+     "pct_costo": 0.0059,
+     "saldo_inv": 243339499.5,
+     "pct_saldo": 0.0079
+    },
+    {
+     "fila": "Interferencias",
+     "n": 36,
+     "pct_n": 0.016,
+     "costo_act": 433762210.48,
+     "pct_costo": 0.0064,
+     "saldo_inv": 278806632.96,
+     "pct_saldo": 0.0091
+    },
+    {
+     "fila": "Otras situaciones imprevisibles posteriores al perfeccionamiento del contrato",
+     "n": 8,
+     "pct_n": 0.0036,
+     "costo_act": 61757176.3,
+     "pct_costo": 0.0009,
+     "saldo_inv": 23714329.01,
+     "pct_saldo": 0.0008
+    },
+    {
+     "fila": "Falta de personal clave",
+     "n": 6,
+     "pct_n": 0.0027,
+     "costo_act": 58053244.33,
+     "pct_costo": 0.0009,
+     "saldo_inv": 19317226.88,
+     "pct_saldo": 0.0006
+    },
+    {
+     "fila": "Otros",
+     "n": 197,
+     "pct_n": 0.088,
+     "costo_act": 4991203012.57,
+     "pct_costo": 0.0736,
+     "saldo_inv": 1067357751.44,
+     "pct_saldo": 0.0348
+    },
+    {
+     "fila": "Total",
+     "n": 2238,
+     "pct_n": 1.0,
+     "costo_act": 67852656825.33,
+     "pct_costo": 1.0,
+     "saldo_inv": 30700203038.62,
+     "pct_saldo": 1.0
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "pagina": 12,
+   "titulo": "Obras públicas paralizadas según el evento registrado en Infobras, por nivel de gobierno y costo actualizado",
+   "fuente": "Infobras",
+   "filas": [
+    {
+     "fila": "Proceso Normal",
+     "gn_n": 234,
+     "gn_costo": 33765025865.26,
+     "gr_n": 245,
+     "gr_costo": 7711751487.6,
+     "gl_n": 1464,
+     "gl_costo": 9822496485.06,
+     "n": 1943,
+     "costo_act": 51299273837.92
+    },
+    {
+     "fila": "Reconstrucción con Cambios",
+     "gn_n": 110,
+     "gn_costo": 6374266306.43,
+     "gr_n": 15,
+     "gr_costo": 735184581.55,
+     "gl_n": 64,
+     "gl_costo": 689315911.18,
+     "n": 189,
+     "costo_act": 7798766799.16
+    },
+    {
+     "fila": "Emblemáticas",
+     "gn_n": 18,
+     "gn_costo": 1941355411.96,
+     "gr_n": 27,
+     "gr_costo": 4337919321.02,
+     "gl_n": 42,
+     "gl_costo": 1458766644.78,
+     "n": 87,
+     "costo_act": 7738041377.76
+    },
+    {
+     "fila": "Reactivación Económica",
+     "gn_n": 1,
+     "gn_costo": 449601941.93,
+     "gr_n": 7,
+     "gr_costo": 275529526.03,
+     "gl_n": 11,
+     "gl_costo": 291443342.53,
+     "n": 19,
+     "costo_act": 1016574810.49
+    },
+    {
+     "fila": "Total",
+     "gn_n": 363,
+     "gn_costo": 42530249525.58,
+     "gr_n": 294,
+     "gr_costo": 13060384916.2,
+     "gl_n": 1581,
+     "gl_costo": 12262022383.55,
+     "n": 2238,
+     "costo_act": 67852656825.33
+    }
+   ]
+  },
+  {
+   "num": 11,
+   "pagina": 12,
+   "titulo": "Obras públicas paralizadas según modalidad de ejecución (solo administración directa y contrata)",
+   "fuente": "Infobras",
+   "filas": [
+    {
+     "fila": "Administración directa",
+     "gn_n": 27,
+     "gn_costo": 393584833.52,
+     "gr_n": 90,
+     "gr_costo": 3164706069.39,
+     "gl_n": 999,
+     "gl_costo": 4196067480.99,
+     "n": 1116,
+     "pct_n": 0.509,
+     "costo_act": 7754358383.9
+    },
+    {
+     "fila": "Contrata",
+     "gn_n": 299,
+     "gn_costo": 37984517402.65,
+     "gr_n": 202,
+     "gr_costo": 9876885816.9,
+     "gl_n": 576,
+     "gl_costo": 7912715222.49,
+     "n": 1077,
+     "pct_n": 0.491,
+     "costo_act": 55774118442.04
+    },
+    {
+     "fila": "Total",
+     "gn_n": 326,
+     "gn_costo": 38378102236.17,
+     "gr_n": 292,
+     "gr_costo": 13041591886.29,
+     "gl_n": 1575,
+     "gl_costo": 12108782703.48,
+     "n": 2193,
+     "pct_n": 1.0,
+     "costo_act": 63528476825.94
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "pagina": 13,
+   "titulo": "Asignación de PIM 2026",
+   "fuente": "Consulta Avanzada de Inversiones del Banco de Inversiones",
+   "filas": [
+    {
+     "fila": "Con PIM 2026 (SI)",
+     "n": 763,
+     "pct_n": 0.3409,
+     "costo_act": 56273245487.44,
+     "pct_costo": 0.8293,
+     "pim2026": 3534762642.0
+    },
+    {
+     "fila": "Sin PIM 2026 (NO, incluye obras sin CUI)",
+     "n": 1475,
+     "pct_n": 0.6591,
+     "costo_act": 11579411337.89,
+     "pct_costo": 0.1707,
+     "pim2026": null
+    },
+    {
+     "fila": "Total",
+     "n": 2238,
+     "pct_n": 1.0,
+     "costo_act": 67852656825.33,
+     "pct_costo": 1.0,
+     "pim2026": 3534762642.0
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "pagina": 13,
+   "titulo": "Asignación de PIM 2026 por Departamento",
+   "fuente": "Consulta Avanzada de Inversiones del Banco de Inversiones",
+   "filas": [
+    {
+     "fila": "Amazonas",
+     "con_pim_n": 22,
+     "con_pim_pct": 0.5,
+     "sin_pim_n": 22,
+     "sin_pim_pct": 0.5,
+     "n": 44
+    },
+    {
+     "fila": "Ancash",
+     "con_pim_n": 76,
+     "con_pim_pct": 0.4419,
+     "sin_pim_n": 96,
+     "sin_pim_pct": 0.5581,
+     "n": 172
+    },
+    {
+     "fila": "Apurímac",
+     "con_pim_n": 29,
+     "con_pim_pct": 0.3258,
+     "sin_pim_n": 60,
+     "sin_pim_pct": 0.6742,
+     "n": 89
+    },
+    {
+     "fila": "Arequipa",
+     "con_pim_n": 48,
+     "con_pim_pct": 0.48,
+     "sin_pim_n": 52,
+     "sin_pim_pct": 0.52,
+     "n": 100
+    },
+    {
+     "fila": "Ayacucho",
+     "con_pim_n": 45,
+     "con_pim_pct": 0.2727,
+     "sin_pim_n": 120,
+     "sin_pim_pct": 0.7273,
+     "n": 165
+    },
+    {
+     "fila": "Cajamarca",
+     "con_pim_n": 43,
+     "con_pim_pct": 0.3359,
+     "sin_pim_n": 85,
+     "sin_pim_pct": 0.6641,
+     "n": 128
+    },
+    {
+     "fila": "Cusco",
+     "con_pim_n": 81,
+     "con_pim_pct": 0.2225,
+     "sin_pim_n": 283,
+     "sin_pim_pct": 0.7775,
+     "n": 364
+    },
+    {
+     "fila": "Huancavelica",
+     "con_pim_n": 29,
+     "con_pim_pct": 0.3118,
+     "sin_pim_n": 64,
+     "sin_pim_pct": 0.6882,
+     "n": 93
+    },
+    {
+     "fila": "Huánuco",
+     "con_pim_n": 31,
+     "con_pim_pct": 0.4189,
+     "sin_pim_n": 43,
+     "sin_pim_pct": 0.5811,
+     "n": 74
+    },
+    {
+     "fila": "Ica",
+     "con_pim_n": 14,
+     "con_pim_pct": 0.4828,
+     "sin_pim_n": 15,
+     "sin_pim_pct": 0.5172,
+     "n": 29
+    },
+    {
+     "fila": "Junin",
+     "con_pim_n": 33,
+     "con_pim_pct": 0.3837,
+     "sin_pim_n": 53,
+     "sin_pim_pct": 0.6163,
+     "n": 86
+    },
+    {
+     "fila": "La Libertad",
+     "con_pim_n": 48,
+     "con_pim_pct": 0.5393,
+     "sin_pim_n": 41,
+     "sin_pim_pct": 0.4607,
+     "n": 89
+    },
+    {
+     "fila": "Lambayeque",
+     "con_pim_n": 28,
+     "con_pim_pct": 0.4242,
+     "sin_pim_n": 38,
+     "sin_pim_pct": 0.5758,
+     "n": 66
+    },
+    {
+     "fila": "Lima",
+     "con_pim_n": 55,
+     "con_pim_pct": 0.3107,
+     "sin_pim_n": 122,
+     "sin_pim_pct": 0.6893,
+     "n": 177
+    },
+    {
+     "fila": "Loreto",
+     "con_pim_n": 16,
+     "con_pim_pct": 0.4706,
+     "sin_pim_n": 18,
+     "sin_pim_pct": 0.5294,
+     "n": 34
+    },
+    {
+     "fila": "Madre de Dios",
+     "con_pim_n": 8,
+     "con_pim_pct": 0.3478,
+     "sin_pim_n": 15,
+     "sin_pim_pct": 0.6522,
+     "n": 23
+    },
+    {
+     "fila": "Moquegua",
+     "con_pim_n": 11,
+     "con_pim_pct": 0.2683,
+     "sin_pim_n": 30,
+     "sin_pim_pct": 0.7317,
+     "n": 41
+    },
+    {
+     "fila": "P. C. del Callao",
+     "con_pim_n": 3,
+     "con_pim_pct": 0.4286,
+     "sin_pim_n": 4,
+     "sin_pim_pct": 0.5714,
+     "n": 7
+    },
+    {
+     "fila": "Pasco",
+     "con_pim_n": 9,
+     "con_pim_pct": 0.3,
+     "sin_pim_n": 21,
+     "sin_pim_pct": 0.7,
+     "n": 30
+    },
+    {
+     "fila": "Piura",
+     "con_pim_n": 51,
+     "con_pim_pct": 0.4679,
+     "sin_pim_n": 58,
+     "sin_pim_pct": 0.5321,
+     "n": 109
+    },
+    {
+     "fila": "Puno",
+     "con_pim_n": 41,
+     "con_pim_pct": 0.1767,
+     "sin_pim_n": 191,
+     "sin_pim_pct": 0.8233,
+     "n": 232
+    },
+    {
+     "fila": "San Martin",
+     "con_pim_n": 8,
+     "con_pim_pct": 0.5333,
+     "sin_pim_n": 7,
+     "sin_pim_pct": 0.4667,
+     "n": 15
+    },
+    {
+     "fila": "Tacna",
+     "con_pim_n": 20,
+     "con_pim_pct": 0.4878,
+     "sin_pim_n": 21,
+     "sin_pim_pct": 0.5122,
+     "n": 41
+    },
+    {
+     "fila": "Tumbes",
+     "con_pim_n": 2,
+     "con_pim_pct": 0.3333,
+     "sin_pim_n": 4,
+     "sin_pim_pct": 0.6667,
+     "n": 6
+    },
+    {
+     "fila": "Ucayali",
+     "con_pim_n": 12,
+     "con_pim_pct": 0.5,
+     "sin_pim_n": 12,
+     "sin_pim_pct": 0.5,
+     "n": 24
+    },
+    {
+     "fila": "Total",
+     "con_pim_n": 763,
+     "con_pim_pct": 0.3409,
+     "sin_pim_n": 1475,
+     "sin_pim_pct": 0.6591,
+     "n": 2238
+    }
+   ]
+  },
+  {
+   "num": 14,
+   "pagina": 13,
+   "titulo": "Total de servicios de control efectuados",
+   "fuente": "Sistemas de servicios de control de la CGR",
+   "filas": [
+    {
+     "fila": "Control Previo",
+     "n": 43,
+     "pct_n": 0.012
+    },
+    {
+     "fila": "Control Simultáneo",
+     "n": 3383,
+     "pct_n": 0.9447
+    },
+    {
+     "fila": "Control Posterior",
+     "n": 155,
+     "pct_n": 0.0433
+    },
+    {
+     "fila": "Total",
+     "n": 3581,
+     "pct_n": 1.0
+    }
+   ]
+  },
+  {
+   "num": 15,
+   "pagina": 14,
+   "titulo": "Servicios de control por nivel de gobierno",
+   "fuente": "Sistemas de servicios de control de la CGR",
+   "filas": [
+    {
+     "fila": "Control Previo",
+     "gn_n": 30,
+     "gn_pct": 0.0084,
+     "gl_n": 6,
+     "gl_pct": 0.0017,
+     "gr_n": 7,
+     "gr_pct": 0.002,
+     "n": 43,
+     "pct_n": 0.012
+    },
+    {
+     "fila": "Control Simultáneo",
+     "gn_n": 932,
+     "gn_pct": 0.2603,
+     "gl_n": 1812,
+     "gl_pct": 0.506,
+     "gr_n": 639,
+     "gr_pct": 0.1784,
+     "n": 3383,
+     "pct_n": 0.9447
+    },
+    {
+     "fila": "Control Posterior",
+     "gn_n": 27,
+     "gn_pct": 0.0075,
+     "gl_n": 92,
+     "gl_pct": 0.0257,
+     "gr_n": 36,
+     "gr_pct": 0.0101,
+     "n": 155,
+     "pct_n": 0.0433
+    },
+    {
+     "fila": "Total",
+     "gn_n": 989,
+     "gn_pct": 0.2762,
+     "gl_n": 1910,
+     "gl_pct": 0.5334,
+     "gr_n": 682,
+     "gr_pct": 0.1904,
+     "n": 3581,
+     "pct_n": 1.0
+    }
+   ]
+  },
+  {
+   "num": 16,
+   "pagina": 14,
+   "titulo": "Servicios de control a obras públicas paralizadas, por departamento",
+   "fuente": "Sistemas de servicios de control de la CGR",
+   "nota": "(*) 24 Servicios de Control Simultáneo se ejecutaron a más de una obra en más de un departamento, identificándose un total de 3,433 registros de servicios de Control Simultáneo. Descontando dichas reiteraciones, se identifican 3,383 servicios de Control Simultáneo únicos a nivel nacional.",
+   "filas": [
+    {
+     "fila": "Amazonas",
+     "previo": 12,
+     "simultaneo": 126,
+     "posterior": 3,
+     "n": 141
+    },
+    {
+     "fila": "Áncash",
+     "previo": 2,
+     "simultaneo": 340,
+     "posterior": 11,
+     "n": 353
+    },
+    {
+     "fila": "Apurímac",
+     "previo": null,
+     "simultaneo": 148,
+     "posterior": 7,
+     "n": 155
+    },
+    {
+     "fila": "Arequipa",
+     "previo": 1,
+     "simultaneo": 171,
+     "posterior": 3,
+     "n": 175
+    },
+    {
+     "fila": "Ayacucho",
+     "previo": 1,
+     "simultaneo": 155,
+     "posterior": 11,
+     "n": 167
+    },
+    {
+     "fila": "Cajamarca",
+     "previo": 1,
+     "simultaneo": 161,
+     "posterior": 4,
+     "n": 166
+    },
+    {
+     "fila": "Cusco",
+     "previo": 13,
+     "simultaneo": 291,
+     "posterior": 8,
+     "n": 312
+    },
+    {
+     "fila": "Huancavelica",
+     "previo": null,
+     "simultaneo": 108,
+     "posterior": 15,
+     "n": 123
+    },
+    {
+     "fila": "Huánuco",
+     "previo": 1,
+     "simultaneo": 124,
+     "posterior": 4,
+     "n": 129
+    },
+    {
+     "fila": "Ica",
+     "previo": 1,
+     "simultaneo": 42,
+     "posterior": 10,
+     "n": 53
+    },
+    {
+     "fila": "Junín",
+     "previo": null,
+     "simultaneo": 106,
+     "posterior": 5,
+     "n": 111
+    },
+    {
+     "fila": "La Libertad",
+     "previo": 2,
+     "simultaneo": 264,
+     "posterior": 7,
+     "n": 273
+    },
+    {
+     "fila": "Lambayeque",
+     "previo": null,
+     "simultaneo": 133,
+     "posterior": 7,
+     "n": 140
+    },
+    {
+     "fila": "Lima",
+     "previo": 3,
+     "simultaneo": 281,
+     "posterior": 15,
+     "n": 299
+    },
+    {
+     "fila": "Loreto",
+     "previo": null,
+     "simultaneo": 31,
+     "posterior": null,
+     "n": 31
+    },
+    {
+     "fila": "Madre de Dios",
+     "previo": null,
+     "simultaneo": 21,
+     "posterior": 4,
+     "n": 25
+    },
+    {
+     "fila": "Moquegua",
+     "previo": null,
+     "simultaneo": 43,
+     "posterior": 2,
+     "n": 45
+    },
+    {
+     "fila": "P. C. del Callao",
+     "previo": null,
+     "simultaneo": 12,
+     "posterior": 2,
+     "n": 14
+    },
+    {
+     "fila": "Pasco",
+     "previo": null,
+     "simultaneo": 41,
+     "posterior": 1,
+     "n": 42
+    },
+    {
+     "fila": "Piura",
+     "previo": 4,
+     "simultaneo": 313,
+     "posterior": 17,
+     "n": 334
+    },
+    {
+     "fila": "Puno",
+     "previo": 1,
+     "simultaneo": 151,
+     "posterior": 4,
+     "n": 156
+    },
+    {
+     "fila": "San Martín",
+     "previo": null,
+     "simultaneo": 66,
+     "posterior": 1,
+     "n": 67
+    },
+    {
+     "fila": "Tacna",
+     "previo": 1,
+     "simultaneo": 244,
+     "posterior": 9,
+     "n": 254
+    },
+    {
+     "fila": "Tumbes",
+     "previo": null,
+     "simultaneo": 15,
+     "posterior": 2,
+     "n": 17
+    },
+    {
+     "fila": "Ucayali",
+     "previo": null,
+     "simultaneo": 46,
+     "posterior": 3,
+     "n": 49
+    },
+    {
+     "fila": "Total",
+     "previo": 43,
+     "simultaneo": 3383,
+     "posterior": 155,
+     "n": 3581
+    }
+   ]
+  }
+ ],
+ "evolucion_historica": {
+  "en_informe": false,
+  "nota": "El informe no compara con cortes anteriores; la serie histórica proviene de otros informes (ver data/historico.json)."
+ },
+ "conclusiones": [
+  {
+   "n": 1,
+   "texto": "Al 30 de setiembre de 2026, se registra un total de 2,238 obras públicas paralizadas a nivel nacional, con un costo de inversión actualizado de S/ 67,852 millones, de los cuales falta ejecutar un saldo superior a S/ 30,700 millones.",
+   "pagina": 15
+  },
+  {
+   "n": 2,
+   "texto": "En el ámbito territorial, los departamentos que concentran la mayor cantidad de obras públicas paralizadas son Cusco (364), Puno (232), Lima (177), Áncash (172) y Ayacucho (165), los cuales agrupan el 49.60% del total nacional.",
+   "pagina": 15
+  },
+  {
+   "n": 3,
+   "texto": "Respecto a la distribución por niveles de gobierno, los gobiernos locales concentran el mayor número de obras públicas paralizadas con 1,581 intervenciones (70.64%), por un monto de inversión de S/ 12,262.02 millones; seguidos por el Gobierno Nacional con 363 obras (16.22%) y una inversión de S/ 42,530.25 millones; y los gobiernos regionales con 294 obras (13.14%), cuyo costo de inversión asciende a S/ 13,060.38 millones.",
+   "pagina": 15
+  },
+  {
+   "n": 4,
+   "texto": "A nivel sectorial, el Sector de Transportes y Comunicaciones concentra 610 obras públicas paralizadas (27.26% del total nacional), de las cuales 469 corresponden al Gobierno Local, 66 al Gobierno Regional y 75 al Gobierno Nacional.",
+   "pagina": 15
+  },
+  {
+   "n": 5,
+   "texto": "En cuanto a las modalidades de ejecución, el 49.87% (1,116) de las 2,238 obras paralizadas se ejecutan por administración directa, el 48.12% (1,077) por contrata, el 1.03% mediante núcleos ejecutores y el 0.98% (22) bajo otras modalidades de ejecución.",
+   "pagina": 15
+  },
+  {
+   "n": 6,
+   "texto": "Según lo declarado por las entidades públicas, las principales causas de paralización están vinculadas a la falta de recursos financieros y liquidez (27.79%), incumplimiento contractual (24.62%) y por discrepancias, controversias y arbitraje (7.51%), entre otras causas.",
+   "pagina": 15
+  },
+  {
+   "n": 7,
+   "texto": "Respecto a las intervenciones vinculadas a eventos asociados, se identificaron 189 obras públicas paralizadas provenientes de la Reconstrucción con Cambios, con un importe de inversión de S/ 7,798.77 millones.",
+   "pagina": 15
+  },
+  {
+   "n": 8,
+   "texto": "En materia presupuestal, 763 de las 2,238 obras públicas paralizadas (34,09%) registran asignación presupuestal en el PIM 2026, por un monto conjunto de S/ 3,534.76 millones, mientras que 1,475 obras (65,91%) no registran dicha asignación en la fuente consultada, incluidas aquellas que no cuentan con Código Único de Inversiones.",
+   "pagina": 15
+  },
+  {
+   "n": 9,
+   "texto": "Finalmente, se identificaron 3,581 servicios de control concluidos y vinculados a las obras públicas paralizadas a nivel nacional, de los cuales 3,383 (94,47%) corresponden a Control Simultáneo, 155 (4,33%) a Control Posterior y 43 (1,20%) a Control Previo. Respecto de los servicios de Control Simultáneo, 1,812 se vinculan a obras del Gobierno Local, 932 al Gobierno Nacional y 639 al Gobierno Regional, evidenciando el predominio de esta modalidad de control en los tres niveles de gobierno.",
+   "pagina": 15
+  }
+ ],
+ "recomendaciones": {
+  "en_informe": false,
+  "nota": "El informe N° 003-2026-CG/SESNC no tiene sección de recomendaciones: termina en \"4. CONCLUSIONES\" (p. 15) y anexos (p. 16)."
+ },
+ "paginas_texto": [
+  {
+   "pagina": 1,
+   "texto": "INFORME DE OBRAS PARALIZADAS EN EL TERRITORIO\nSETIEMBRE\n2026\nN° 003-2026-CG/SESNC\nSubgerencia de Seguimiento y Evaluación del Sistema Nacional de Control Lima, noviembre 2026\n1"
+  },
+  {
+   "pagina": 2,
+   "texto": "Tabla de contenido\n1. GENERALIDADES ................................................................................................ 3\n1.1. Marco normativo que regula la inversión pública ........................................... 3\n1.2. Modalidades de implementación de las inversiones ...................................... 4\n1.3. Definiciones importantes ............................................................................... 6\n1.4 Fuentes de información consultadas ............................................................. 7\n2. LAS OBRAS PÚBLICAS PARALIZADAS ............................................................ 7\n2.1. Definición de obra pública paralizada ............................................................ 7\n2.2. Obras públicas paralizadas en el territorio nacional ....................................... 8\n2.3. Obras públicas paralizadas por nivel de gobierno ......................................... 9\n2.4. Obras públicas paralizadas por sector de gobierno ....................................... 9\n2.5. Obras públicas paralizadas por modalidad de ejecución ............................... 9\n2.6. Obras públicas paralizadas por rangos de costo de inversión actualizados . 10\n2.7. Avance físico de las obras públicas paralizadas .......................................... 10\n2.8. Obras públicas paralizadas según su causal de paralización ...................... 11\n2.9. Obras públicas paralizadas según evento asociado .................................... 12\n2.10. Obras públicas paralizadas por administración directa o por contrata ......... 12\n2.11. Obras públicas paralizadas según asignación de PIM 2026 ........................ 12\n3. SERVICIOS DE CONTROL EFECTUADOS A LAS REGIONES CON OBRAS\nPÚBLICAS PARALIZADAS ................................................................................ 13\n4. CONCLUSIONES ................................................................................................ 15\nANEXOS .................................................................................................................... 16\nANEXO N.° 01 - Base de datos con la lista de obras públicas paralizadas en el\nterritorio nacional. .................................................................................................... 16\nANEXO N.°02 - Base de datos con el listado de servicios de control efectuados a las\nobras públicas paralizadas. ..................................................................................... 16\n2"
+  },
+  {
+   "pagina": 3,
+   "texto": "1. GENERALIDADES\n1.1. Marco normativo que regula la inversión pública\nEn el Perú, la inversión pública se regula a través de dos sistemas del sector público: el\nSistema Nacional de Programación Multianual y Gestión de Inversiones (SNPMGI), conocido\ncomo Invierte.pe y el Sistema Nacional de Promoción de la Inversión Privada (SNPIP), los\ncuales se detallan a continuación.\na) El Sistema Nacional de Programación Multianual y Gestión de Inversiones\n(Invierte.pe)\nEs un sistema administrativo cuya finalidad es orientar el uso de los recursos públicos\ndestinados a la inversión hacia el cierre de brechas de infraestructura o de acceso a\nservicios públicos, contribuyendo al desarrollo del país. Invierte.pe es de aplicación\nobligatoria para todas las entidades y empresas del sector público no financiero en los\ntres niveles de gobierno (nacional, regional y local). En ese sentido, toda inversión\nfinanciada total o parcialmente con recursos públicos debe sujetarse a las cuatro fases\ndel Ciclo de Inversión: Programación Multianual de Inversiones, Formulación y\nEvaluación, Ejecución y Funcionamiento.\nb) El Sistema Nacional de Promoción de la Inversión Privada (SNPIP)\nEs un sistema funcional que establece los principios, normas, procedimientos y\nlineamientos técnico-normativos orientados a fomentar la participación del capital\nprivado en proyectos de interés público. Se implementa principalmente a través de dos\nmodalidades: las Asociaciones Público-Privadas (APP) y los Proyectos en Activos.\nAsimismo, incorpora el mecanismo de Obras por Impuestos (OxI), mediante el cual las\nempresas privadas financian y ejecutan directamente inversiones públicas (proyectos de\ninversión e IOARR) previamente priorizadas por las entidades públicas, recuperando el\nmonto invertido a través de certificados aplicables al pago de su impuesto a la renta.\nTanto el Sistema Invierte.pe como el SNPIP se encuentran bajo la rectoría del Ministerio de\nEconomía y Finanzas (MEF). El primero es conducido por la Dirección General de\nProgramación Multianual de Inversiones (DGPMI), mientras que el segundo está a cargo de\nla Dirección General de Política de Promoción de la Inversión Privada (DGPPIP). Ambos\nsistemas se articulan de manera complementaria: cuando un proyecto con participación\nprivada involucra recursos públicos, se rige por su normativa específica de promoción sin\nperjuicio de cumplir con las fases y disposiciones del Ciclo de Inversión de Invierte.pe.\nTabla 1. Marco normativo para la ejecución de inversiones\nSistema Nacional de Programación Multianual y Gestión de Inversiones\nSistema Nacional de Promoción de la Inversión Privada (SNPIP)\nProyectos en\nInversión Pública APP OxI\nactivos\n• D. L. N° 1252 que • Ley N° 32441, • D. L. N° 1362 que • Ley N° 29230,\ncrea el Sistema Ley que regula la regula la Ley que impulsa\nNacional de promoción de la promoción de la la inversión\nProgramación inversión privada inversión privada pública regional y\nMultianual y mediante mediante local con\nGestión de Asociaciones Asociaciones participación del\nInversiones y sus Público Privadas Público Privadas sector privado y\nmodificatorias. y Proyectos en y Proyectos en sus\nActivos, y sus Activos. modificatorias.\n• R. D. Nº 001- modificatorias. • D. S. N° 240- • D. S. N° 036-\n2019-EF/63.01 • D. S. N° 316- 2018-EF que 2017-EF, que\nque aprueba la 2025-EF, que aprueba el aprueba el\nDirectiva Nº 001- aprueba el Reglamento del Reglamento de la\n3"
+  },
+  {
+   "pagina": 4,
+   "texto": "Proyectos en\nInversión Pública APP OxI\nactivos\n2019-EF/63.01, Reglamento de la D. L. N° 1362, el Ley que impulsa\nDirectiva General Ley N° 32441, y cual regula la la inversión\ndel Sistema sus Promoción de la pública regional y\nNacional de modificatorias. Inversión Privada local con\nProgramación mediante participación del\nMultianual y Asociaciones sector privado y\nGestión de Público Privadas sus\nInversiones y sus y Proyectos en modificatorias.\nmodificatorias Activos.\n• D. S. N° 294-\n2018-EF, que\naprueba el Texto\nÚnico Ordenado\nde la Ley N°\n29230.\n• D. S. N° 038-\n2026-EF, que\naprueba el\nReglamento de la\nLey N° 29230, y\nsus\nmodificatorias.\n1.2. Modalidades de implementación de las inversiones\nConsiderando el marco normativo descrito anteriormente, las inversiones públicas pueden\nejecutarse bajo dos distintas modalidades:\na) Administración Directa: La entidad pública ejecuta la obra utilizando sus propios\nrecursos presupuestales, personal técnico-administrativo, infraestructura, equipos y\nmaquinaria.\nb) Administración Indirecta: La entidad encarga la ejecución de la inversión a un tercero\nmediante distintos mecanismos:\n▪ Por Contrata: La entidad pública selecciona y contrata a una empresa privada\n(contratista) para ejecutar una obra, bajo el marco de la Ley General de\nContrataciones Públicas1.\n▪ Obras por Impuestos (OxI): Empresas privadas financian y ejecutan directamente\ninversiones públicas previamente priorizadas, recuperando el monto invertido\nmediante certificados aplicables contra su impuesto a la renta.\n▪ Asociaciones Público-Privadas (APP): Participación de capital privado en el\ndiseño, financiamiento, construcción, y mantenimiento de infraestructura o servicios\npúblicos a largo plazo.\n▪ Núcleos Ejecutores: La propia comunidad organizada, constituida con personería\njurídica de derecho privado, gestiona el financiamiento y ejecuta intervenciones de\ninfraestructura social básica, productiva o natural, principalmente en ámbitos rurales.\n▪ Gobierno a gobierno (G2G): El Estado peruano contrata directamente a otro\ngobierno extranjero para ejecutar obras, servicios o gestionar proyectos complejos\nbajo estándares internacionales, fuera del ámbito de la Ley General de\nContrataciones Públicas.\nA continuación, se detallan las principales modalidades aplicables a la ejecución de inversión\npública, junto con su marco normativo y características:\n1 Se rige por la Ley General de Contrataciones Públicas o por las políticas de contratación del ente cooperante.\n4"
+  },
+  {
+   "pagina": 5,
+   "texto": "Tabla 2. Modalidades de ejecución de la inversión pública\nLey o norma\nModalidad Definición Características\nespecífica\n1. Administración Directiva Nº017- Modalidad en la cual la • Contar con el Expediente\ndirecta 2023-CG/GMPL entidad ejecuta la obra Técnico aprobado por el nivel\naprobada con utilizando sus propios competente.\nResolución de recursos presupuestales, • La obra no es ejecutada por\nContraloría N°432- capacidad técnico- terceros o privados (salvo\n2023-CG del 22 de administrativa, componentes específicos\ndiciembre de 2023 infraestructura, equipos o como la supervisión o\nmaquinarias, conforme a la adquisiciones puntuales).\nnaturaleza y complejidad del • Exige disponibilidad\nproyecto. presupuestal, personal técnico\ny maquinaria operativa.\n• La entidad asume la totalidad\nde la responsabilidad técnica y\nadministrativa de la ejecución.\n2. Por Ley N°32069, Ley Proceso mediante el cual una • El contratista ejecuta la obra a\nAdministración General de entidad contrata a un cambio de una retribución\nIndirecta: Contrataciones proveedor privado para periódica según avances\nPor contrata Públicas (publicada ejecutar una obra pública físicos (valorizaciones).\nel 24 de junio de (edificaciones, estructuras, • En el esquema tradicional, el\n2024 y vigente excavación, perforaciones, contratista asume los riesgos\ndesde el 22 de abril carreteras, saneamiento, constructivos, mientras que la\nde 2025). puentes, entre otros), entidad retiene los riesgos de\nReglamento buscando las mejores diseño.\naprobado por D.S. condiciones de valor por • Se rige por principios de libre\nN°009-2025-EF (22 dinero, para cumplir la concurrencia, transparencia y\nde enero de 2025) y finalidad pública. enfoque de gestión por\nmodificatorias (D.S. resultados.\nN °001-2026-EF).\nPor Administración Ley Nº 31015, Ley Organización constituida por • Emplea mecanismos de\nIndirecta: que autoriza la la población beneficiaria gestión comunal y aporte local\nNúcleos ejecutores ejecución de para gestionar el (mano de obra, terrenos o\nintervenciones en financiamiento – otorgado insumos).\ninfraestructura bajo la modalidad de • Responde directamente a\nsocial básica, “donación con cargo” - y necesidades priorizadas por la\nproductiva y natural, ejecutar proyectos de comunidad.\nmediante núcleos infraestructura social básica, • Posee personería jurídica de\nejecutores. productiva o natural, derecho privado, por lo que\nLey Nº 30533, Ley rindiendo cuentas por los sus adquisiciones no se\nque autoriza al gastos realizados. sujetan a la Ley General de\nMinisterio de Contrataciones Públicas.\nVivienda,\nConstrucción y\nSaneamiento a\nrealizar\nintervenciones a\ntravés de núcleos\nejecutores.\nOtras normas\nespecíficas.\n5"
+  },
+  {
+   "pagina": 6,
+   "texto": "Ley o norma\nModalidad Definición Características\nespecífica\nPor Administración Décima Disposición Mecanismo mediante el cual • Incorpora transferencia de\nIndirecta: Complementaria el Estado peruano contrata conocimiento (know how) y\nGobierno a Gobierno Final de la Ley directamente a un gobierno buenas prácticas\n32069: Ley General extranjero para ejecutar • Excluido del ámbito de\nde Contrataciones obras, servicios o gestionar aplicación de la Ley General\nPúblicas. proyectos complejos, fuera de Contrataciones Públicas.\nNormas y principios de los procesos de licitación • Incluye asistencia técnica a\ndel derecho y convencionales. Buscan través de una oficina de\ncomercio asegurar transparencia, Gestión de Proyectos - Project\ninternacional, y eficiencia y transferencia de Management Office (PMO).\ndecretos supremos conocimientos técnicos, • Aplica esquemas ágiles de\nautoritativos garantizando la calidad con contratación, orientados a\ne specíficos. estándares internacionales. reducir plazos, costos y\nr iesgos.\nFuente: Sitio web del Ministerio de Economía y Finanzas, apartados de Inversión Pública e Inversión Privada\n1.3. Definiciones importantes\nAntes de desarrollar el análisis estadístico descriptivo de los numerales siguientes, resulta\npertinente precisar los conceptos fundamentales vinculados a las inversiones públicas. Estas\ndefiniciones se encuentran establecidas en el Reglamento del Decreto Legislativo N°12522 y\nla Directiva General del Sistema Nacional de Programación Multianual y Gestión de\nInversiones3, y se detallan a continuación:\n• Brecha de infraestructura o de acceso a servicios: Es la diferencia entre la demanda\ndel servicio público y su oferta optimizada disponible, en un determinado momento y\námbito geográfico, que puede ser expresada en términos de cobertura y calidad.\n• Inversiones: Son intervenciones temporales que comprenden a los programas de\ninversión, los proyectos de inversión y las inversiones de optimización, de ampliación\nmarginal, de rehabilitación y de reposición. No comprenden gastos de operación y\nmantenimiento.\n• Proyecto de inversión: Corresponde a intervenciones temporales que se financian,\ntotal o parcialmente, con recursos públicos, destinadas a la formación de capital físico,\nhumano, institucional, intelectual y/o natural, cuyo propósito es crear, ampliar, mejorar o\nrecuperar la capacidad de producción de bienes y/o servicios. Asimismo, se debe tener\nen cuenta lo siguiente:\no Su ejecución puede abarcar más de un año fiscal, conforme lo establezca su\ncronograma de ejecución tentativo previsto en la formulación y evaluación.\no No son proyectos de inversión las IOARR, así como las intervenciones que\nconstituyen gastos de operación y mantenimiento.\n• Inversiones de Optimización, de Ampliación Marginal, de Rehabilitación y de\nReposición (IOARR): Son intervenciones puntuales sobre uno o más activos\nestratégicos (AE) que integran una Unidad Productora (UP) en funcionamiento,\norientadas a adaptar el nivel de utilización de la capacidad actual o evitar la interrupción\ndel servicio público.\n• Unidad productora: Es el conjunto de recursos o factores productivos (infraestructura,\nequipos, personal, organización, capacidades de gestión, entre otros) que, articulados\n2 Decreto Legislativo que crea el Sistema Nacional de Programación Multianual y Gestión de Inversiones, aprobado mediante Decreto Supremo\nN° 140-2026-EF, publicado el 18 julio de 2026 en el Diario Oficial El Peruano.\n3 Aprobada por la Resolución Directoral Nº 001-2019-EF/63.01, publicada el 23 de enero de 2019, modificada por la Resolución Directoral N° 006-\n2020-EF/63.01, publicada el 19 de julio de 2020, y por la Resolución Directoral N° 008-2020-EF/63.01, publicada el 28 de octubre de 2020 en el\nDiario Oficial El Peruano.\n6"
+  },
+  {
+   "pagina": 7,
+   "texto": "entre sí, tienen la capacidad de proveer bienes o servicios a la población objetivo.\nConstituye el producto generado o modificado por un proyecto de inversión.\n• Concepción técnica: Se refiere a las alternativas de solución evaluadas durante la Fase\nde Formulación y Evaluación, con las que se busca lograr el objetivo central del proyecto\nde inversión correspondiente al servicio objeto de intervención, de acuerdo con los\nniveles de servicio o estándares de calidad aplicables, para lograr su contribución al\ncierre de brechas de infraestructura y/o de acceso a servicios. La concepción técnica\nimplica la verificación de la pertinencia, dimensionamiento y sostenibilidad del proyecto\nde inversión.\n• Consistencia: Es la evaluación por la cual la Unidad Formuladora (UF) corrobora,\ndurante la fase de Ejecución y previo a la aprobación del expediente técnico o documento\nequivalente, que se mantiene el objetivo central del proyecto de inversión, así como su\nconcepción técnica, económica y dimensionamiento, conforme a las condiciones que\nsustentaron su declaración de viabilidad.\n• Obra pública: Comprende la construcción, reconstrucción, mejoramiento, ampliación,\nrehabilitación, demolición, remodelación, refacción y cualquier contratación que requiera\nexpediente técnico, dirección técnica, mano de obra, materiales y/o equipos,\nrelacionados al componente de edificación o infraestructura4.\n1.4 Fuentes de información consultadas\nPara los fines de revisión del estado de las obras contenidas en el presente documento, se\nconsultaron las siguientes plataformas oficiales:\n• Sistema de Seguimiento de Inversiones (SSI): Plataforma del MEF que sistematiza la\ninformación sobre el avance de las inversiones públicas a cargo de las entidades de los\ntres niveles de gobierno, permitiendo acceder a los registros de seguimiento de ejecución\nde las inversiones (Formato N°12-B) y de cierre de inversión pública (Formato N° 09),\nentre otros.\n• Sistema Integrado de Administración Financiera (SIAF): Herramienta informática que\nsoporta la gestión financiera de las entidades públicas en los tres niveles de gobierno:\nNacional, regional y Local, registrando las operaciones de ingresos, gastos\npresupuestales, así como las transacciones financieras y patrimoniales.\n• Sistema de información de Obras Públicas (INFOBRAS): Plataforma implementada\npor la Contraloría General de la República, donde se registra, articula y publica la\ninformación sobre las obras públicas para transparentar la información de su ejecución y\nel correcto uso de los recursos públicos.\nConforme a la Directiva Nº 005-2023-CG/GMPL, las entidades de los tres niveles de\ngobierno están obligadas a registrar y actualizar mensualmente el avance físico y el\nestado de las obras que ejecutan, independientemente de la modalidad de ejecución,\nrégimen legal o fuente de financiamiento.\n2. LAS OBRAS PÚBLICAS PARALIZADAS\n2.1. Definición de obra pública paralizada\nPara efectos del seguimiento del presente informe, se define como obra pública paralizada a\naquella obra que cumple las siguientes condiciones:\n4 Definición obtenida del Reglamento de la Ley N°32069, Ley General de Contrataciones Públicas (Anexo I. Definiciones)\n7"
+  },
+  {
+   "pagina": 8,
+   "texto": "• No registra avance físico en un periodo mínimo de seis (6) meses, o cuenta con un\ncontrato resuelto o nulo no culminado5, debido a controversias, abandono,\ndeficiencias en el expediente técnico, factores climáticos, situaciones imprevisibles\nposteriores al perfeccionamiento del contrato u otras causas que ocasionen la\nsuspensión prolongada de su ejecución física.\n• Se ejecuta bajo las modalidades por contrata, administración directa, Asociaciones\nPúblico-Privadas, Obras por Impuestos, núcleos ejecutores u otras modalidades\nestablecidas por ley, que contenga un componente de edificación o infraestructura.\n2.2. Obras públicas paralizadas en el territorio nacional\nA partir de la información recopilada por las unidades orgánicas de la Contraloría General\nde la República6, y los datos registrados en el Sistema Nacional de Información de Obras\nPúblicas (INFOBRAS), el Sistema de Seguimiento de Inversiones (SSI), el Sistema Integrado\nde Administración Financiera (SIAF) y el Inventario de obras públicas paralizadas del Banco\nde Inversiones, al 30 de setiembre de 2026 se identificaron 2,238 obras públicas paralizadas\nen los tres niveles de gobierno, por un costo de inversión actualizado superior a S/ 67,852\nmillones; de los cuales falta ejecutar un saldo de más de S/ 30,700 millones.\nTabla 3. Ubicación geográfica de las obras públicas paralizadas y costos de inversión\n* Costo de Inversión\nObras paralizadas Saldo de Inversión por ejecutar\nDepartamento Actualizado\nN° % S/ % S/ %\nCusco 364 16.26% 3,419,630,976.89 5.04% 980,693,544.50 3.19%\nPuno 232 10.37% 3,335,547,285.71 4.92% 2,224,478,776.29 7.25%\nLima 177 7.91% 24,888,359,976.36 36.68% 8,672,708,376.69 28.25%\nAncash 172 7.69% 2,648,250,489.96 3.90% 1,055,057,703.47 3.44%\nAyacucho 165 7.37% 808,746,063.09 1.19% 367,028,603.03 1.20%\nCajamarca 128 5.71% 2,828,956,331.30 4.17% 1,677,422,062.39 5.46%\nPiura 109 4.86% 6,916,704,740.26 10.19% 4,401,444,129.90 14.34%\nArequipa 100 4.47% 2,585,729,806.98 3.81% 1,019,513,716.05 3.32%\nHuancavelica 93 4.16% 702,131,951.99 1.03% 316,417,596.17 1.03%\nApurímac 89 3.98% 1,485,285,650.81 2.19% 748,181,936.67 2.44%\nLa Libertad 89 3.98% 4,031,230,335.54 5.94% 1,775,659,974.90 5.78%\nJunin 86 3.84% 1,263,100,328.47 1.86% 715,700,690.31 2.33%\nHuánuco 74 3.31% 4,458,230,052.05 6.57% 2,545,355,788.95 8.29%\nLambayeque 66 2.95% 1,070,044,509.52 1.58% 265,393,089.94 0.86%\nAmazonas 44 1.97% 1,396,691,518.74 2.06% 497,683,331.18 1.62%\nMoquegua 41 1.83% 299,073,822.02 0.44% 93,347,004.31 0.30%\nTacna 41 1.83% 1,278,763,906.71 1.88% 731,980,556.27 2.38%\nLoreto 34 1.52% 1,031,308,453.01 1.52% 683,174,366.81 2.23%\nPasco 30 1.34% 522,189,079.92 0.77% 240,131,798.25 0.78%\nIca 29 1.30% 1,434,914,462.03 2.11% 833,234,923.79 2.71%\nUcayali 24 1.07% 286,651,030.96 0.42% 81,481,047.71 0.27%\nMadre de Dios 23 1.03% 241,213,091.55 0.36% 149,283,066.56 0.49%\nSan Martin 15 0.67% 611,193,052.77 0.90% 458,708,579.07 1.49%\nP. C. del Callao 7 0.31% 142,679,324.64 0.21% 81,786,681.75 0.27%\nTumbes 6 0.27% 166,030,584.05 0.24% 84,335,693.66 0.27%\nTotal 2,238 100% 67,852,656,825.33 100% 30,700,203,038.62 100%\n*El valor es obtenido de la Consulta Avanzada de Inversiones del Banco de Inversiones del MEF.\nFuente: Sistema Nacional de Obras Públicas - Infobras y Banco de Inversiones del MEF\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control (SESNC).\nFecha: 30/09/2026\nLos departamentos que concentran la mayor cantidad de obras públicas paralizadas son:\nCusco (364), Puno (232), Lima (177), Áncash (172) y Ayacucho (165), los cuales en conjunto\nrepresentan el 49.60% del total nacional.\n5 De acuerdo a la Directiva N° 004-2025-CG/VCST “Control Preventivo a las Obras Públicas Paralizadas” aprobada mediante Resolución de\nContraloría N° 220-2025-CG del 6 de junio de 2025.\n6 Las Unidades Orgánicas coordinan con los OCI sobre la ejecución de labores de seguimiento de los servicios de control o verificación de los\ndatos e información registrada por las entidades públicas en INFOBRAS.\n8"
+  },
+  {
+   "pagina": 9,
+   "texto": "2.3. Obras públicas paralizadas por nivel de gobierno\nSegún el nivel de gobierno, el Gobierno Local concentra la mayor cantidad con 1,581 obras\nparalizadas (70.64% del total), por un costo de inversión actualizado de S/ 12,262 millones.\nLe sigue el Gobierno Nacional con 363 obras paralizadas (16.22%), aunque reúne el mayor\ncosto de inversión actualizado de S/ 42,530 millones (62.68% de la inversión total). Por su\nparte, el Gobierno Regional registra 294 obras paralizadas (13.14%), con una inversión\nactualizada de S/ 13 060 millones, conforme se detalla en la siguiente tabla:\nTabla 4. Obras públicas paralizadas por nivel de gobierno\nCosto de Inversión Saldo de Inversión por\nObras paralizadas\nNivel de Gobierno Actualizado ejecutar\nN° % S/ % S/ %\nGobierno Nacional 363 16.22% 42,530,249,525.58 62.68% 16,797,713,554.70 54.72%\nGobierno Regional 294 13.14% 13,060,384,916.20 19.25% 6,948,430,234.55 22.63%\nGobierno Local 1,581 70.64% 12,262,022,383.55 18.07% 6,954,059,249.37 22.65%\nTotal 2,238 100% 67,852,656,825.33 100% 30,700,203,038.62 100%\nFuente: Sistema Nacional de Obras Públicas – Banco de Inversiones/MEF\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control (SESNC).\nFecha: 30/09/2026\n2.4. Obras públicas paralizadas por sector de gobierno\nLas obras públicas paralizadas se distribuyen en diversos sectores de intervención a lo largo\nde los tres niveles de gobierno, conforme se detalla en la Tabla 5:\nTabla 5. Obras públicas paralizadas por sector de gobierno\nCosto de inversión\nNIVEL DE GOBIERNO\nActualizado\nSECTOR\nGobierno Gobierno Gobierno\nTotal % S/ %\nNacional Regional Local\nTransportes y\n75 66 469 610 27.26% 33,885,522,185.05 49.94%\nComunicaciones\nVivienda, Construcción\n71 40 377 488 21.81% 10,227,761,740.33 15.07%\ny Saneamiento\nEducación 62 57 215 334 14.92% 3,831,303,925.36 5.65%\nAgricultura 65 65 162 292 13.05% 6,762,733,162.38 9.97%\nSalud 8 30 41 79 3.53% 4,368,545,871.23 6.44%\nOtros sectores 82 36 317 435 19.43% 8,776,789,940.99 12.93%\nTotal 363 294 1581 2,238 100% 67,852,656,825.33 100.00%\nFuente: Sistema Nacional de Obras Públicas – Banco de Inversiones/MEF\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control (SESNC).\nFecha: 30/09/2026\nConforme al cuadro precedente, el Sector de Transportes y Comunicaciones concentra 610\nobras públicas paralizadas (27.26% del total nacional), de las cuales 469 corresponden al\nGobierno Local, 66 al Gobierno Regional y 75 al Gobierno Nacional, representando además\nel 49.94% del costo actualizado total (S/ 33,885.52 millones). Le sigue el sector Vivienda,\nConstrucción y Saneamiento, con 488 obras públicas paralizadas (21.81% del total), con una\ninversión actualizada de S/ 10,227.76 millones (15.07%).\n2.5. Obras públicas paralizadas por modalidad de ejecución\nLas 2,238 obras públicas paralizadas a cargo de entidades del Gobierno Nacional, Regional\ny Local se ejecutan bajo las modalidades de administración directa, contrata, gobierno a\ngobierno, núcleo ejecutor, Obras por Impuestos, organismo internacional y por convenio\nentre entidades, tal como se muestra en la Tabla 6:\n9"
+  },
+  {
+   "pagina": 10,
+   "texto": "Tabla 6. Obras públicas paralizadas por modalidad de ejecución\nGobierno Nacional Gobierno Regional Gobierno Local Total Nacional\nModalidad de Costo Costo Costo\nEjecución N° Actualizado N° Actualizado N° Actualizado N° % S/\nS/ S/ S/\nContrata 299 37,984,517,402.65 202 9,876,885,816.90 576 7,912,715,222.49 1,077 48.12% 55,774,118,442.04\nAdministración\n27 393,584,833.52 90 3,164,706,069.39 999 4,196,067,480.99 1,116 49.87% 7,754,358,383.90\ndirecta\nPor núcleo ejecutor 23 23,659,383.94 - - - - 23 1.03% 23,659,383.94\nGobierno a Gobierno 12 3,766,041,045.61 - - - - 12 0.54% 3,766,041,045.61\nCon organismo\n2 362,446,859.86 - - - - 2 0.09% 362,446,859.86\ninternacional\nObras por impuestos - - 1 16,652,513.13 6 153,239,680.07 7 0.31% 169,892,193.20\nPor convenio entre\n- - 1 2,140,516.78 - - 1 0.04% 2,140,516.78\nentidades\nTotal 363 42,530,249,525.58 294 13,060,384,916.20 1,581 12,262,022,383.55 2,238 100% 67,852,656,825.33\nFuente: Sistema Nacional de Obras Públicas -Infobras\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control (SESNC).\nFecha: 30/09/2026\nComo se observa en la tabla anterior, el 97.99% del total de obras paralizadas se concentran\nen dos modalidades: Administración directa con 1116 obras (49.87%) y Por Contrata con\n1077 obras (48.12%). No obstante, en términos financieros, la modalidad de ejecución Por\nContrata representa el 82.2% del costo de inversión actualizado total (S/ 55,774.12 millones).\nDentro de esta última modalidad, 576 obras corresponden a entidades de Gobierno Local,\n299 obras a entidades del Gobierno Nacional y 202 obras a entidades del Gobierno Regional.\n2.6. Obras públicas paralizadas por rangos de costo de inversión actualizados\nEn la tabla 7 se clasifican las obras públicas paralizadas según su costo de inversión\nactualizado. Destaca que la mayor cantidad de intervenciones corresponden a obras menores\no iguales a un millón de soles (763 obras, equivalentes al 34.09% del total); sin embargo, en\nconjunto apenas representa el 0.43% del costo actualizado nacional. Por el contrario, los 10\nmegaproyectos mayores a S/ 1,000 millones (0.45% del total de obras) concentran el 42.38%\ndel costo de inversión actualizado (S/ 28,755.30 millones) y el 39.81% del saldo pendiente\npor ejecutar.\nTabla 7. Obras públicas paralizadas por rango de costo actualizado\nSaldo de Inversión por\nRango de costo Obras Paralizadas Costo Actualizado\nejecutar\nactualizado S/\nN° % S/ % S/ %\n<= 1 millón 763 34.09% 294,056,686.48 0.43% 129,296,661.50 0.42%\nEntre 1 y 3 millones 396 17.69% 738,484,688.11 1.09% 312,902,439.71 1.02%\nEntre 3 y 10 millones 569 25.42% 3,297,291,451.85 4.86% 1,319,868,430.87 4.30%\nEntre 10 y 100 millones 420 18.77% 11,842,392,194.50 17.45% 5,089,524,476.33 16.58%\nEntre 100 y 200 millones 39 1.74% 4,808,564,553.80 7.09% 2,440,227,267.44 7.95%\nEntre 200 y 1000 millones 41 1.84% 18,116,565,549.03 26.70% 9,186,401,402.89 29.92%\n>1000 millones 10 0.45% 28,755,301,701.56 42.38% 12,221,982,359.88 39.81%\nTotal 2,238 100% 67,852,656,825.33 100% 30,700,203,038.62 100%\nFuente: Sistema Nacional de Obras Públicas - Infobras\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control (SESNC).\nFecha: 30/09/2026\n2.7. Avance físico de las obras públicas paralizadas\nRespecto al avance físico registrado en INFOBRAS y el Banco de Inversiones, la Tabla 8\nmuestra que 261 obras públicas paralizadas presentan un avance físico en el rango de 80 %\na 90 %, con un costo de inversión actualizado de S/ 4,941.41 millones, mientras que 259\nobras se encuentran en el rango de 90 % a 100 %, con un costo actualizado de S/ 7,031.62\nmillones. En conjunto, estas 520 obras representan el 23,24 % del total nacional, lo que\nevidencia la existencia de inversiones con un elevado avance físico cuya ejecución\npermanece paralizada.\n10"
+  },
+  {
+   "pagina": 11,
+   "texto": "Tabla 8. Obras públicas paralizadas por rango de avance físico\nRango de Obras Paralizadas Costo Actualizado Saldo de Inversión por ejecutar\navance físico\nN° % S/ % S/ %\n(%)\n90 - 100% 259 11.58% 7,031,623,737.96 10.36% 2,536,861,628.66 8.26%\n80 - 90% 261 11.66% 4,941,408,779.49 7.28% 1,175,125,087.42 3.83%\n70 - 80% 223 9.96% 2,215,580,161.59 3.27% 938,433,203.80 3.06%\n60 - 70% 253 11.30% 4,497,723,040.99 6.63% 1,186,294,315.86 3.86%\n50 - 60% 222 9.93% 2,885,881,991.38 4.25% 1,515,824,388.39 4.94%\n40 - 50% 220 9.83% 22,007,912,368.87 32.43% 6,465,955,656.94 21.06%\n30 - 40% 206 9.20% 4,275,627,307.37 6.30% 2,153,062,022.03 7.01%\n20 - 30% 179 8.00% 2,719,056,378.63 4.01% 1,852,983,476.21 6.04%\n10 - 20% 162 7.24% 9,878,273,428.42 14.56% 7,861,738,316.29 25.61%\n0 - 10% 253 11.30% 7,399,569,630.63 10.91% 5,013,924,943.02 16.33%\nTotal 2,238 100% 67,852,656,825.33 100% 30,700,203,038.62 100%\nFuente: Sistema Nacional de Obras Públicas - Infobras\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control (SESNC).\nFecha: 30/09/2026\n2.8. Obras públicas paralizadas según su causal de paralización\nDe acuerdo con las causales declaradas por las entidades ejecutoras en INFOBRAS y el\nBanco de Inversiones, la falta de recursos financieros y liquidez constituye el motivo más\nfrecuente en número de obras (622 obras, equivalentes al 27.79%), seguido por el\nincumplimiento de contrato (551 obras, 24.62%) y las discrepancias, controversias y arbitrajes\n(168 obras, 7.51%). Cabe resaltar que, desde la perspectiva financiera, el incumplimiento de\ncontrato concentra el 57.82% del costo actualizado total (S/ 39,231.47 millones) y el 52.32%\ndel saldo pendiente por ejecutar, conforme se detalla en la Tabla 9.\nTabla 9. Obras públicas paralizadas según causal de paralización reportada por las entidades públicas\nSaldo de Inversión por\nObras Paralizadas Costo Actualizado\nCausales de paralización ejecutar\nN° % S/ % S/ %\nFalta de recursos financieros y\n622 27.79% 3,004,870,781.23 4.43% 1,255,719,937.35 4.09%\nliquidez\nIncumplimiento de contrato 551 24.62% 39,231,470,400.43 57.82% 16,062,901,057.04 52.32%\nDiscrepancias, controversias y\n168 7.51% 6,693,028,659.22 9.86% 2,941,979,025.70 9.58%\narbitraje\nDeficiencias en el expediente\n158 7.06% 5,095,400,809.75 7.51% 3,390,687,768.88 11.04%\ntécnico\nAbandono de obra 100 4.47% 1,187,764,974.33 1.75% 960,176,343.53 3.13%\nIncumplimiento del pago de\n81 3.62% 3,798,759,222.01 5.60% 2,969,988,947.50 9.67%\nvalorizaciones u otros\nConflictos sociales 73 3.26% 771,734,754.74 1.14% 380,833,898.91 1.24%\nEventos climáticos 73 3.26% 610,801,220.35 0.90% 225,725,111.42 0.74%\nDesabastecimiento sostenido de\n70 3.13% 299,877,202.39 0.44% 76,680,877.88 0.25%\nmateriales\nDisponibilidad de terreno 55 2.46% 1,215,265,668.41 1.79% 802,974,630.62 2.62%\nFalta de permisos, licencias y\n40 1.79% 398,907,488.79 0.59% 243,339,499.50 0.79%\nautorizaciones\nInterferencias 36 1.60% 433,762,210.48 0.64% 278,806,632.96 0.91%\nOtras situaciones imprevisibles\nposteriores al perfeccionamiento 8 0.36% 61,757,176.30 0.09% 23,714,329.01 0.08%\ndel contrato\nFalta de personal clave 6 0.27% 58,053,244.33 0.09% 19,317,226.88 0.06%\nOtros 197 8.80% 4,991,203,012.57 7.36% 1,067,357,751.44 3.48%\nTotal 2,238 100% 67,852,656,825.33 100% 30,700,203,038.62 100%\nFuente: Sistema Nacional de Obras Públicas - Infobras\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control (SESNC).\nFecha: 30/09/2026\n11"
+  },
+  {
+   "pagina": 12,
+   "texto": "2.9. Obras públicas paralizadas según evento asociado\nA continuación, se presenta el desagregado de las obras públicas paralizadas según el evento\nasociado y nivel de gobierno. Cabe señalar que, provenientes de la Reconstrucción con\nCambios, existen 189 obras públicas paralizadas con un importe de inversión de S/ 7,798\nmillones.\nTabla 10. Obras públicas paralizadas según el evento registrado en Infobras, por nivel de gobierno y costo\nactualizado\nGobierno Nacional Gobierno Regional Gobierno Local Total\nEvento Costo Costo Costo Costo\nN° N° N° N°\nActualizado S/ Actualizado S/ Actualizado S/ Actualizado S/\nProceso\n234 33,765,025,865.26 245 7,711,751,487.60 1,464 9,822,496,485.06 1,943 51,299,273,837.92\nNormal\nReconstrucción\n110 6,374,266,306.43 15 735,184,581.55 64 689,315,911.18 189 7,798,766,799.16\ncon Cambios\nEmblemáticas 18 1,941,355,411.96 27 4,337,919,321.02 42 1,458,766,644.78 87 7,738,041,377.76\nReactivación\n1 449,601,941.93 7 275,529,526.03 11 291,443,342.53 19 1,016,574,810.49\nEconómica\nTotal 363 42,530,249,525.58 294 13,060,384,916.20 1,581 12,262,022,383.55 2,238 67,852,656,825.33\nFuente: Sistema Nacional de Obras Públicas - Infobras\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control (SESNC).\nFecha: 30/09/2026\n2.10. Obras públicas paralizadas por administración directa o por contrata\nEl 98% (2,193 obras) de las 2,238 obras públicas paralizadas a nivel nacional son ejecutadas\nbajo la modalidad de administración directa (1,116) o por contrata (1,077), en los tres niveles\nde gobierno. En conjunto, estas intervenciones representan un costo de inversión\nactualizado de S/ 63,528.48 millones, tal como se muestra en la tabla 11:\nTabla 11. Obras públicas paralizadas según modalidad de ejecución\nGobierno Nacional Gobierno Regional Gobierno Local Total\nModalidad de Costo Costo Costo\nEjecución N° Actualizado N° Actualizado N° Actualizado N° % S/\nS/ S/ S/\nAdministración\n27 393,584,833.52 90 3,164,706,069.39 999 4,196,067,480.99 1,116 50.9% 7,754,358,383.90\ndirecta\nContrata 299 37,984,517,402.65 202 9,876,885,816.90 576 7,912,715,222.49 1,077 49.1% 55,774,118,442.04\nTotal 326 38,378,102,236.17 292 13,041,591,886.29 1,575 12,108,782,703.48 2,193 100% 63,528,476,825.94\nFuente: Sistema Nacional de Obras Públicas - Infobras\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control (SESNC).\nFecha: 30/09/2026\n2.11. Obras públicas paralizadas según asignación de PIM 2026\nEl Presupuesto Institucional Modificado (PIM) constituye el presupuesto actualizado de la\nentidad pública a consecuencia de las modificaciones presupuestarias, tanto a nivel\ninstitucional como a nivel funcional programático, efectuadas durante el año fiscal, a partir\ndel Presupuesto Institucional de Apertura (PIA).\nDe acuerdo con la información obtenida de la Consulta Avanzada de Inversiones del Banco\nde Inversiones, de las 2,238 obras públicas paralizadas, 763 (34,09%) registran un\nPresupuesto Institucional Modificado (PIM) para el año fiscal 2026, por un monto total de S/\n3,534.76 millones. Por su parte, 1,475 obras (65,91%) no registran asignación presupuestal\nen la fuente consultada, grupo que incluye aquellas que no cuentan con Código Único de\nInversiones (CUI).\n12"
+  },
+  {
+   "pagina": 13,
+   "texto": "Tabla 12. Asignación de PIM 2026\nCosto\nObras paralizadas Costo Actualizado PIM 2026\nCon PIM 2026 actualizado\nS/\nN° % S/ %\nSI 763 34.09% 56,273,245,487.44 82.93% 3,534,762,642.00\nNO * 1,475 65.91% 11,579,411,337.89 17.07% -\nTotal 2,238 100% 67,852,656,825.33 100% 3,534,762,642.00\n(*) Incluye las obras que no tienen Código único de inversiones.\nFuente: Consulta Avanzada de Inversiones del Banco de Inversiones\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control\nFecha: 30/09/2026\nA continuación, se detalla la distribución departamental de las obras públicas\nparalizadas según cuenten o no con asignación de PIM al 2026.\nTabla 13. Asignación de PIM 2026 por Departamento\nCON PIM 2026 SIN PIM 2026\nDepartamento Total\nN° % N° %\nAmazonas 22 50.00% 22 50.00% 44\nAncash 76 44.19% 96 55.81% 172\nApurímac 29 32.58% 60 67.42% 89\nArequipa 48 48.00% 52 52.00% 100\nAyacucho 45 27.27% 120 72.73% 165\nCajamarca 43 33.59% 85 66.41% 128\nCusco 81 22.25% 283 77.75% 364\nHuancavelica 29 31.18% 64 68.82% 93\nHuánuco 31 41.89% 43 58.11% 74\nIca 14 48.28% 15 51.72% 29\nJunin 33 38.37% 53 61.63% 86\nLa Libertad 48 53.93% 41 46.07% 89\nLambayeque 28 42.42% 38 57.58% 66\nLima 55 31.07% 122 68.93% 177\nLoreto 16 47.06% 18 52.94% 34\nMadre de Dios 8 34.78% 15 65.22% 23\nMoquegua 11 26.83% 30 73.17% 41\nP. C. del Callao 3 42.86% 4 57.14% 7\nPasco 9 30.00% 21 70.00% 30\nPiura 51 46.79% 58 53.21% 109\nPuno 41 17.67% 191 82.33% 232\nSan Martin 8 53.33% 7 46.67% 15\nTacna 20 48.78% 21 51.22% 41\nTumbes 2 33.33% 4 66.67% 6\nUcayali 12 50.00% 12 50.00% 24\nTotal 763 34.09% 1,475 65.91% 2,238\nFuente: Consulta Avanzada de Inversiones del Banco de Inversiones\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control\nFecha: 30/09/2026\n3. SERVICIOS DE CONTROL EFECTUADOS A LAS REGIONES CON OBRAS PÚBLICAS\nPARALIZADAS\nDe acuerdo con la información registrada en los sistemas de la Contraloría General de la\nRepública, se identificaron 3,581 servicios de control concluidos y vinculados a las obras\npúblicas paralizadas comprendidas en el presente informe. De este total, 3,383\ncorresponden a servicios de Control Simultáneo (94,47%), 155 a Control Posterior (4,33%)\ny 43 a Control Previo (1,20%), conforme se detalla en la Tabla 14.\nTabla 14. Total de servicios de control efectuados\nTipo de servicio de control Cantidad %\nControl Previo 43 1.20%\nControl Simultáneo 3,383 94.47%\nControl Posterior 155 4.33%\nTotal 3,581 100%\nFuente: Sistemas de servicios de control de la CGR.\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control\nFecha: 30/09/2026\n13"
+  },
+  {
+   "pagina": 14,
+   "texto": "Según el nivel de gobierno, los órganos que conforman el Sistema Nacional de Control\nrealizaron 1,910 servicios de control (53.34%) en obras a cargo de entidades del Gobierno\nLocal, 989 servicios (27.62%) en el Gobierno Nacional y 682 servicios (19.04%) en el\nGobierno Regional.\nCabe destacar que se han priorizado los servicios de Control Simultáneo (3,383) que\nrepresentan el 94.47% del total de servicios de control efectuados en los departamentos a\nnivel nacional, de los cuales, 1,812 servicios se han efectuado en obras a nivel de Gobierno\nLocal, 932 servicios se efectuaron en obras de los Gobiernos Nacional y 639 servicios a nivel\ndel Gobierno Regional, como puede apreciarse en la siguiente tabla:\nTabla 15. Servicios de control por nivel de gobierno\nTipo de Servicio de Gobierno Nacional Gobierno Local Gobierno Regional Total\nControl N° % N° % N° % N° %\nControl Previo 30 0.84% 6 0.17% 7 0.20% 43 1.20%\nControl Simultáneo 932 26.03% 1,812 50.60% 639 17.84% 3,383 94.47%\nControl Posterior 27 0.75% 92 2.57% 36 1.01% 155 4.33%\nTotal 989 27.62% 1,910 53.34% 682 19.04% 3,581 100%\nFuente: Sistemas de servicios de control de la CGR.\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control\nFecha: 30/09/2026\nA continuación, se muestran los servicios de control realizados por ubicación geográfica y\ntipo de servicio:\nTabla 16. Servicios de control a obras públicas paralizadas, por departamento\nN° de servicios N° de servicios de N° de servicios de Total de\nDepartamento\nde Control Previo Control Simultáneo (*) Control Posterior servicios\nAmazonas 12 126 3 141\nÁncash 2 340 11 353\nApurímac - 148 7 155\nArequipa 1 171 3 175\nAyacucho 1 155 11 167\nCajamarca 1 161 4 166\nCusco 13 291 8 312\nHuancavelica - 108 15 123\nHuánuco 1 124 4 129\nIca 1 42 10 53\nJunín - 106 5 111\nLa Libertad 2 264 7 273\nLambayeque - 133 7 140\nLima 3 281 15 299\nLoreto - 31 - 31\nMadre de Dios - 21 4 25\nMoquegua - 43 2 45\nP. C. del Callao - 12 2 14\nPasco - 41 1 42\nPiura 4 313 17 334\nPuno 1 151 4 156\nSan Martín - 66 1 67\nTacna 1 244 9 254\nTumbes - 15 2 17\nUcayali - 46 3 49\nTotal 43 3,383 155 3,581\n(*) 24 Servicios de Control Simultáneo se ejecutaron a más de una obra en más de un departamento, identificándose un total de\n3,433 registros de servicios de Control Simultáneo. Descontando dichas reiteraciones, se identifican 3,383 servicios de Control\nSimultáneo únicos a nivel nacional.\nFuente: Sistemas de servicios de control de la CGR.\nElaboración: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control\nFecha: 30/09/2026\n14"
+  },
+  {
+   "pagina": 15,
+   "texto": "4. CONCLUSIONES\n▪ Al 30 de setiembre de 2026, se registra un total de 2,238 obras públicas paralizadas a\nnivel nacional, con un costo de inversión actualizado de S/ 67,852 millones, de los cuales\nfalta ejecutar un saldo superior a S/ 30,700 millones.\n▪ En el ámbito territorial, los departamentos que concentran la mayor cantidad de obras\npúblicas paralizadas son Cusco (364), Puno (232), Lima (177), Áncash (172) y Ayacucho\n(165), los cuales agrupan el 49.60% del total nacional.\n▪ Respecto a la distribución por niveles de gobierno, los gobiernos locales concentran el\nmayor número de obras públicas paralizadas con 1,581 intervenciones (70.64%), por un\nmonto de inversión de S/ 12,262.02 millones; seguidos por el Gobierno Nacional con 363\nobras (16.22%) y una inversión de S/ 42,530.25 millones; y los gobiernos regionales con\n294 obras (13.14%), cuyo costo de inversión asciende a S/ 13,060.38 millones.\n▪ A nivel sectorial, el Sector de Transportes y Comunicaciones concentra 610 obras\npúblicas paralizadas (27.26% del total nacional), de las cuales 469 corresponden al\nGobierno Local, 66 al Gobierno Regional y 75 al Gobierno Nacional.\n▪ En cuanto a las modalidades de ejecución, el 49.87% (1,116) de las 2,238 obras\nparalizadas se ejecutan por administración directa, el 48.12% (1,077) por contrata, el\n1.03% mediante núcleos ejecutores y el 0.98% (22) bajo otras modalidades de ejecución.\n▪ Según lo declarado por las entidades públicas, las principales causas de paralización\nestán vinculadas a la falta de recursos financieros y liquidez (27.79%), incumplimiento\ncontractual (24.62%) y por discrepancias, controversias y arbitraje (7.51%), entre otras\ncausas.\n▪ Respecto a las intervenciones vinculadas a eventos asociados, se identificaron 189\nobras públicas paralizadas provenientes de la Reconstrucción con Cambios, con un\nimporte de inversión de S/ 7,798.77 millones.\n▪ En materia presupuestal, 763 de las 2,238 obras públicas paralizadas (34,09%) registran\nasignación presupuestal en el PIM 2026, por un monto conjunto de S/ 3,534.76 millones,\nmientras que 1,475 obras (65,91%) no registran dicha asignación en la fuente\nconsultada, incluidas aquellas que no cuentan con Código Único de Inversiones.\n▪ Finalmente, se identificaron 3,581 servicios de control concluidos y vinculados a las\nobras públicas paralizadas a nivel nacional, de los cuales 3,383 (94,47%) corresponden\na Control Simultáneo, 155 (4,33%) a Control Posterior y 43 (1,20%) a Control Previo.\nRespecto de los servicios de Control Simultáneo, 1,812 se vinculan a obras del Gobierno\nLocal, 932 al Gobierno Nacional y 639 al Gobierno Regional, evidenciando el predominio\nde esta modalidad de control en los tres niveles de gobierno.\n_______________________________________________________\nDocumento firmado digitalmente\nMaría Cecilia Chil Chang\nSubgerente de Seguimiento y Evaluación del Sistema Nacional de Control\nContraloría General de la República\n15"
+  },
+  {
+   "pagina": 16,
+   "texto": "ANEXOS\nANEXO N.° 01 - Base de datos con la lista de obras públicas paralizadas en el\nterritorio nacional.\nANEXO N.°02 - Base de datos con el listado de servicios de control efectuados a\nlas obras públicas paralizadas.\n16"
+  },
+  {
+   "pagina": 17,
+   "texto": ""
+  }
+ ]
+}

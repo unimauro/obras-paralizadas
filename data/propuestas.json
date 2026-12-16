@@ -1,0 +1,365 @@
+{
+ "corte": "2026-09-30",
+ "fuente": "CGR, Informe de obras paralizadas a setiembre 2026, Anexos 01 y 02. Cálculos propios.",
+ "total": {
+  "n": 2238,
+  "costo_m": 67852.7,
+  "saldo_m": 30700.2
+ },
+ "causales": [
+  {
+   "k": "FALTA DE RECURSOS FINANCIEROS Y LIQUIDEZ",
+   "n": 622,
+   "costo_m": 3004.9,
+   "saldo_m": 1255.7,
+   "avance_prom": 51.9,
+   "pct_n": 27.8,
+   "pct_costo": 4.4
+  },
+  {
+   "k": "INCUMPLIMIENTO DE CONTRATO",
+   "n": 551,
+   "costo_m": 39231.5,
+   "saldo_m": 16062.9,
+   "avance_prom": 50.8,
+   "pct_n": 24.6,
+   "pct_costo": 57.8
+  },
+  {
+   "k": "OTROS",
+   "n": 197,
+   "costo_m": 4991.2,
+   "saldo_m": 1067.4,
+   "avance_prom": 62.9,
+   "pct_n": 8.8,
+   "pct_costo": 7.4
+  },
+  {
+   "k": "DISCREPANCIAS, CONTROVERSIAS Y ARBITRAJE",
+   "n": 168,
+   "costo_m": 6693.0,
+   "saldo_m": 2942.0,
+   "avance_prom": 56.9,
+   "pct_n": 7.5,
+   "pct_costo": 9.9
+  },
+  {
+   "k": "DEFICIENCIAS EN EL EXPEDIENTE TÉCNICO",
+   "n": 158,
+   "costo_m": 5095.4,
+   "saldo_m": 3390.7,
+   "avance_prom": 44.9,
+   "pct_n": 7.1,
+   "pct_costo": 7.5
+  },
+  {
+   "k": "ABANDONO DE OBRA",
+   "n": 100,
+   "costo_m": 1187.8,
+   "saldo_m": 960.2,
+   "avance_prom": 49.2,
+   "pct_n": 4.5,
+   "pct_costo": 1.8
+  },
+  {
+   "k": "INCUMPLIMIENTO DEL PAGO DE VALORIZACIONES U OTROS",
+   "n": 81,
+   "costo_m": 3798.8,
+   "saldo_m": 2970.0,
+   "avance_prom": 50.9,
+   "pct_n": 3.6,
+   "pct_costo": 5.6
+  },
+  {
+   "k": "CONFLICTOS SOCIALES",
+   "n": 73,
+   "costo_m": 771.7,
+   "saldo_m": 380.8,
+   "avance_prom": 48.0,
+   "pct_n": 3.3,
+   "pct_costo": 1.1
+  },
+  {
+   "k": "EVENTOS CLIMÁTICOS",
+   "n": 73,
+   "costo_m": 610.8,
+   "saldo_m": 225.7,
+   "avance_prom": 52.0,
+   "pct_n": 3.3,
+   "pct_costo": 0.9
+  },
+  {
+   "k": "DESABASTECIMIENTO SOSTENIDO DE MATERIALES",
+   "n": 70,
+   "costo_m": 299.9,
+   "saldo_m": 76.7,
+   "avance_prom": 59.4,
+   "pct_n": 3.1,
+   "pct_costo": 0.4
+  },
+  {
+   "k": "DISPONIBILIDAD DE TERRENO",
+   "n": 55,
+   "costo_m": 1215.3,
+   "saldo_m": 803.0,
+   "avance_prom": 49.1,
+   "pct_n": 2.5,
+   "pct_costo": 1.8
+  },
+  {
+   "k": "FALTA DE PERMISOS, LICENCIAS Y AUTORIZACIONES",
+   "n": 40,
+   "costo_m": 398.9,
+   "saldo_m": 243.3,
+   "avance_prom": 54.2,
+   "pct_n": 1.8,
+   "pct_costo": 0.6
+  },
+  {
+   "k": "INTERFERENCIAS",
+   "n": 36,
+   "costo_m": 433.8,
+   "saldo_m": 278.8,
+   "avance_prom": 48.5,
+   "pct_n": 1.6,
+   "pct_costo": 0.6
+  },
+  {
+   "k": "OTRAS SITUACIONES IMPREVISIBLES POSTERIORES AL PERFECCIONAMIENTO DEL CONTRATO",
+   "n": 8,
+   "costo_m": 61.8,
+   "saldo_m": 23.7,
+   "avance_prom": 29.9,
+   "pct_n": 0.4,
+   "pct_costo": 0.1
+  },
+  {
+   "k": "FALTA DE PERSONAL CLAVE",
+   "n": 6,
+   "costo_m": 58.1,
+   "saldo_m": 19.3,
+   "avance_prom": 44.7,
+   "pct_n": 0.3,
+   "pct_costo": 0.1
+  }
+ ],
+ "modalidad": [
+  {
+   "k": "Administración directa",
+   "n": 1116,
+   "costo_m": 7754.4,
+   "saldo_m": 4304.9,
+   "avance_prom": 52.2,
+   "pct_n": 49.9,
+   "pct_costo": 11.4,
+   "n_con_monto": 990,
+   "mediana_costo_m": 1.1
+  },
+  {
+   "k": "Contrata",
+   "n": 1077,
+   "costo_m": 55774.1,
+   "saldo_m": 25080.4,
+   "avance_prom": 51.9,
+   "pct_n": 48.1,
+   "pct_costo": 82.2,
+   "n_con_monto": 1044,
+   "mediana_costo_m": 7.16
+  },
+  {
+   "k": "Por núcleo ejecutor",
+   "n": 23,
+   "costo_m": 23.7,
+   "saldo_m": 22.6,
+   "avance_prom": 59.5,
+   "pct_n": 1.0,
+   "pct_costo": 0.0,
+   "n_con_monto": 19,
+   "mediana_costo_m": 0.49
+  },
+  {
+   "k": "Gobierno a Gobierno",
+   "n": 12,
+   "costo_m": 3766.0,
+   "saldo_m": 1053.7,
+   "avance_prom": 61.5,
+   "pct_n": 0.5,
+   "pct_costo": 5.6,
+   "n_con_monto": 7,
+   "mediana_costo_m": 557.0
+  },
+  {
+   "k": "Obras por impuestos",
+   "n": 7,
+   "costo_m": 169.9,
+   "saldo_m": 93.7,
+   "avance_prom": 49.1,
+   "pct_n": 0.3,
+   "pct_costo": 0.3,
+   "n_con_monto": 7,
+   "mediana_costo_m": 16.65
+  },
+  {
+   "k": "Con organismo internacional",
+   "n": 2,
+   "costo_m": 362.4,
+   "saldo_m": 144.4,
+   "avance_prom": 74.5,
+   "pct_n": 0.1,
+   "pct_costo": 0.5,
+   "n_con_monto": 2,
+   "mediana_costo_m": 181.22
+  },
+  {
+   "k": "Por convenio entre entidades",
+   "n": 1,
+   "costo_m": 2.1,
+   "saldo_m": 0.6,
+   "avance_prom": 92.3,
+   "pct_n": 0.0,
+   "pct_costo": 0.0,
+   "n_con_monto": 1,
+   "mediana_costo_m": 2.14
+  }
+ ],
+ "causal_x_modalidad": {
+  "Administración directa": {
+   "FALTA DE RECURSOS FINANCIEROS Y LIQUIDEZ": 531,
+   "OTROS": 146,
+   "DESABASTECIMIENTO SOSTENIDO DE MATERIALES": 68,
+   "DEFICIENCIAS EN EL EXPEDIENTE TÉCNICO": 67,
+   "ABANDONO DE OBRA": 67,
+   "INCUMPLIMIENTO DE CONTRATO": 55,
+   "INCUMPLIMIENTO DEL PAGO DE VALORIZACIONES U OTROS": 32,
+   "CONFLICTOS SOCIALES": 30,
+   "EVENTOS CLIMÁTICOS": 28,
+   "DISCREPANCIAS, CONTROVERSIAS Y ARBITRAJE": 24,
+   "DISPONIBILIDAD DE TERRENO": 20,
+   "INTERFERENCIAS": 19,
+   "FALTA DE PERMISOS, LICENCIAS Y AUTORIZACIONES": 19,
+   "OTRAS SITUACIONES IMPREVISIBLES POSTERIORES AL PERFECCIONAMIENTO DEL CONTRATO": 6,
+   "FALTA DE PERSONAL CLAVE": 4
+  },
+  "Contrata": {
+   "INCUMPLIMIENTO DE CONTRATO": 486,
+   "DISCREPANCIAS, CONTROVERSIAS Y ARBITRAJE": 134,
+   "DEFICIENCIAS EN EL EXPEDIENTE TÉCNICO": 91,
+   "FALTA DE RECURSOS FINANCIEROS Y LIQUIDEZ": 81,
+   "INCUMPLIMIENTO DEL PAGO DE VALORIZACIONES U OTROS": 48,
+   "OTROS": 46,
+   "EVENTOS CLIMÁTICOS": 43,
+   "CONFLICTOS SOCIALES": 41,
+   "DISPONIBILIDAD DE TERRENO": 34,
+   "ABANDONO DE OBRA": 29,
+   "FALTA DE PERMISOS, LICENCIAS Y AUTORIZACIONES": 21,
+   "INTERFERENCIAS": 17,
+   "DESABASTECIMIENTO SOSTENIDO DE MATERIALES": 2,
+   "OTRAS SITUACIONES IMPREVISIBLES POSTERIORES AL PERFECCIONAMIENTO DEL CONTRATO": 2,
+   "FALTA DE PERSONAL CLAVE": 2
+  }
+ },
+ "nivel_x_modalidad": {
+  "Administración directa": {
+   "GOBIERNO LOCAL": {
+    "n": 999,
+    "costo_m": 4196.1
+   },
+   "GOBIERNO REGIONAL": {
+    "n": 90,
+    "costo_m": 3164.7
+   },
+   "GOBIERNO NACIONAL": {
+    "n": 27,
+    "costo_m": 393.6
+   }
+  },
+  "Contrata": {
+   "GOBIERNO LOCAL": {
+    "n": 576,
+    "costo_m": 7912.7
+   },
+   "GOBIERNO NACIONAL": {
+    "n": 299,
+    "costo_m": 37984.5
+   },
+   "GOBIERNO REGIONAL": {
+    "n": 202,
+    "costo_m": 9876.9
+   }
+  }
+ },
+ "g2g": {
+  "n": 12,
+  "costo_m": 3766.0,
+  "saldo_m": 1053.7,
+  "entidades": [
+   "AUTORIDAD NACIONAL DE INFRAESTRUCTURA"
+  ],
+  "causales": {
+   "DISCREPANCIAS, CONTROVERSIAS Y ARBITRAJE": 8,
+   "OTROS": 2,
+   "FALTA DE RECURSOS FINANCIEROS Y LIQUIDEZ": 2
+  },
+  "avance_prom": 61.5
+ },
+ "oxi": {
+  "n": 7,
+  "costo_m": 169.9,
+  "saldo_m": 93.7,
+  "entidades": [
+   "GOBIERNO REGIONAL DEL CALLAO",
+   "MUNICIPALIDAD DISTRITAL DE LOS BAÑOS DEL INCA",
+   "MUNICIPALIDAD DISTRITAL DE SAN MARCOS-HUARI",
+   "MUNICIPALIDAD DISTRITAL DE SAN PEDRO DE CHANA",
+   "MUNICIPALIDAD DISTRITAL DE VINCHOS",
+   "MUNICIPALIDAD PROVINCIAL DE ATALAYA",
+   "MUNICIPALIDAD PROVINCIAL DE CAMANA"
+  ],
+  "causales": {
+   "INCUMPLIMIENTO DE CONTRATO": 3,
+   "DISCREPANCIAS, CONTROVERSIAS Y ARBITRAJE": 1,
+   "CONFLICTOS SOCIALES": 1,
+   "OTROS": 1,
+   "INCUMPLIMIENTO DEL PAGO DE VALORIZACIONES U OTROS": 1
+  },
+  "avance_prom": 49.1
+ },
+ "ley31589": {
+  "en_inventario": 729,
+  "con_informe_situacional": 306,
+  "priorizadas": 152,
+  "elegibles_por_avance_estimado": 1286,
+  "elegibles_saldo_m": 13286.4,
+  "nota": "elegibles_por_avance_estimado = estimación propia (solo umbral de avance físico, art. 2)."
+ },
+ "antiguedad": {
+  "hasta 2015": 406,
+  "2016-2020": 748,
+  "2021 o después": 1046,
+  "no declarado": 38
+ },
+ "avance_80_mas": {
+  "n": 523,
+  "saldo_m": 3716.5
+ },
+ "mayores_10m": {
+  "n": 493,
+  "costo_m": 63522.8
+ },
+ "obras_con_servicio_control": 1186,
+ "con_pim_2026": 763,
+ "sin_linea2": {
+  "nota": "Excluye infobras 514406 (Línea 2): costo de inversión S/ 17,105 M; componente paralizado con costo de expediente S/ 19.1 M.",
+  "costo_m": 50747.5,
+  "pct_costo_contrata": 76.2,
+  "pct_costo_incumplimiento": 43.6,
+  "saldo_incumplimiento_m": 11619.5,
+  "saldo_contrata_m": 20637.0
+ },
+ "costo_expediente": {
+  "nota": "costo_et = costo de obra según expediente técnico (no la inversión completa).",
+  "total_m": 24554.6,
+  "pct_contrata": 79.5,
+  "pct_incumplimiento": 44.3
+ }
+}

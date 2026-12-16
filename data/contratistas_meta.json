@@ -1,0 +1,109 @@
+{
+ "generado": "2026-12-16",
+ "universo": "Obras paralizadas con modalidad de ejecución 'Contrata' en el Anexo 01 del informe de la CGR (corte 30/09/2026)",
+ "obras_contrata": 1077,
+ "infobras_consultadas": 1077,
+ "con_nombre_contratista": {
+  "total": 1077,
+  "n": 870
+ },
+ "con_nombre_contratista_gn": {
+  "total": 299,
+  "n": 237
+ },
+ "con_ruc_o_codigo": {
+  "total": 1077,
+  "n": 492
+ },
+ "con_consorciados": {
+  "total": 1077,
+  "n": 291
+ },
+ "costo_cubierto_pct": 86.0,
+ "costo_et_cubierto_pct": 77.1,
+ "monto_contrato_total": 15268691554.26,
+ "metodos": {
+  "solo_infobras": 378,
+  "no_identificado": 207,
+  "infobras+seace_cui": 155,
+  "infobras+seace_nombre_entidad_o_monto": 156,
+  "seace_cui_unico": 30,
+  "infobras+seace_nombre_unico": 150,
+  "infobras_ruc": 1
+ },
+ "por_tipo": {
+  "empresa": 197,
+  "empresa_sin_ruc": 163,
+  "persona_natural": 3,
+  "consorcio": 476,
+  "no_domiciliado": 0,
+  "otro_ruc": 0,
+  "desconocido": 31
+ },
+ "infobras_estado": {
+  "Sin Ejecución": 17,
+  "Finalizado": 437,
+  "En Ejecución": 359,
+  "Paralizada": 264
+ },
+ "contratistas_distintos": 820,
+ "repetidores_2mas": 26,
+ "integrantes_distintos": 671,
+ "integrantes_repetidores_2mas": 123,
+ "con_sancion_historica": 173,
+ "con_sancion_vigente": 60,
+ "con_sancion_sin_fin": 8,
+ "corte_sancionados": "2026-12-12",
+ "difiere_seace": 124,
+ "seace_anios": [
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "fuentes": [
+  {
+   "id": "infobras",
+   "nombre": "Infobras — Contraloría General de la República (endpoint JSON de la ficha resumida del mapa)",
+   "url": "https://infobras.contraloria.gob.pe/InfobrasWeb/",
+   "patron": "https://infobras.contraloria.gob.pe/InfobrasWeb/Mapa/MapaEstadistico/Obra?codigo=<codigo>&estado="
+  },
+  {
+   "id": "adj",
+   "nombre": "CONOSCE/OECE — Datos abiertos: adjudicaciones 2018-2026",
+   "url": "https://conosce.osce.gob.pe/buscador/assets/67ae6c4a/reportes/adjudicaciones/2025/ADJUDICACIONES2025_0.xlsx"
+  },
+  {
+   "id": "cons",
+   "nombre": "CONOSCE/OECE — Datos abiertos: consorcios (integrantes) 2018-2026",
+   "url": "https://conosce.osce.gob.pe/buscador/assets/67ae6c4a/reportes/consorcios/2025/CONSORCIO2025_0.xlsx"
+  },
+  {
+   "id": "sanc",
+   "nombre": "OECE — Proveedores sancionados por el Tribunal de Contrataciones (inhabilitación)",
+   "url": "https://conosce.osce.gob.pe/buscador/assets/67ae6c4a/reportes/sancionados/sancionados.csv"
+  },
+  {
+   "id": "multa",
+   "nombre": "OECE — Proveedores sancionados con multa",
+   "url": "https://conosce.osce.gob.pe/buscador/assets/67ae6c4a/reportes/sancionados/sancionados_multa.csv"
+  },
+  {
+   "id": "pen",
+   "nombre": "OECE — Penalidades aplicadas por entidades",
+   "url": "https://conosce.osce.gob.pe/buscador/assets/67ae6c4a/reportes/penalidades/penalidades.csv"
+  }
+ ],
+ "limitaciones": [
+  "El endpoint de Infobras devuelve UN contratista por obra (el registrado por la entidad); si la obra tuvo varios contratos (p. ej. saldo de obra) puede no ser el que la ejecutaba al paralizarse.",
+  "El 'estado' en Infobras lo actualiza la entidad y puede no coincidir con la condición de paralizada que reporta la CGR.",
+  "CONOSCE solo cubre procesos convocados desde 2018; obras contratadas antes no tienen RUC ni consorciados por esta vía.",
+  "Los nombres de consorcio se repiten entre obras sin relación; solo se agregan como el mismo consorcio cuando coincide el código SEACE.",
+  "Una sanción del Tribunal de Contrataciones es una sanción administrativa; no implica delito ni que sea la causa de la paralización."
+ ]
+}

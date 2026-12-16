@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2,238 obras paralizadas en el Perú — Observatorio de Obras Paralizadas</title>
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="description" content="2,238 obras públicas paralizadas al 30 de setiembre de 2026, con S/ 67,853 millones de costo actualizado y S/ 30,700 millones por ejecutar. Contrata vs. administración directa, causales, regiones y obras casi terminadas, con datos de la Contraloría.">
+<meta name="theme-color" content="#1d1a16">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PE">
+<meta property="og:site_name" content="Obras Paralizadas">
+<meta property="og:title" content="2,238 obras paralizadas: S/ 67,853 M en costo de inversión (cifra oficial)">
+<meta property="og:description" content="Datos de la Contraloría al 30-set-2026: quién las ejecutaba, por qué se pararon, dónde están y cuánto saldo de inversión queda por ejecutar.">
+<meta property="og:image" content="https://unimauro.github.io/obras-paralizadas/assets/og.png">
+<meta property="og:url" content="https://unimauro.github.io/obras-paralizadas/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2,238 obras paralizadas: S/ 67,853 M en costo de inversión (cifra oficial)">
+<meta name="twitter:description" content="Contrata vs. administración directa, causales, regiones y obras casi terminadas. Datos de la Contraloría al 30-set-2026.">
+<meta name="twitter:image" content="https://unimauro.github.io/obras-paralizadas/assets/og.png">
+<link rel="canonical" href="https://unimauro.github.io/obras-paralizadas/">
+<script>(function(){try{var t=localStorage.getItem('op_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<div class="tape"></div>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="index.html">Obras <b>Paralizadas</b></a>
+  <nav class="nav">
+    <a href="index.html" aria-current="page">Panorama</a><a href="explorador.html">Explorador</a><a href="contratistas.html">Contratistas</a>
+    <a href="costo.html">Costo de oportunidad</a><a href="control.html">Control</a><a href="informe.html">Lo que dice la Contraloría</a>
+    <a href="propuestas.html">Qué hacer</a><a href="metodologia.html">Metodología</a>
+  </nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">◐</button>
+</div></header>
+
+<main>
+<!-- 1. Hero -->
+<section class="hoarding" aria-labelledby="h-hero">
+  <div class="wrap">
+    <p class="kicker">Perú, corte al 30 de setiembre de 2026, según la Contraloría<sup class="fn"><a href="#ref1" id="r1a">1</a></sup></p>
+    <h1 id="h-hero"><span data-count="2238">2,238</span><small>obras públicas paralizadas</small></h1>
+    <div class="money">
+      <div><b>S/ <span data-count="67853">67,853</span> millones</b><span>costo actualizado de las inversiones comprometidas</span></div>
+      <div><b>S/ <span data-count="30700">30,700</span> millones</b><span>saldo de la inversión por ejecutar (incluye S/ 4,443 M de la Línea 2 del Metro)</span></div>
+    </div>
+    <p class="eq">El costo comprometido equivale al <b>26 %</b> (20 % sin la Línea 2 del Metro) de todo el presupuesto público aprobado para 2026 (S/ 257,562 millones)<sup class="fn"><a href="#ref3">3</a></sup>. Solo el saldo pendiente, S/ 30,700 millones, equivale al 12 %.</p>
+
+    <div class="controls" style="margin-top:26px">
+      <div class="seg" role="group" aria-label="Qué representa cada cuadrito">
+        <button type="button" data-waffle="n" aria-pressed="true">Una obra por cuadrito</button>
+        <button type="button" data-waffle="costo" aria-pressed="false">S/ 30 millones por cuadrito</button>
+      </div>
+    </div>
+    <canvas class="waffle" id="waffle" width="1200" height="300" role="img" aria-label="Retícula de 2,238 cuadritos coloreados por modalidad de ejecución"></canvas>
+    <div class="waffle-key" id="waffleKey"></div>
+    <p class="fine" id="waffleNote">Cada cuadrito es una de las 2,238 obras. Cambia a "S/ 30 millones por cuadrito" y verás que casi todo el dinero está en obras por contrata.</p>
+    <p class="fine">Cifras del Anexo 01 del informe; sumas verificadas contra sus Tablas 6, 9 y 11. El "costo actualizado" es el de la inversión completa registrada en Invierte.pe, no solo el del tramo paralizado; una sola inversión, la Línea 2 del Metro de Lima, aporta S/ 17,105 millones (<a href="#linea2">ver por qué importa</a>).</p>
+  </div>
+</section>
+<div class="tape-bottom" aria-hidden="true"></div>
+
+<!-- 2. Contrata vs administración directa -->
+<section class="chapter" id="modalidad" aria-labelledby="h-mod">
+  <div class="wrap">
+    <p class="eyebrow">Quién ejecutaba la obra</p>
+    <h2 id="h-mod">Casi el mismo número de obras, pero no el mismo dinero</h2>
+    <p class="lead">Por cantidad, las obras paralizadas se reparten casi a la mitad entre <b>administración directa</b> (1,116) y <b>contrata</b> (1,077). Por monto, la contrata concentra el <b>82 %</b>: S/ 55,774 millones<sup class="fn"><a href="#ref1">1</a></sup>.</p>
+
+    <div class="grid g2 reveal" style="margin-bottom:16px">
+      <div class="card def" style="--c:var(--s2)">
+        <h3>Administración directa</h3>
+        <p>La propia entidad (municipio, gobierno regional o ministerio) construye con su presupuesto, su personal y su maquinaria. No contrata a una empresa para la obra; asume toda la responsabilidad técnica.</p>
+        <p class="note">Suele usarse para obras pequeñas y medianas: 999 de las 1,116 son de municipalidades.</p>
+      </div>
+      <div class="card def" style="--c:var(--s1)">
+        <h3>Contrata</h3>
+        <p>La entidad selecciona por concurso a una empresa privada, que construye y cobra por avance (valorizaciones), bajo la Ley General de Contrataciones Públicas. La entidad sigue a cargo del expediente, la supervisión y los pagos.</p>
+        <p class="note">Es la vía de las obras grandes: carreteras, presas, hospitales, agua para ciudades.</p>
+      </div>
+    </div>
+    <p class="note reveal">Definiciones resumidas de la Tabla 2 del informe<sup class="fn"><a href="#ref1">1</a></sup>. Existen otras modalidades (Gobierno a Gobierno, Obras por Impuestos, núcleo ejecutor, organismo internacional), que suman 45 obras.</p>
+
+    <div class="card reveal" style="margin-top:16px">
+      <h3>Participación en número de obras y en costo actualizado</h3>
+      <div class="legend" id="modLegend"></div>
+      <div class="chart short" id="chMod" role="img" aria-label="Barras apiladas al 100 %: participación de cada modalidad en número de obras y en costo"></div>
+      <div class="src">Fuente: Contraloría, Tablas 6 y 11; Anexo 01. Costo actualizado de la inversión.</div>
+    </div>
+
+    <div class="split even reveal" style="margin-top:16px">
+      <div class="card">
+        <h3>Número de obras por nivel de gobierno</h3>
+        <div class="chart short" id="chNivN" role="img" aria-label="Obras por contrata y por administración directa en cada nivel de gobierno"></div>
+      </div>
+      <div class="card">
+        <h3>Costo actualizado por nivel de gobierno (S/ millones)</h3>
+        <div class="chart short" id="chNivC" role="img" aria-label="Costo de obras por contrata y por administración directa en cada nivel de gobierno"></div>
+      </div>
+    </div>
+
+    <div class="grid g2 reveal" style="margin-top:16px">
+      <div class="callout">
+        <p style="margin:0"><b>299 obras por contrata del Gobierno Nacional suman S/ 37,985 millones</b>, el 56 % de todo el costo paralizado del país. Son pocas, pero enormes.</p>
+      </div>
+      <div class="callout" id="linea2">
+        <p style="margin:0">Cuidado al leer ese número: <b>S/ 17,105 millones</b> corresponden a una sola inversión, la <b>Línea 2 del Metro de Lima y Callao</b>. Lo que figura paralizado es un componente de S/ 19 millones (la reubicación de un complejo policial afectado por el patio Bocanegra), pero el anexo registra el costo de toda la inversión<sup class="fn"><a href="#ref2">2</a></sup>. Sin esa fila, la contrata sigue concentrando el <b>76 %</b> del costo (S/ 38,669 millones de S/ 50,748 millones).</p>
+      </div>
+    </div>
+
+    <div class="card reveal" style="margin-top:16px">
+      <h3>¿Entonces el privado funciona peor?</h3>
+      <p style="margin:.2em 0 .6em;color:var(--ink-2)">Estos datos no permiten decirlo. Solo cuentan las obras que se <i>pararon</i>, no cuántas se ejecutaron en total por cada modalidad, así que no se puede calcular qué proporción fracasa en cada una. Lo que sí muestran es que cuando se para una obra grande por contrata, el monto inmovilizado es mucho mayor, y que el "incumplimiento de contrato" es la causa más costosa. La administración directa, en cambio, aparece sobre todo en municipios y con causales como falta de recursos.</p>
+      <p class="note" style="margin:0">Más detalle en <a href="contratistas.html">Contratistas</a> y <a href="informe.html">Lo que dice la Contraloría</a>. Que una obra esté paralizada no implica, por sí solo, irregularidad o corrupción.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Causales -->
+<section class="chapter" id="causales" aria-labelledby="h-cau">
+  <div class="wrap">
+    <p class="eyebrow">Por qué se pararon</p>
+    <h2 id="h-cau">Una de cada cuatro obras, pero más de la mitad del dinero</h2>
+    <p class="lead">El <b>incumplimiento de contrato</b> explica el 24.6 % de las obras paralizadas y el <b>57.8 % del costo</b> (S/ 39,231 millones). La causa más frecuente, la falta de recursos, pesa poco en soles: 27.8 % de las obras, 4.4 % del costo<sup class="fn"><a href="#ref1">1</a></sup>.</p>
+    <div class="split even reveal">
+      <div class="card">
+        <h3>Número de obras</h3>
+        <div class="chart tall" id="chCauN" role="img" aria-label="Obras paralizadas por causal"></div>
+      </div>
+      <div class="card">
+        <h3>Costo actualizado (S/ millones)</h3>
+        <div class="chart tall" id="chCauC" role="img" aria-label="Costo de obras paralizadas por causal"></div>
+      </div>
+    </div>
+    <p class="note reveal">Causal reportada por la propia entidad en Infobras (Tabla 9 del informe). El costo del incumplimiento de contrato incluye la Línea 2 del Metro; sin ella sería el 43.6 % del total. "Incumplimiento" es una categoría administrativa: no equivale a que se haya probado responsabilidad de la empresa.</p>
+  </div>
+</section>
+
+<!-- 4. Mapa -->
+<section class="chapter" id="mapa" aria-labelledby="h-map">
+  <div class="wrap">
+    <p class="eyebrow">Dónde están</p>
+    <h2 id="h-map">Cusco y Puno tienen más obras; Lima, más dinero</h2>
+    <p class="lead">Cusco (364) y Puno (232) suman una de cada cuatro obras paralizadas, casi todas por administración directa. Lima concentra S/ 24,888 millones, en su mayoría por la Línea 2 del Metro.</p>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Variable del mapa">
+        <button type="button" data-map="n" aria-pressed="true">Nº de obras</button>
+        <button type="button" data-map="costo" aria-pressed="false">Costo actualizado</button>
+        <button type="button" data-map="saldo" aria-pressed="false">Saldo por ejecutar</button>
+        <button type="button" data-map="pct_contrata" aria-pressed="false">% por contrata</button>
+      </div>
+    </div>
+    <div class="split reveal">
+      <div class="card"><div class="chart map" id="chMap" role="img" aria-label="Mapa del Perú por departamento"></div></div>
+      <div class="card">
+        <h3 id="rankTitle">Ranking por departamento</h3>
+        <ol class="rank" id="rank"></ol>
+      </div>
+    </div>
+    <p class="note reveal">Colores en cinco clases por quintiles, para que un solo departamento no apague al resto. Límites departamentales: GeoJSON abierto derivado de cartografía del INEI<sup class="fn"><a href="#ref5">5</a></sup>. Aún no incluimos la tasa por habitante: falta la población departamental oficial de los Censos 2025 en un formato verificable.</p>
+  </div>
+</section>
+
+<!-- 5. Avance -->
+<section class="chapter" id="avance" aria-labelledby="h-av">
+  <div class="wrap">
+    <p class="eyebrow">Cuánto les falta</p>
+    <h2 id="h-av">260 obras se pararon con 90 % o más de avance</h2>
+    <p class="lead">Son obras casi terminadas y aún no entregadas: S/ 7,051 millones de costo y S/ 2,544 millones por ejecutar. En el otro extremo, <b>253 obras no llegaron al 10 %</b>. La mitad de todas tiene al menos 54 % de avance físico.</p>
+    <div class="card reveal">
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Medida del histograma">
+          <button type="button" data-av="n" aria-pressed="true">Nº de obras</button>
+          <button type="button" data-av="saldo" aria-pressed="false">Saldo por ejecutar</button>
+        </div>
+      </div>
+      <div class="chart" id="chAv" role="img" aria-label="Histograma de avance físico en tramos de 10 puntos"></div>
+      <div class="src">Avance físico registrado en Infobras (Anexo 01). Tramos de 10 puntos; el último incluye 100 %.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Antigüedad -->
+<section class="chapter" id="antiguedad" aria-labelledby="h-ant">
+  <div class="wrap">
+    <p class="eyebrow">Desde cuándo</p>
+    <h2 id="h-ant">406 obras empezaron hace más de diez años</h2>
+    <p class="lead">Iniciaron en 2015 o antes y siguen sin terminarse; la más antigua del registro empezó en 2007. Más de la mitad de las que declaran año de inicio (1,154 de 2,200) arrancó hace más de cinco años.</p>
+    <div class="card reveal">
+      <div class="chart" id="chAnio" role="img" aria-label="Obras paralizadas por año de inicio"></div>
+      <div class="src">Año de inicio de obra según Anexo 01. 38 obras con "No declarado" quedan fuera. Antigüedad contada al año del corte (2026); no indica desde cuándo está paralizada, dato que el anexo no trae.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Tipo -->
+<section class="chapter" id="tipo" aria-labelledby="h-tipo">
+  <div class="wrap">
+    <p class="eyebrow">Qué le falta a la gente</p>
+    <h2 id="h-tipo">Agua, caminos, riego, colegios y hospitales</h2>
+    <p class="lead">429 obras de saneamiento (agua y desagüe) están detenidas, 428 de transporte terrestre, 262 de riego, 150 de educación básica y 51 de atención médica. Las de salud son pocas pero caras: S/ 3,524 millones en 51 obras.</p>
+    <div class="card reveal">
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Medida por tipo de obra">
+          <button type="button" data-tipo="n" aria-pressed="true">Nº de obras</button>
+          <button type="button" data-tipo="costo" aria-pressed="false">Costo actualizado</button>
+          <button type="button" data-tipo="saldo" aria-pressed="false">Saldo por ejecutar</button>
+        </div>
+      </div>
+      <div class="chart tall" id="chTipo" role="img" aria-label="Obras paralizadas por tipo de obra"></div>
+      <div class="src">Tipo de obra, nivel 2, de Infobras (Anexo 01). "Otra infraestructura" agrupa obras sin tipo específico e incluye la Línea 2 del Metro.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Top 15 -->
+<section class="chapter" id="top" aria-labelledby="h-top">
+  <div class="wrap">
+    <p class="eyebrow">Las más grandes</p>
+    <h2 id="h-top">Las 15 inversiones más caras con obras paralizadas</h2>
+    <p class="lead">Ordenadas por costo actualizado de la inversión completa; cuando la obra paralizada es solo un componente, lo indicamos debajo. La columna "Expediente obra" es el costo de la obra según su expediente técnico; si la inversión lo supera más de 10 veces, lo marcamos con "inversión ≫ obra". Cada fila enlaza a su ficha en el Explorador y a la ficha pública en Infobras<sup class="fn"><a href="#ref4">4</a></sup>.</p>
+    <div class="card reveal table-scroll">
+      <table class="data cards" id="tblTop">
+        <thead><tr><th>#</th><th>Inversión y entidad</th><th>Dep.</th><th>Causal</th><th class="num">Avance</th><th class="num">Costo inversión (S/ M)</th><th class="num">Expediente obra (S/ M)</th><th>Ver</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="note reveal">Las causales son las reportadas por cada entidad. Busca cualquiera de las 2,238 obras en el <a href="explorador.html">Explorador</a>.</p>
+  </div>
+</section>
+
+<!-- 9. Navegación -->
+<section id="seguir" aria-labelledby="h-nav">
+  <div class="wrap">
+    <h2 id="h-nav">Seguir leyendo</h2>
+    <div class="grid g3 navcards">
+      <a href="explorador.html"><h3>Explorador</h3><p>Busca y filtra las 2,238 obras por departamento, entidad, causal o avance.</p></a>
+      <a href="contratistas.html"><h3>Contratistas</h3><p>Qué empresas y consorcios tienen obras paralizadas y por cuánto.</p></a>
+      <a href="costo.html"><h3>Costo de oportunidad</h3><p>Lo que pierde la gente mientras la obra no se usa: agua, salud, tiempo.</p></a>
+      <a href="control.html"><h3>Control</h3><p>3,581 servicios de control de la Contraloría (3,975 vínculos obra-servicio) sobre estas obras.</p></a>
+      <a href="informe.html"><h3>Lo que dice la Contraloría</h3><p>El informe oficial, sus tablas y advertencias, explicado.</p></a>
+      <a href="propuestas.html"><h3>Qué hacer</h3><p>Propuestas para destrabar las obras y evitar que se paren.</p></a>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-refs" style="padding-top:8px">
+  <div class="wrap">
+    <h2 id="h-refs" style="font-size:1.3rem">Referencias</h2>
+    <ol class="refs">
+      <li id="ref1">Contraloría General de la República. <i>Informe de obras paralizadas en el territorio nacional a setiembre de 2026</i> (corte 30/09/2026), Tablas 2, 6, 9, 11 y 12. <a href="https://www.gob.pe/institucion/contraloria/informes-publicaciones/8855208" rel="noopener" target="_blank">gob.pe/institucion/contraloria/informes-publicaciones/8855208</a> (<a href="https://cdn.www.gob.pe/uploads/document/file/11011946/8855208-informe-de-obras-paralizadas-en-el-territorio-nacional-a-setiembre-de-2026.PDF" rel="noopener" target="_blank">PDF</a>). Copia idéntica (SHA-256 verificado) en este repositorio: <a href="data/raw/informe_obras_paralizadas_set2026.pdf">informe_obras_paralizadas_set2026.pdf</a>.</li>
+      <li id="ref2">Contraloría General de la República. Anexo N.º 01: base de datos con la lista de obras públicas paralizadas (2,238 filas; fila Infobras 514406, CUI 2233850). <a href="https://cdn.www.gob.pe/uploads/document/file/11011947/8855208-anexo-n-01-base-de-datos-con-la-lista-de-obras-publicas-paralizadas-en-el-territorio-nacional.XLSX" rel="noopener" target="_blank">XLSX en gob.pe</a>. Copia idéntica: <a href="data/raw/anexo01_obras_paralizadas.xlsx">anexo01_obras_paralizadas.xlsx</a>; agregados en <a href="data/resumen.json">data/resumen.json</a>, generados por <code>etl/build_resumen.py</code>.</li>
+      <li id="ref3">Ley N.º 32513, Ley de Presupuesto del Sector Público para el Año Fiscal 2026 (S/ 257,561,619,143). <a href="https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32513-TXM.pdf" rel="noopener" target="_blank">leyes.congreso.gob.pe</a>. Comparación de magnitud: el costo actualizado es plurianual y el presupuesto es de un año.</li>
+      <li id="ref4">Contraloría General de la República. Infobras, Sistema Nacional de Información de Obras Públicas, ficha "Sumario de obra". <a href="https://infobras.contraloria.gob.pe/InfobrasWeb/" rel="noopener" target="_blank">infobras.contraloria.gob.pe</a>.</li>
+      <li id="ref5">Repositorio abierto <i>peru-geojson</i>, archivo peru_departamental_simple.geojson (límites departamentales con ubigeo INEI). <a href="https://github.com/juaneladio/peru-geojson" rel="noopener" target="_blank">github.com/juaneladio/peru-geojson</a>. Coordenadas redondeadas a 4 decimales.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot"><div class="wrap">Fuente: Contraloría General de la República — Informe de obras paralizadas a setiembre 2026 (corte 30/09/2026), Infobras. Elaboración propia. Datos y código abiertos.</div></footer>
+<script>(function(){var b=document.getElementById('themeBtn');if(!b)return;b.addEventListener('click',function(){var h=document.documentElement,d=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',d);try{localStorage.setItem('op_theme',d);}catch(e){}document.dispatchEvent(new CustomEvent('op:theme',{detail:d}));});})();</script>
+</body>
+</html>

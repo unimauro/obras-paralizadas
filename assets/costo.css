@@ -1,0 +1,45 @@
+/* costo.html — estilos propios (agente "costo"). Usa tokens de style.css. */
+.hero-c{padding:48px 0 24px}
+.est{display:inline-block;font:600 .72rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;border:1px dashed var(--muted);color:var(--muted);padding:5px 9px;border-radius:999px;margin-left:6px;vertical-align:middle}
+.explica{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.explica .card h3{font-size:1.05rem}
+.explica .num{font:900 1.6rem/1 var(--serif);color:var(--steel);margin-bottom:6px}
+.scen{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.scen .card{position:relative}
+.scen .card.central{border:2px solid var(--alert)}
+.scen .tag{font:700 .72rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.scen .card.central .tag{color:var(--alert)}
+.scen .v{font:900 clamp(1.7rem,5vw,2.3rem)/1.05 var(--serif);margin:8px 0 4px;font-variant-numeric:tabular-nums}
+.scen .sub{font-size:.88rem;color:var(--ink-2)}
+.scen .d{font-size:.8rem;color:var(--muted);margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+table.sens td.hl{background:color-mix(in srgb,var(--alert) 14%,transparent);font-weight:700}
+table.sens td.lo{background:color-mix(in srgb,var(--steel) 10%,transparent)}
+.calc{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:860px){.calc{grid-template-columns:minmax(280px,1fr) 1.4fr}}
+.ctrl{margin-bottom:18px}
+.ctrl label{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:.92rem;margin-bottom:6px}
+.ctrl label output{font-family:var(--mono);color:var(--alert)}
+.ctrl input[type=range]{width:100%;padding:0;border:0;background:none;accent-color:var(--alert);height:32px}
+.ctrl .hint{font-size:.78rem;color:var(--muted)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{font:inherit;font-size:.85rem;border:1px solid var(--line);background:var(--card);color:var(--ink-2);padding:7px 12px;border-radius:999px;cursor:pointer;min-height:36px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.out .big{font:900 clamp(2rem,7vw,3.2rem)/1 var(--serif);color:var(--alert);font-variant-numeric:tabular-nums}
+.out .row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.out .row b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.equiv{font-size:.88rem;color:var(--ink-2);margin-top:12px}
+.lever{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));align-items:stretch}
+.lever .card .v{font:900 clamp(1.6rem,5vw,2.2rem)/1.05 var(--serif);font-variant-numeric:tabular-nums}
+.lever .card.ok .v{color:var(--ok)} .lever .card.al .v{color:var(--alert)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.filters select,.filters input{min-height:40px;max-width:100%}
+.casi td .o{font-size:.86rem;line-height:1.35;display:block;max-width:46ch}
+.casi td .m{font-size:.76rem;color:var(--muted)}
+.bar-mini{height:6px;background:var(--paper-2);border-radius:3px;overflow:hidden;margin-top:4px;min-width:60px}
+.bar-mini i{display:block;height:100%;background:var(--ok);border-radius:3px}
+.more{margin-top:12px}
+.more button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:999px;cursor:pointer}
+details.tv{margin-top:10px} details.tv summary{cursor:pointer;font-size:.86rem;color:var(--steel)}
+.met h3{margin-top:22px}
+.met li{margin-bottom:6px}
+@media(max-width:560px){.casi th.hide-s,.casi td.hide-s{display:none} section{padding:40px 0}}

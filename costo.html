@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Costo de oportunidad — Obras Paralizadas</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="canonical" href="https://unimauro.github.io/obras-paralizadas/costo.html">
+<meta name="description" content="Cuánto le cuesta al Perú tener miles de millones ya invertidos en obras paralizadas que no prestan servicio. Estimación propia con escenarios y calculadora.">
+<script>(function(){try{var t=localStorage.getItem('op_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Costo de oportunidad de las obras paralizadas en el Perú">
+<meta property="og:description" content="Estimación propia: cuánto cuesta cada año que el capital ya ejecutado en obras paralizadas no presta servicio. Escenarios, calculadora y las obras casi terminadas.">
+<meta property="og:image" content="https://unimauro.github.io/obras-paralizadas/assets/og.png">
+<meta property="og:url" content="https://unimauro.github.io/obras-paralizadas/costo.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/costo.css">
+</head>
+<body>
+<div class="tape"></div>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="index.html">Obras <b>Paralizadas</b></a>
+  <nav class="nav">
+    <a href="index.html">Panorama</a><a href="explorador.html">Explorador</a><a href="contratistas.html">Contratistas</a>
+    <a href="costo.html" aria-current="page">Costo de oportunidad</a><a href="control.html">Control</a><a href="informe.html">Lo que dice la Contraloría</a>
+    <a href="propuestas.html">Qué hacer</a><a href="metodologia.html">Metodología</a>
+  </nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">◐</button>
+</div></header>
+
+<main>
+<section class="hero-c"><div class="wrap">
+  <div class="eyebrow">Costo de oportunidad · estimación propia</div>
+  <h1>El dinero enterrado</h1>
+  <p class="lead">El daño de una obra paralizada no es solo lo que falta construir. Es también todo lo que <b>ya se pagó</b> y no rinde: un colegio a medio techar no educa, una planta de agua sin terminar no abastece. Ese dinero podría haber estado dando servicio desde el día en que la obra debía entregarse.</p>
+  <div class="grid g3" style="margin-top:22px">
+    <div class="card kpi"><div class="v" data-k="k_fin">—</div><div class="l">ya ejecutados y atribuibles a lo paralizado (de <span data-k="k_inv">—</span> devengados en las inversiones completas: ver <a href="#ajuste-sec">ajuste</a>)<sup class="fn"><a href="#ref1">1</a></sup> <span class="est">estimación</span></div></div>
+    <div class="card kpi alert"><div class="v" data-k="flujo_central">—</div><div class="l">costo de oportunidad <b>por cada año</b> adicional de paralización, a la tasa social de descuento del MEF (8 %)<sup class="fn"><a href="#ref2">2</a></sup> <span class="est">estimación</span></div></div>
+    <div class="card kpi alert"><div class="v" data-k="co_central">—</div><div class="l">costo de oportunidad acumulado al 30/09/2026, escenario central <span class="est">estimación</span></div></div>
+  </div>
+  <p class="note" style="margin-top:12px" id="kpiNote"></p>
+</div></section>
+
+<section style="padding-top:8px"><div class="wrap">
+  <h2>¿Qué es el costo de oportunidad?</h2>
+  <div class="explica">
+    <div class="card"><div class="num">1</div><h3>El dinero ya salió</h3><p>Cuando una obra se paraliza, el Estado ya pagó una parte: expediente, materiales, avance físico. Eso es el <b>capital ejecutado</b> en lo paralizado.</p></div>
+    <div class="card"><div class="num">2</div><h3>Pero no rinde</h3><p>Ese capital debía convertirse en servicio (agua, aulas, carreteras) desde la fecha de entrega prevista. Mientras la obra siga detenida, rinde cero.</p></div>
+    <div class="card"><div class="num">3</div><h3>Y el tiempo cuesta</h3><p>El MEF fija cuánto “cuesta” al país inmovilizar recursos públicos: la <b>tasa social de descuento</b>, 8 % real anual<sup class="fn"><a href="#ref2">2</a></sup>. Capital × tasa × años = lo que se dejó de ganar.</p></div>
+  </div>
+  <div class="callout" style="margin-top:18px">Analogía: es como haber pagado el 80 % de una casa que no se puede habitar. Además de lo pagado, pierdes cada mes el alquiler que te ahorrarías viviendo en ella. Aquí el “alquiler” es el servicio público que no llega.</div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">Escenarios</div>
+  <h2>No hay un número mágico: hay tres</h2>
+  <p class="lead">El resultado depende de la tasa, de cuándo empieza a correr el reloj y de cómo se mide lo invertido. Por eso mostramos un rango, no una cifra única.</p>
+  <div class="scen" id="scen"></div>
+  <div class="card" id="ajuste-sec" style="margin-top:30px">
+    <h3>Ajuste: la Línea 2 y otras obras que son solo una parte de su inversión</h3>
+    <div id="ajuste"></div>
+    <div class="grid g2" style="margin-top:12px">
+      <div><h3 style="font-size:1rem">Las 10 con mayor ajuste</h3><div class="table-scroll"><table class="data casi" id="tParc"></table></div></div>
+      <div><h3 style="font-size:1rem">Departamentos que más cambian (costo acumulado, 8 %)</h3><div class="table-scroll"><table class="data" id="tAjDep"></table></div></div>
+    </div>
+  </div>
+  <h3 style="margin-top:34px">Sensibilidad: costo acumulado (S/ millones) según tasa y tolerancia</h3>
+  <p class="note">Filas: tasa real anual. Columnas: años de “tolerancia” después del fin del plazo previsto antes de contar el costo (para no castigar ampliaciones de plazo normales). Capital = devengado acotado al componente paralizado (como en el central). Resaltado: escenario central.</p>
+  <div class="table-scroll"><table class="data sens" id="sens"></table></div>
+  <p class="note" id="robust"></p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">Calculadora</div>
+  <h2>Pon tus propios supuestos</h2>
+  <div class="calc">
+    <div class="card">
+      <div class="ctrl"><label for="rRate">Tasa real anual <output id="oRate">8 %</output></label>
+        <input type="range" id="rRate" min="0" max="12" step="0.5" value="8">
+        <div class="hint">8 % = tasa social de descuento del MEF · 4.5 % ≈ costo real de la deuda soberana</div></div>
+      <div class="ctrl"><label for="rTol">Tolerancia tras el fin previsto <output id="oTol">0 años</output></label>
+        <input type="range" id="rTol" min="0" max="5" step="0.5" value="0">
+        <div class="hint">Años que no se cuentan como pérdida (ampliaciones de plazo razonables)</div></div>
+      <div class="ctrl"><label for="rExtra">Si siguen paralizadas… <output id="oExtra">+0 años</output></label>
+        <input type="range" id="rExtra" min="0" max="10" step="1" value="0">
+        <div class="hint">Proyecta el costo si ninguna se reactiva en los próximos años</div></div>
+      <div class="ctrl"><label>Capital considerado</label><div class="hint" style="margin-bottom:6px">“Inversión completa” incluye la Línea 2 entera: sobreestima.</div>
+        <div class="seg" id="segBase">
+          <button type="button" data-b="obra" aria-pressed="true">Acotado (central)</button>
+          <button type="button" data-b="min" aria-pressed="false">Acotado estricto (bajo)</button>
+          <button type="button" data-b="max" aria-pressed="false">Con avance físico (alto)</button>
+          <button type="button" data-b="inv" aria-pressed="false">Inversión completa</button>
+        </div></div>
+      <div class="ctrl"><label for="rEnc">Encarecimiento al reactivar <output id="oEnc">0 %</output></label>
+        <input type="range" id="rEnc" min="0" max="60" step="5" value="0">
+        <div class="hint">Supuesto libre: % extra sobre el saldo por deterioro, reprecios y nuevos expedientes. No hay un dato oficial agregado; por eso empieza en 0.</div></div>
+    </div>
+    <div class="card out" aria-live="polite">
+      <div class="note">Costo de oportunidad acumulado <span class="est">estimación</span></div>
+      <div class="big" id="cBig">—</div>
+      <div class="row"><span>Costo por cada año más</span><b id="cFlow">—</b></div>
+      <div class="row"><span>Capital considerado</span><b id="cK">—</b></div>
+      <div class="row"><span>Encarecimiento del saldo (supuesto)</span><b id="cEnc">—</b></div>
+      <div class="row"><span>Total: oportunidad + encarecimiento</span><b id="cTot">—</b></div>
+      <p class="equiv" id="cEq"></p>
+      <div id="chDep" class="chart tall" role="img" aria-label="Costo de oportunidad por departamento"></div>
+      <details class="tv"><summary>Ver como tabla</summary><div class="table-scroll"><table class="data" id="tDep"></table></div></details>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">Dónde pesa</div>
+  <h2>Por tipo de obra, modalidad y nivel de gobierno</h2>
+  <p class="note">Escenario central (TSD 8 %, costo desde el fin del plazo previsto, capital acotado al componente paralizado). Cambia con la calculadora solo el gráfico por departamento; estos usan el escenario central. Conteos sobre las 2,212 obras con costo y saldo registrados (26 no los tienen), por eso difieren levemente de las tablas de la Contraloría.</p>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card"><h3>Por tipo de obra</h3><div id="chTipo" class="chart" role="img" aria-label="Costo de oportunidad por tipo de obra"></div>
+      <details class="tv"><summary>Ver como tabla</summary><div class="table-scroll"><table class="data" id="tTipo"></table></div></details></div>
+    <div class="card"><h3>Por modalidad y nivel</h3><div class="table-scroll"><table class="data" id="tMod"></table></div>
+      <div class="table-scroll" style="margin-top:14px"><table class="data" id="tNiv"></table></div></div>
+  </div>
+</div></section>
+
+<section id="casi"><div class="wrap">
+  <div class="eyebrow">Las casi terminadas</div>
+  <h2>Con poco se pone en uso mucho</h2>
+  <p class="lead" id="casiLead"></p>
+  <div class="lever" id="lever"></div>
+  <div class="callout" style="margin-top:16px" id="casiNote"></div>
+  <div class="filters">
+    <select id="fDep" aria-label="Filtrar por departamento"><option value="">Todos los departamentos</option></select>
+    <select id="fTipo" aria-label="Filtrar por tipo"><option value="">Todos los tipos</option></select>
+    <select id="fSort" aria-label="Ordenar">
+      <option value="k_fin">Mayor inversión ya ejecutada</option>
+      <option value="palanca">Más inversión puesta en uso por sol de saldo</option>
+      <option value="saldo_asc">Menor saldo por ejecutar</option>
+      <option value="t">Más años de retraso</option>
+    </select>
+  </div>
+  <div class="table-scroll"><table class="data casi" id="tCasi"></table></div>
+  <div class="more"><button type="button" id="btnMore">Ver más</button> <span class="note" id="casiCount"></span></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">Servicios no prestados</div>
+  <h2>¿A cuántas personas afecta?</h2>
+  <p class="lead">Honestamente: <b>el anexo de la Contraloría no trae número de beneficiarios</b>, así que no lo inventamos. El Banco de Inversiones del MEF sí registra beneficiarios por código único de inversión (CUI), pero esa consulta masiva no forma parte de esta versión. Lo que sí podemos decir es qué servicios están detenidos:</p>
+  <div class="table-scroll"><table class="data" id="tServ"></table></div>
+  <p class="note">Columnas en S/ millones. “≥ 90 %” = obras con avance físico de al menos 90 %.</p>
+</div></section>
+
+<section class="met"><div class="wrap">
+  <div class="eyebrow">Metodología y limitaciones</div>
+  <h2>Cómo se calculó</h2>
+  <h3>Datos</h3>
+  <p>Anexo 01 del informe de la Contraloría con 2,238 obras paralizadas al 30/09/2026<sup class="fn"><a href="#ref1">1</a></sup>. Los totales de costo actualizado (S/ 67,853 M) y saldo de inversión (S/ 30,700 M) coinciden con las Tablas 7 y 8 del informe.</p>
+  <h3>Capital ejecutado</h3>
+  <p><b>Capital = costo actualizado − saldo de inversión</b>. Es el devengado acumulado de la inversión: el MEF usa exactamente esa identidad en su ayuda memoria sobre obras paralizadas (684 inversiones: costo S/ 21,141 M, devengado S/ 13,100 M, saldo S/ 8,041 M)<sup class="fn"><a href="#ref5">5</a></sup>. Incluye expediente técnico, supervisión y otros componentes, no solo la obra física.</p>
+  <p><b>Acotado al componente paralizado.</b> Esos montos son de la inversión completa (CUI). Cuando el costo de expediente de la obra es menor al 30 % del costo de la inversión <i>y</i> la descripción de la obra difiere de la de la inversión (similitud de texto &lt; 0.8), usamos como capital lo valorizado en la obra (costo de expediente − saldo de obra) o, si ese dato no es coherente, avance físico × costo de expediente, con tope en el devengado. Así la Línea 2 del Metro (S/ 12.7 mil M devengados) cuenta solo la reubicación paralizada (≈ S/ 8 M). El escenario bajo aplica el mismo tope también cuando la descripción coincide.</p>
+  <h3>Reloj</h3>
+  <p>El anexo <b>no publica la fecha de paralización</b>, así que no decimos “años paralizada”. Supuesto: el costo corre desde el <b>fin del plazo previsto</b> = 1 de julio del año de inicio + plazo de ejecución en días. Desde ese día el servicio debía existir; el retraso es la diferencia hasta el 30/09/2026 (0 si aún no vencía). Ponerlo a mitad de año implica un error de ± 0.5 años por obra.</p>
+  <h3>Fórmula</h3>
+  <p>Costo de oportunidad = Capital × ((1 + r)<sup>t</sup> − 1). Es el rendimiento compuesto que ese capital habría generado a la tasa r durante t años. El “costo por año adicional” es Capital × r.</p>
+  <h3>Tasas</h3>
+  <ul>
+    <li><b>8 %</b>: tasa social de descuento general del MEF; según el propio MEF “representa el costo de oportunidad en que incurre el país cuando utiliza recursos para financiar sus proyectos”<sup class="fn"><a href="#ref2">2</a></sup>.</li>
+    <li><b>4.5 %</b>: aproximación al costo real de endeudarse del Tesoro: rendimiento del bono soberano a 10 años en soles, 6.52 % en setiembre de 2026<sup class="fn"><a href="#ref3">3</a></sup>, menos la meta de inflación de 2 % del BCRP<sup class="fn"><a href="#ref4">4</a></sup>.</li>
+  </ul>
+  <h3>Lo que esto NO es</h3>
+  <ul>
+    <li>No es una pérdida contable ni un perjuicio determinado por un órgano de control. Es una <b>estimación propia</b> del valor del tiempo perdido.</li>
+    <li>No mide los beneficios sociales concretos que se dejaron de recibir (salud, tiempo, productividad): eso exige los estudios de preinversión de cada obra. La tasa social es un piso razonable, no un techo.</li>
+    <li>No mide corrupción. La causa más frecuente de paralización es la falta de recursos (622 obras), seguida por incumplimiento de contrato (551)<sup class="fn"><a href="#ref1">1</a></sup>. La Contraloría estimó en S/ 24,268 M el perjuicio por corrupción e inconducta funcional en todo el gasto público de 2023<sup class="fn"><a href="#ref6">6</a></sup>, pero el contralor que sucedió a quien la presentó afirmó en noviembre de 2024 que la cifra correcta sería S/ 3,800 M<sup class="fn"><a href="#ref7">7</a></sup>. Ninguna de las dos se refiere a estas obras, y aquí no se usan.</li>
+  </ul>
+  <h3>Limitaciones</h3>
+  <ul id="limits"></ul>
+  <p class="note">Código: <code>etl/costo_oportunidad.py</code> → <code>data/costo.json</code>. Datos y código abiertos.</p>
+
+  <h3 style="margin-top:30px">Referencias</h3>
+  <ol class="refs">
+    <li id="ref1">Contraloría General de la República (2026). <i>Informe de obras paralizadas en el territorio nacional a setiembre de 2026</i> y Anexo 01. Copia en <a href="data/raw/informe_obras_paralizadas_set2026.pdf">data/raw/</a>.</li>
+    <li id="ref2">MEF, Directiva 001-2019-EF/63.01, Anexo N.° 11 “Parámetros de evaluación social”, Tabla 01 (TSD 8 %). <a href="https://www.mef.gob.pe/contenidos/inv_publica/anexos/anexo11_directiva001_2019EF6301.pdf" rel="noopener" target="_blank">mef.gob.pe</a></li>
+    <li id="ref3">BCRP, serie PD31895MM “Rendimiento del bono del gobierno peruano a 10 años (en S/)”, promedio set-2026: 6.52 %. <a href="https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PD31895MM/html" rel="noopener" target="_blank">estadisticas.bcrp.gob.pe</a></li>
+    <li id="ref4">BCRP, meta de inflación (2 %, rango 1 %–3 %). <a href="https://www.bcrp.gob.pe/politica-monetaria/meta-de-inflacion.html" rel="noopener" target="_blank">bcrp.gob.pe</a></li>
+    <li id="ref5">MEF – DGPMI (17/07/2026). Nota informativa “Ayuda memoria: obras paralizadas vinculadas a inversiones”, Cuadro 1. <a href="https://www.mef.gob.pe/contenidos/inv_publica/docs/novedades/notas_informativas/2026/20260717.pdf" rel="noopener" target="_blank">mef.gob.pe</a></li>
+    <li id="ref6">Infobae (27/02/2024), sobre la “Estimación de la corrupción e inconducta funcional 2023” de la Contraloría: S/ 24,268 M, 12.7 % del presupuesto devengado. <a href="https://www.infobae.com/peru/2024/02/27/peru-perdio-mas-de-s24000-millones-por-casos-de-corrupcion-en-el-2023-las-cinco-regiones-mas-perjudicadas/" rel="noopener" target="_blank">infobae.com</a>. Serie anterior: <a href="https://www.gob.pe/institucion/contraloria/noticias/629665-peru-perdio-mas-de-s-24-mil-millones-en-2021-por-corrupcion-e-inconducta-funcional" rel="noopener" target="_blank">gob.pe/contraloria (2021)</a>.</li>
+    <li id="ref7">Congreso de la República (21/11/2024). “Contralor admite deficiencias en aplicación del control concurrente”. <a href="https://comunicaciones.congreso.gob.pe/despacho-informa/contralor-admite-deficiencias-en-aplicacion-del-control-concurrente/" rel="noopener" target="_blank">congreso.gob.pe</a></li>
+  </ol>
+</div></section>
+</main>
+
+<footer class="site-foot"><div class="wrap">Fuente: Contraloría General de la República — Informe de obras paralizadas a setiembre 2026 (corte 30/09/2026), Infobras. Elaboración propia. Datos y código abiertos.</div></footer>
+
+<script>
+document.getElementById('themeBtn').addEventListener('click',function(){var h=document.documentElement,d=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',d);try{localStorage.setItem('op_theme',d);}catch(e){}document.dispatchEvent(new Event('themechange'));});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<script src="assets/costo.js"></script>
+</body>
+</html>

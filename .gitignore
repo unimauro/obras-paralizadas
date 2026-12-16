@@ -1,0 +1,7 @@
+etl/venv/
+**/__pycache__/
+*.pyc
+.DS_Store
+.venv/
+AGENTS_BRIEF.md
+BACKLOG.md

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metodología — fuentes, conciliación y limitaciones — Observatorio de Obras Paralizadas</title>
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="description" content="Cómo se procesaron el informe y los anexos de la Contraloría sobre obras paralizadas (corte 30-set-2026): fuentes, definiciones, conciliación tabla por tabla, limitaciones, diccionario de campos, licencia y cómo citar.">
+<meta name="theme-color" content="#1d1a16">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_PE">
+<meta property="og:site_name" content="Obras Paralizadas">
+<meta property="og:title" content="Metodología del Observatorio de Obras Paralizadas">
+<meta property="og:description" content="Fuentes, conciliación con el informe de la Contraloría (865 de 867 cifras reproducidas), limitaciones y diccionario de datos.">
+<link rel="canonical" href="https://unimauro.github.io/obras-paralizadas/metodologia.html">
+<meta property="og:url" content="https://unimauro.github.io/obras-paralizadas/metodologia.html">
+<meta property="og:image" content="https://unimauro.github.io/obras-paralizadas/assets/og.png">
+<meta name="twitter:image" content="https://unimauro.github.io/obras-paralizadas/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var t=localStorage.getItem('op_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/informe.css">
+<script src="assets/informe.js" defer></script>
+</head>
+<body data-page="metodologia">
+<div class="tape"></div>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="index.html">Obras <b>Paralizadas</b></a>
+  <nav class="nav">
+    <a href="index.html">Panorama</a><a href="explorador.html">Explorador</a><a href="contratistas.html">Contratistas</a>
+    <a href="costo.html">Costo de oportunidad</a><a href="control.html">Control</a><a href="informe.html">Lo que dice la Contraloría</a>
+    <a href="propuestas.html">Qué hacer</a><a href="metodologia.html" aria-current="page">Metodología</a>
+  </nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">◐</button>
+</div></header>
+
+<main>
+<section class="hero-inf"><div class="wrap">
+  <div class="eyebrow">Metodología</div>
+  <h1>Cómo se hizo</h1>
+  <p class="lead">Este sitio no produce datos nuevos: reorganiza los que publicó la Contraloría General de la República con corte al 30 de setiembre de 2026. Aquí está de dónde salen, qué hicimos con ellos, qué tan bien cuadran con el informe oficial y dónde están sus límites.</p>
+  <nav class="toc" aria-label="En esta página">
+    <a href="#fuentes">Fuentes</a><a href="#definiciones">Definiciones</a><a href="#proceso">Procesamiento</a><a href="#conciliacion">Conciliación</a>
+    <a href="#inventario">Columnas del inventario</a><a href="#limitaciones">Limitaciones</a><a href="#diccionario">Diccionario</a><a href="#licencia">Licencia</a><a href="#citar">Cómo citar</a>
+  </nav>
+</div></section>
+
+<section id="fuentes" class="tight"><div class="wrap">
+  <h2>1. Fuentes</h2>
+  <div class="table-scroll"><table class="data">
+    <thead><tr><th>Documento</th><th>Qué aporta</th><th>Copia local</th></tr></thead>
+    <tbody>
+      <tr><td>Informe N° 003-2026-CG/SESNC, <i>Informe de obras paralizadas en el territorio nacional a setiembre 2026</i> (17 p., nov-2026)<sup class="fn"><a href="#r1">1</a></sup></td><td>Definición, 16 tablas, 9 conclusiones</td><td><a href="data/raw/informe_obras_paralizadas_set2026.pdf" download>PDF</a></td></tr>
+      <tr><td>Anexo N° 01 — base de datos de obras paralizadas<sup class="fn"><a href="#r1">1</a></sup></td><td>2,238 filas, 38 columnas</td><td><a href="data/raw/anexo01_obras_paralizadas.xlsx" download>XLSX</a></td></tr>
+      <tr><td>Anexo N° 02 — servicios de control efectuados<sup class="fn"><a href="#r1">1</a></sup></td><td>3,975 filas (3,581 servicios únicos; 1,185 obras)</td><td><a href="data/raw/anexo02_servicios_control.xlsx" download>XLSX</a></td></tr>
+      <tr><td>Informes y reportes anteriores de la Contraloría (2019; jun-2022 a jun-2026)<sup class="fn"><a href="#r2">2</a></sup></td><td>Serie histórica: 23 puntos = el reporte 2019 (corte jul-2018, no comparable) + 21 informes de jun-2022 a jun-2026 + el informe actual</td><td><a href="data/historico.json">historico.json</a></td></tr>
+      <tr><td>Infobras<sup class="fn"><a href="#r3">3</a></sup> y Banco de Inversiones del MEF<sup class="fn"><a href="#r4">4</a></sup></td><td>Fichas por obra (enlaces desde el Explorador)</td><td>—</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Integridad: el PDF descargado de gob.pe y la copia en <span class="mono">data/raw/</span> tienen el mismo SHA-256 (<span class="mono">4bae3ab79cdf3113c829…</span>). Las cifras del sitio provienen de los anexos; el texto citado, del PDF. Consulta realizada el 16-dic-2026.</p>
+</div></section>
+
+<section id="definiciones" class="tight"><div class="wrap">
+  <h2>2. Definiciones</h2>
+  <div class="grid g2">
+    <div class="card"><h3>Obra pública paralizada</h3><p>«No registra avance físico en un periodo mínimo de seis (6) meses, o cuenta con un contrato resuelto o nulo no culminado […]» y «se ejecuta bajo las modalidades por contrata, administración directa, Asociaciones Público-Privadas, Obras por Impuestos, núcleos ejecutores u otras modalidades establecidas por ley, que contenga un componente de edificación o infraestructura» (informe, p. 8). Base: Directiva N° 004-2025-CG/VCST.<sup class="fn"><a href="#r5">5</a></sup></p>
+      <p class="note">Esta definición cambió: hasta set-2022 bastaban 3 meses sin avance; desde dic-2025 se suman las obras con contrato resuelto o nulo. Por eso la serie histórica tiene dos quiebres.</p></div>
+    <div class="card"><h3>Otros términos</h3><ul>
+      <li><b>Costo de inversión actualizado</b>: costo vigente de la inversión (CUI) en la Consulta Avanzada del MEF (nota de la Tabla 3, p. 8).</li>
+      <li><b>Saldo de inversión por ejecutar</b>: lo que falta gastar de esa inversión, según el MEF.</li>
+      <li><b>PIM</b>: «presupuesto actualizado de la entidad pública a consecuencia de las modificaciones presupuestarias […] a partir del PIA» (p. 12).</li>
+      <li><b>Administración directa</b>: la entidad ejecuta con sus propios recursos, personal y maquinaria; <b>por contrata</b>: selecciona a una empresa bajo la Ley N° 32069 (p. 4–5).</li>
+      <li><b>Causal</b>: motivo declarado por la entidad en Infobras o el Banco de Inversiones, no verificado en el informe (p. 11).</li>
+    </ul></div>
+  </div>
+  <div class="callout" style="margin-top:14px"><b>Paralizada no significa corrupta.</b> En ningún lugar del sitio se atribuye responsabilidad a una persona o empresa salvo que exista una fuente oficial (informe de control con responsabilidades, sentencia o inhabilitación del OECE). Un contratista con obras paralizadas puede no tener culpa alguna.</div>
+</div></section>
+
+<section id="proceso" class="tight"><div class="wrap">
+  <h2>3. Procesamiento</h2>
+  <ol>
+    <li><span class="mono">etl/build_base.py</span> lee los dos Excel con pandas, renombra columnas, limpia espacios y convierte fechas → <span class="mono">data/obras.json</span> y <span class="mono">data/control.json</span>. No se elimina ni se corrige ninguna fila.</li>
+    <li><span class="mono">etl/informe_extract.py</span> extrae el texto del PDF con pdfplumber, parsea las tablas 3–16 (con verificación de cada fila contra el texto de su página) y copia literal la definición y las conclusiones → <span class="mono">data/informe.json</span>.</li>
+    <li><span class="mono">etl/informe_conciliacion.py</span> recalcula cada celda numérica de las tablas desde los anexos → <span class="mono">data/informe_conciliacion.json</span>.</li>
+    <li><span class="mono">etl/informe_historico.py</span> registra los totales de 23 cortes (el reporte 2019, 21 informes de jun-2022 a jun-2026 y el actual), con URL, página del PDF y la cadena exacta encontrada; con <span class="mono">--verificar</span> vuelve a buscarlas en los PDF descargados → <span class="mono">data/historico.json</span>.</li>
+    <li>Otros scripts del sitio (portada, contratistas, costo de oportunidad, control) producen agregados en <span class="mono">data/</span>; cada página indica su fuente.</li>
+  </ol>
+  <p class="note">El sitio es estático: los gráficos leen esos JSON locales; no consulta APIs del Estado en vivo. Las descargas de sitios del Estado se hicieron con pausas de al menos 1 segundo entre peticiones.</p>
+</div></section>
+
+<section id="conciliacion" class="tight"><div class="wrap">
+  <h2>4. Conciliación con el informe</h2>
+  <p class="lead" id="conRes">Cargando…</p>
+  <p>Criterio: conteos exactos; montos con tolerancia de S/ 1; porcentajes con ±0.011 puntos (redondeo del informe). Para la Tabla 5 agrupamos los sectores del anexo como el informe: «Educación» = EDUCACIÓN/CULTURA + EDUCACIÓN; «Otros sectores» = el resto. Para la Tabla 16 contamos pares servicio × departamento, como explica la nota (*) del informe (3,433 registros de Control Simultáneo, 3,383 únicos).</p>
+  <div class="card"><div class="table-scroll" id="conTabla"></div></div>
+  <h3 style="margin-top:22px">Cifras del texto</h3>
+  <div class="card"><div class="table-scroll" id="conTexto"></div></div>
+  <p class="note" style="margin-top:10px"><b>La única diferencia</b>: el PIM 2026 total de la Tabla 12 (S/ 3,534.76 M) no se reproduce desde el Anexo 01 (S/ 3,196.99 M). El conteo de obras con PIM (763) sí coincide; 15 obras marcadas «con PIM» tienen el monto vacío o en cero, y hay CUI repetidos cuyo PIM sólo figura en una fila. No sabemos cuál es la causa exacta; para el PIM usamos la cifra del informe.</p>
+</div></section>
+
+<section id="inventario" class="tight"><div class="wrap">
+  <h2>5. Las columnas del inventario del MEF vienen corridas</h2>
+  <p>En el Anexo 01, la columna «ESTA EN EL INVENTARIO OBRAS PARALIZADAS MEF» está <b>vacía en las 2,238 filas</b> y la siguiente, «FECHA DE REGISTRO EN EL INVENTARIO», no tiene fechas sino <b>SI/NO</b>. Nuestra lectura: ese SI/NO responde a «¿está en el inventario?» y la fecha de registro no se publicó. No se trata de que todo el bloque esté corrido: las columnas siguientes son coherentes entre sí.</p>
+  <div class="grid g2">
+    <div class="card"><h3>Pruebas</h3><div class="table-scroll" id="invConteos"></div></div>
+    <div class="card"><h3>Por qué es la lectura correcta</h3><ul>
+      <li>Las 306 obras con informe de estado situacional y las 152 en lista priorizada están <b>todas</b> marcadas SI: sólo una obra inventariada puede tener esos registros.</li>
+      <li><span class="mono">fecha_prior</span> está vacía exactamente en las 1,509 obras con NO y vale 0 en las 577 inventariadas no priorizadas.</li>
+      <li>El informe (p. 8) dice que usó el «Inventario de obras públicas paralizadas del Banco de Inversiones», pero no da la cifra.</li>
+    </ul>
+    <p><b>Resultado:</b> 729 obras (32.6 %) figuran en el inventario del MEF; 1,509 no. Usamos <span class="mono">fecha_inventario</span> como indicador SI/NO y nunca como fecha. Un valor 0 en <span class="mono">fecha_prior</span> significa «sin fecha».</p></div>
+  </div>
+</div></section>
+
+<section id="limitaciones" class="tight"><div class="wrap">
+  <h2>6. Limitaciones</h2>
+  <div class="obs grid g2">
+    <div class="card" style="border-left:5px solid var(--alert)"><h3>La principal: los montos son de la inversión completa</h3>
+      <p><span class="mono">costo_act</span> y <span class="mono">saldo_inv</span> corresponden al CUI completo según el MEF, no al tramo o componente paralizado. Cuando varias obras comparten un CUI, el monto aparece en una sola fila (26 filas sin monto), así que sumar no duplica.</p>
+      <p>Caso extremo: la obra Infobras 514406 (CUI 2233850, ATU) lleva el costo de la <b>Línea 2 del Metro de Lima y Callao: S/ 17,105 M, el 25 % del total nacional</b>, pero la obra paralizada es la reubicación de un complejo de adiestramiento canino de la DIRANDRO, con costo de expediente de S/ 19.1 M. Sin esa fila: total S/ 50,748 M; contrata S/ 38,669 M (76 % en vez de 82 %). Con el costo de obra según expediente técnico (<span class="mono">costo_et</span>), el total es S/ 24,555 M y contrata representa 79.5 %.</p>
+      <p class="note">Mostramos las cifras oficiales porque son las del informe, con una vista o nota «sin Línea 2» donde un total o un ranking depende de esa fila. El PDF sólo indica en una nota que el valor «es obtenido de la Consulta Avanzada de Inversiones del Banco de Inversiones del MEF» (p. 8); no advierte el efecto.</p></div>
+    <div class="card"><h3>Sin fecha de paralización</h3><p>El Anexo 01 no dice desde cuándo está detenida cada obra. Sólo trae el año de inicio de obra (2007–2026; 38 «No declarado»). Por eso decimos «años desde el inicio» (2026 − año de inicio), nunca «años paralizada».</p></div>
+    <div class="card"><h3>Causales autodeclaradas</h3><p>La causal la registra la entidad que ejecuta la obra. No hay verificación independiente en el informe, y una sola causal por obra simplifica casos con varias.</p></div>
+    <div class="card"><h3>Otros problemas del anexo</h3><ul>
+      <li>2 códigos Infobras duplicados: 26346 y 539557.</li>
+      <li>142 obras con costo actualizado 0 (141 de ellas sin CUI, por lo que el MEF no tiene registro).</li>
+      <li>99 obras con «saldo de obra» negativo (costo de obra menor que lo valorizado).</li>
+      <li>Anexo 02: 575 servicios sin URL de informe y 1 con una URL interna inválida (localhost).</li>
+      <li>Los enlaces del MEF a informes situacionales y resoluciones de priorización no siempre responden a descargas automáticas; se enlazan con advertencia.</li>
+    </ul></div>
+    <div class="card"><h3>Serie histórica no homogénea</h3><p>Cambios de definición (3 → 6 meses en dic-2022; contratos resueltos o nulos desde dic-2025), de fuentes (Inventario del MEF desde mar-2024) y de métrica (2018: monto contratado, sólo gobierno nacional y regional). No hay informes nacionales oficiales entre ago-2018 y may-2022 en la colección de gob.pe; las cifras de prensa de ese periodo no se incluyen. Dos informes anteriores tienen erratas en el texto (set-2024 y mar-2026); usamos sus tablas.</p></div>
+    <div class="card"><h3>Costos actualizados que no se parecen al expediente</h3><p>8 obras tienen un costo actualizado mayor a S/ 500 M <b>y</b> más de 10 veces su costo de obra según expediente técnico. Ejemplos: Infobras 53687 (Municipalidad Provincial de Lauricocha, S/ 1,346 M de costo actualizado contra un expediente registrado en 0), 89166 (Municipalidad Distrital de Kelluyo, S/ 834 M contra S/ 0.9 M) y 514406 (Línea 2, S/ 17,105 M contra S/ 19.1 M). Puede deberse a que el CUI agrupa una inversión mayor o a errores de registro; no lo verificamos obra por obra. Las 8: 53687, 81923, 89166, 89476, 112058, 141927, 145004 y 514406 (cálculo propio desde el Anexo 01).</p></div>
+    <div class="card"><h3>El estado en Infobras no siempre dice «paralizada»</h3><p>Al consultar Infobras para las 1,077 obras por contrata (dic-2026, agente de contratistas), solo 264 figuraban como «Paralizada»; 437 aparecían como «Finalizado», 359 como «En Ejecución» y 17 como «Sin Ejecución». La Contraloría las cuenta como paralizadas por su propia definición (6 meses sin avance o contrato resuelto, p. 8); el estado que registra la entidad en Infobras puede estar desactualizado o seguir otro criterio. No resolvimos cuál es el correcto en cada caso.</p></div>
+    <div class="card"><h3>Límite de los tramos de avance</h3><p>Los tramos del anexo incluyen el límite superior: una obra con exactamente 80.0 % de avance está en «70 – 80%». Por eso el informe cuenta 520 obras con avance de 80 % a 100 % (Tabla 8, p. 10–11) y un filtro «avance ≥ 80 %» da 523 (3 obras en 80.0 %). Ambas cifras son correctas según cómo se defina el corte; en el sitio se indica cuál se usa.</p></div>
+    <div class="card"><h3>Una foto, no una película</h3><p>Todo describe el corte al 30-set-2026. Una obra pudo reactivarse o paralizarse después. Infobras y el MEF se actualizan; el Anexo no.</p></div>
+  </div>
+</div></section>
+
+<section id="diccionario" class="tight"><div class="wrap">
+  <h2>7. Diccionario de campos de <span class="mono">data/obras.json</span></h2>
+  <p class="note">Una fila por obra (2,238). Montos en soles corrientes. Entre paréntesis, la columna original del Anexo 01.</p>
+  <div class="table-scroll"><table class="data dict">
+    <thead><tr><th>Campo</th><th>Descripción</th></tr></thead>
+    <tbody>
+      <tr><td>n</td><td>Correlativo del anexo (N°).</td></tr>
+      <tr><td>infobras</td><td>Código de la obra en Infobras (CODIGO INFOBRAS). Dos códigos se repiten.</td></tr>
+      <tr><td>cui</td><td>Código Único de Inversiones del MEF (CUI). Vacío en 141 obras.</td></tr>
+      <tr><td>inversion</td><td>Nombre de la inversión (DESCRIPCION DE INVERSION).</td></tr>
+      <tr><td>snip</td><td>Código SNIP anterior a Invierte.pe.</td></tr>
+      <tr><td>obra</td><td>Nombre de la obra en Infobras (DESCRIPCION OBRA).</td></tr>
+      <tr><td>entidad</td><td>Entidad ejecutora.</td></tr>
+      <tr><td>evento</td><td>Proceso Normal, Reconstrucción con Cambios, Emblematicas o Reactivación Económica.</td></tr>
+      <tr><td>modalidad</td><td>Modalidad de ejecución (7 valores; Contrata y Administración directa suman 2,193).</td></tr>
+      <tr><td>costo_et</td><td>Costo de obra según expediente técnico, según Infobras (S/).</td></tr>
+      <tr><td>saldo_obra</td><td>Costo de obra − avance valorizado (S/). Puede ser negativo.</td></tr>
+      <tr><td>costo_act</td><td>Costo actualizado de la <b>inversión</b> (CUI completo), según Invierte.pe (S/). Vacío (null) en 26 filas que comparten CUI. Ver limitaciones.</td></tr>
+      <tr><td>rango</td><td>Rango de costo actualizado (7 tramos, en millones).</td></tr>
+      <tr><td>saldo_inv</td><td>Saldo de la inversión por ejecutar, según Invierte.pe (S/).</td></tr>
+      <tr><td>pim2026</td><td>Presupuesto Institucional Modificado 2026 de la inversión (S/).</td></tr>
+      <tr><td>tiene_pim</td><td>SI/NO tiene PIM 2026 (763 SI).</td></tr>
+      <tr><td>tipo1, tipo2, tipo3</td><td>Tipo de obra en tres niveles de detalle.</td></tr>
+      <tr><td>dep, prov, dist</td><td>Ubicación: departamento, provincia, distrito.</td></tr>
+      <tr><td>anio_inicio</td><td>Año de inicio de la obra (entero) o «No declarado» (38). No es la fecha de paralización.</td></tr>
+      <tr><td>plazo_dias</td><td>Plazo de ejecución (días).</td></tr>
+      <tr><td>avance</td><td>Avance físico (%), 0–100.</td></tr>
+      <tr><td>rango_avance</td><td>Tramo de avance físico (10 tramos de 10 puntos).</td></tr>
+      <tr><td>nivel</td><td>GOBIERNO NACIONAL, REGIONAL o LOCAL.</td></tr>
+      <tr><td>sector</td><td>Sector (más de 20 valores; la Tabla 5 del informe los agrupa en 6).</td></tr>
+      <tr><td>causal</td><td>Causal de paralización declarada por la entidad (15 valores).</td></tr>
+      <tr><td>unidad_cgr</td><td>Unidad orgánica de la Contraloría a cargo del seguimiento.</td></tr>
+      <tr><td>en_inventario</td><td><b>Vacía en todas las filas.</b> No usar.</td></tr>
+      <tr><td>fecha_inventario</td><td><b>Contiene SI/NO, no fechas</b>: indica si la obra está en el Inventario de obras paralizadas del MEF (729 SI). No existe la fecha de registro.</td></tr>
+      <tr><td>tiene_inf_sit</td><td>SI/NO cuenta con informe de estado situacional (306 SI).</td></tr>
+      <tr><td>fecha_inf_sit, url_inf_sit</td><td>Fecha y enlace del informe de estado situacional (MEF).</td></tr>
+      <tr><td>priorizada</td><td>SI/NO en la lista priorizada de la entidad (152 SI).</td></tr>
+      <tr><td>fecha_prior, url_prior</td><td>Fecha y enlace de la resolución de priorización. 0 = sin fecha.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note"><span class="mono">data/control.json</span> conserva las columnas del Anexo 02 en minúsculas (p. ej. <span class="mono">codigo_infobras</span>, <span class="mono">tipo_control</span>, <span class="mono">numero_informe</span>, <span class="mono">url_spic_informe</span>); se une a las obras por <span class="mono">codigo_infobras</span>. Un servicio puede cubrir varias obras: cuente servicios únicos por <span class="mono">numero_informe</span>.</p>
+</div></section>
+
+<section id="licencia" class="tight"><div class="wrap">
+  <h2>8. Licencia y reutilización</h2>
+  <p>Los documentos y bases originales son información pública de la Contraloría General de la República, difundida en gob.pe. Los datos derivados (JSON), los textos y los gráficos de este sitio se pueden reutilizar bajo la licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="noopener">CC BY 4.0</a>: se permite copiar, adaptar y redistribuir, incluso con fines comerciales, citando la fuente. Al reutilizar, mantenga las advertencias de esta página, en especial la de los montos por CUI.</p>
+</div></section>
+
+<section id="citar" class="tight"><div class="wrap">
+  <h2>9. Cómo citar</h2>
+  <p>El informe oficial:</p>
+  <div class="cite-box">Contraloría General de la República (2026). Informe de obras paralizadas en el territorio nacional a setiembre de 2026 (Informe N° 003-2026-CG/SESNC). Lima: Subgerencia de Seguimiento y Evaluación del Sistema Nacional de Control. https://www.gob.pe/institucion/contraloria/informes-publicaciones/8855208</div>
+  <p>Este sitio:</p>
+  <div class="cite-box">Observatorio de Obras Paralizadas (2026). Obras públicas paralizadas en el Perú, corte 30/09/2026. Elaboración propia con datos de la Contraloría General de la República (Informe N° 003-2026-CG/SESNC y anexos). Consultado el [fecha].</div>
+</div></section>
+
+<section class="tight"><div class="wrap">
+  <h2 style="font-size:1.3rem">Referencias</h2>
+  <ol class="refs">
+    <li id="r1">Contraloría General de la República. Informe N° 003-2026-CG/SESNC y anexos: <a href="https://www.gob.pe/institucion/contraloria/informes-publicaciones/8855208" target="_blank" rel="noopener">ficha en gob.pe</a> · <a href="https://cdn.www.gob.pe/uploads/document/file/11011946/8855208-informe-de-obras-paralizadas-en-el-territorio-nacional-a-setiembre-de-2026.PDF" target="_blank" rel="noopener">PDF</a> · <a href="https://cdn.www.gob.pe/uploads/document/file/11011947/8855208-anexo-n-01-base-de-datos-con-la-lista-de-obras-publicas-paralizadas-en-el-territorio-nacional.XLSX" target="_blank" rel="noopener">Anexo 01</a> · <a href="https://cdn.www.gob.pe/uploads/document/file/11011948/8855208-anexo-n-02-base-de-datos-con-el-listado-de-servicios-de-control-efectuados-a-obras-paralizadas.XLSX" target="_blank" rel="noopener">Anexo 02</a>.</li>
+    <li id="r2">Contraloría, colección «Obras paralizadas – documentos»: <a href="https://www.gob.pe/institucion/contraloria/colecciones/18230-obras-paralizadas-documentos" target="_blank" rel="noopener">gob.pe/…/18230</a>; Reporte de obras paralizadas 2019: <a href="https://doc.contraloria.gob.pe/estudios-especiales/documento_trabajo/2019/Reporte_Obras_Paralizadas.pdf" target="_blank" rel="noopener">doc.contraloria.gob.pe</a>.</li>
+    <li id="r3">Infobras: <a href="https://infobras.contraloria.gob.pe/InfobrasWeb/" target="_blank" rel="noopener">infobras.contraloria.gob.pe</a>.</li>
+    <li id="r4">MEF, Consulta Avanzada de Inversiones: <a href="https://ofi5.mef.gob.pe/invierte/consultapublica/consultaavanzada" target="_blank" rel="noopener">ofi5.mef.gob.pe</a>.</li>
+    <li id="r5">Resolución de Contraloría N° 220-2025-CG (Directiva N° 004-2025-CG/VCST): <a href="https://www.gob.pe/institucion/contraloria/normas-legales/6839748-220-2025-cg" target="_blank" rel="noopener">gob.pe/…/6839748</a>. Ley N° 31589: <a href="https://busquedas.elperuano.pe/normaslegales/ley-que-garantiza-la-reactivacion-de-obras-publicas-paraliza-ley-n-31589-2118030-3/" target="_blank" rel="noopener">El Peruano</a>; TUO: <a href="https://busquedas.elperuano.pe/dispositivo/NL/2341232-1" target="_blank" rel="noopener">El Peruano</a>.</li>
+  </ol>
+</div></section>
+</main>
+
+<footer class="site-foot"><div class="wrap">Fuente: Contraloría General de la República — Informe de obras paralizadas a setiembre 2026 (corte 30/09/2026), Infobras. Elaboración propia. Datos y código abiertos.</div></footer>
+<script>(function(){var b=document.getElementById('themeBtn');if(!b)return;b.addEventListener('click',function(){var h=document.documentElement,d=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',d);try{localStorage.setItem('op_theme',d);}catch(e){}document.dispatchEvent(new CustomEvent('op:theme',{detail:d}));});})();</script>
+</body>
+</html>

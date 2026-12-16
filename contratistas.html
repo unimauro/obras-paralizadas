@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contratistas de las obras paralizadas — Obras Paralizadas</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="canonical" href="https://unimauro.github.io/obras-paralizadas/contratistas.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contratistas de las obras paralizadas — Obras Paralizadas">
+<meta property="og:description" content="¿Quiénes eran los contratistas de las 1,077 obras públicas paralizadas ejecutadas por contrata? Cruce de Infobras con datos abiertos de contrataciones (OECE): consorcios, empresas que se repiten y sanciones oficiales.">
+<meta property="og:url" content="https://unimauro.github.io/obras-paralizadas/contratistas.html">
+<meta property="og:image" content="https://unimauro.github.io/obras-paralizadas/assets/og.png">
+<meta property="og:locale" content="es_PE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="¿Quiénes eran los contratistas de las 1,077 obras públicas paralizadas ejecutadas por contrata? Cruce de Infobras con datos abiertos de contrataciones (OECE): consorcios, empresas que se repiten y sanciones oficiales.">
+<script>(function(){try{var t=localStorage.getItem('op_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/contratistas.css">
+</head>
+<body>
+<div class="tape"></div>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="index.html">Obras <b>Paralizadas</b></a>
+  <nav class="nav">
+    <a href="index.html">Panorama</a><a href="explorador.html">Explorador</a><a href="contratistas.html" aria-current="page">Contratistas</a>
+    <a href="costo.html">Costo de oportunidad</a><a href="control.html">Control</a><a href="informe.html">Lo que dice la Contraloría</a>
+    <a href="propuestas.html">Qué hacer</a><a href="metodologia.html">Metodología</a>
+  </nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">◐</button>
+</div></header>
+
+<main>
+<section class="ct-hero"><div class="wrap">
+  <div class="eyebrow">Contratistas</div>
+  <h1>¿Quién construía las obras que se detuvieron?</h1>
+  <p class="lead">El anexo de la Contraloría lista 2,238 obras paralizadas, pero no dice qué empresa las ejecutaba. Para las <b id="k-total">1,077</b> obras hechas <em>por contrata</em> buscamos el contratista en Infobras y lo cruzamos con los datos abiertos de contrataciones del Estado (OECE) para obtener el RUC, los integrantes de cada consorcio y las sanciones oficiales.<sup class="fn"><a href="#r1">1</a></sup><sup class="fn"><a href="#r2">2</a></sup></p>
+</div></section>
+
+<section id="cobertura" style="padding-top:8px"><div class="wrap">
+  <h2>Primero, cuánto sabemos</h2>
+  <div id="cov" class="grid g4">
+    <div class="card kpi"><div class="v" id="k-nombre">—</div><div class="l" id="k-nombre-l">obras con contratista identificado</div></div>
+    <div class="card kpi"><div class="v" id="k-ruc">—</div><div class="l">con RUC o código de consorcio verificado en el SEACE</div></div>
+    <div class="card kpi"><div class="v" id="k-cons">—</div><div class="l">con integrantes del consorcio identificados</div></div>
+    <div class="card kpi"><div class="v" id="k-gn">—</div><div class="l">obras del Gobierno Nacional con contratista identificado</div></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <div class="cov-bar" id="cov-bar" role="img" aria-label="Cobertura de identificación de contratistas"></div>
+    <div class="cov-legend" id="cov-legend"></div>
+    <div class="grid g2" style="margin-top:14px">
+      <div><h3>Cómo se identificó cada contratista</h3><ul id="metodos" class="note" style="font-size:.88rem"></ul></div>
+      <div>
+        <h3>Lo que esta página no puede afirmar</h3>
+        <ul class="note" style="font-size:.88rem">
+          <li>Infobras muestra <b>un</b> contratista por obra: el que registró la entidad. Si hubo varios contratos (por ejemplo, un “saldo de obra”), puede no ser el que estaba a cargo cuando la obra se paralizó.</li>
+          <li>Los datos abiertos de OECE empiezan en 2018. Las obras contratadas antes no tienen RUC ni consorciados por esta vía.</li>
+          <li>Que un contratista figure aquí <b>no significa</b> que causó la paralización. El Anexo 01 asigna a cada obra una causal (por ejemplo, incumplimiento de contrato o falta de presupuesto), pero sin un informe que la atribuya a una persona o empresa concreta.</li>
+          <li>Infobras registra estados que la entidad actualiza por su cuenta: <span id="estado-ib"></span>. Muchos no coinciden con la condición de “paralizada” que reporta la Contraloría.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="consorcio" style="padding-top:0"><div class="wrap">
+  <h2>Qué es un consorcio y por qué hay tantos</h2>
+  <div class="card explain">
+    <p>Un <b>consorcio</b> es un contrato por el que dos o más empresas (o personas) se asocian para presentarse juntas a una licitación. <b>No es una empresa nueva</b>: no tiene RUC propio de persona jurídica en el registro de adjudicaciones, solo un código interno del SEACE. Por eso un mismo nombre (“Consorcio San José”, “Consorcio Vial…”) puede corresponder a grupos distintos en obras distintas.<sup class="fn"><a href="#r3">3</a></sup></p>
+    <p>En obras públicas los consorcios son la regla. El Indecopi calcula que entre 2010 y 2023 los consorcios se adjudicaron en promedio el <b>76 %</b> de los montos de los procesos de <b>ejecución de obras</b>, frente al 47 % de participación en todas las contrataciones.<sup class="fn"><a href="#r4">4</a></sup></p>
+    <p>Según el Indecopi, formar un consorcio es <b>en principio lícito</b> y puede ser eficiente: permite sumar experiencia y capacidad, y que pequeñas empresas participen. El riesgo aparece con los consorcios <b>“inusuales”</b>, que se forman sin una necesidad real de complementarse y sirven para encubrir un acuerdo colusorio, es decir, para repartirse licitaciones. Hay indicios para detectarlos, pero por sí solos no prueban nada.<sup class="fn"><a href="#r4">4</a></sup></p>
+    <p>Con la Ley 32069, si un consorcio comete una infracción, la sanción del Tribunal de Contrataciones recae en el integrante responsable y no necesariamente en todos.<sup class="fn"><a href="#r5">5</a></sup> Por eso esta página revisa las sanciones de cada empresa integrante, identificada por su RUC.</p>
+  </div>
+</div></section>
+
+<section id="ranking" style="padding-top:0"><div class="wrap">
+  <h2>Contratistas registrados en Infobras para obras que la Contraloría reportó paralizadas</h2>
+  <p class="note">Corte 30/09/2026. Varias obras pueden corresponder a un mismo contrato, y el estado actual en Infobras puede diferir del reporte de la Contraloría (ver arriba). Aparecer aquí no implica responsabilidad del contratista en la paralización.</p>
+  <p class="lead" style="font-size:1rem">Contratista tal como figura en Infobras. Las empresas se agrupan por RUC o, si no hay RUC, por nombre exacto. Los consorcios solo cuentan como uno cuando coincide el código del SEACE: si no, cada uno va por separado, porque muchos grupos distintos usan el mismo nombre. Una misma contratación puede abarcar varias obras (por ejemplo, un paquete de puentes), así que el monto de contrato se suma <b>sin duplicar</b> los contratos con el mismo monto y la misma fecha de inicio.</p>
+  <div class="toolbar"><div class="seg" id="rank-seg" role="group" aria-label="Ordenar por">
+    <button data-v="n" aria-pressed="true">N.º de obras (≥2)</button><button data-v="c" aria-pressed="false">Monto de contrato</button></div></div>
+  <div class="card"><div id="ch-rank" class="chart tall" role="img" aria-label="Ranking de contratistas"></div>
+    <details><summary class="note">Ver como tabla</summary><div class="table-scroll"><table class="data"><thead><tr><th>Contratista</th><th class="num">Obras</th><th class="num">Monto contrato</th></tr></thead><tbody id="rank-tbl"></tbody></table></div></details>
+    <div class="src">Contratista y monto de contrato: Infobras.<sup class="fn"><a href="#r1">1</a></sup> No se usa el “costo actualizado” del Anexo 01 porque corresponde a la inversión completa (CUI) y no al contrato paralizado. Por ejemplo, una obra de la ATU figura con los S/ 17,105 M de toda la Línea 2 del Metro, cuando el expediente de la obra paralizada es de S/ 19.1 M.</div></div>
+</div></section>
+
+<section id="repetidores" style="padding-top:0"><div class="wrap">
+  <h2>Las mismas empresas, varias obras detenidas</h2>
+  <p class="lead" style="font-size:1rem"><b id="rep-n">—</b> empresas o personas, identificadas por RUC, aparecen en dos o más obras paralizadas, sea como contratista directo o como integrante de un consorcio. Repetirse no prueba ninguna irregularidad: también puede reflejar que se trata de contratistas grandes con muchas obras.</p>
+  <div class="toolbar"><input type="search" id="rep-q" placeholder="Buscar empresa o RUC…" aria-label="Buscar empresa"></div>
+  <div class="card table-scroll"><table class="data"><thead><tr><th>Empresa / RUC</th><th class="num">Obras</th><th class="num">Costo obra (exp.)</th><th>Sanciones OECE</th></tr></thead><tbody id="rep-body"></tbody></table></div>
+</div></section>
+
+<section id="red" style="padding-top:0"><div class="wrap">
+  <h2>La red de consorcios</h2>
+  <p class="lead" style="font-size:1rem">Cada cuadrado es un consorcio contratista de una obra paralizada (<b id="red-n">—</b>) y cada círculo, una empresa integrante que se repite en al menos dos obras. Arrastre o haga zoom para explorar, y pase el cursor para ver el detalle. Integrantes: registro de consorcios de OECE.<sup class="fn"><a href="#r3">3</a></sup></p>
+  <div class="card"><div id="ch-red" class="chart tall" role="img" aria-label="Red de consorcios y empresas integrantes"></div>
+    <div class="graph-legend"><span><b class="c"></b>Consorcio</span><span><b class="e"></b>Empresa integrante (tamaño = n.º de obras)</span><span><b class="s"></b>Empresa con sanción vigente del Tribunal</span></div>
+    <p class="note">La tabla de arriba presenta los mismos datos en formato accesible.</p></div>
+</div></section>
+
+<section id="sanciones" style="padding-top:0"><div class="wrap">
+  <h2>Sanciones oficiales del Tribunal de Contrataciones</h2>
+  <p class="lead" style="font-size:1rem">Cruce exacto por RUC con el registro de proveedores sancionados del OECE (inhabilitaciones y multas, historial completo; corte <span data-m="corte_sancionados">—</span>).<sup class="fn"><a href="#r6">6</a></sup> Hay <b data-m="con_sancion_historica">—</b> empresas o personas vinculadas a obras paralizadas con alguna sanción en su historial, de las cuales <b data-m="con_sancion_vigente">—</b> tienen hoy una sanción vigente con fecha de fin futura, y <b data-m="con_sancion_sin_fin">—</b> tienen alguna sanción sin fecha de fin en el registro, lo que podría ser una inhabilitación definitiva, aunque el registro no lo aclara. En <b id="sanc-res">—</b> casos el motivo incluye <em>“ocasionar que la Entidad resuelva el contrato”</em>.</p>
+  <div class="callout" style="margin-bottom:14px"><b>Cómo leer esto:</b> las sanciones del registro las impone el Tribunal de Contrataciones, órgano resolutivo del OECE.<sup class="fn"><a href="#r5">5</a></sup> Son <b>administrativas</b>; la mayoría corresponde a documentos falsos, información inexacta o contratos resueltos por incumplimiento. No es una condena penal y puede referirse a otro contrato, no a la obra paralizada.</div>
+  <div class="toolbar"><input type="search" id="sanc-q" placeholder="Buscar empresa o RUC…" aria-label="Buscar empresa sancionada">
+    <label class="note"><input type="checkbox" id="sanc-vig"> Solo sanciones vigentes</label></div>
+  <div class="card table-scroll"><table class="data"><thead><tr><th>Empresa / RUC</th><th class="num">Obras paralizadas</th><th>Sanciones (clic para detalle)</th></tr></thead><tbody id="sanc-body"></tbody></table></div>
+</div></section>
+
+
+
+<section id="tabla" style="padding-top:0"><div class="wrap">
+  <h2>Todas las obras por contrata</h2>
+  <div class="toolbar">
+    <input type="search" id="t-q" placeholder="Buscar obra, entidad, contratista, RUC, CUI…" aria-label="Buscar">
+    <select id="t-niv" aria-label="Nivel de gobierno"><option value="">Todos los niveles</option><option>GOBIERNO NACIONAL</option><option>GOBIERNO REGIONAL</option><option>GOBIERNO LOCAL</option></select>
+    <select id="t-tipo" aria-label="Tipo de contratista"><option value="">Todo tipo</option><option value="consorcio">Consorcio</option><option value="empresa">Empresa (RUC 20)</option><option value="persona_natural">Persona natural (RUC 10)</option><option value="none">No identificado</option></select>
+  </div>
+  <div class="card table-scroll"><table class="data"><thead><tr><th>Obra</th><th>Contratista</th><th class="num">Monto contrato</th><th class="num">Costo obra (exp.)</th><th>Estado Infobras / fuente</th></tr></thead><tbody id="t-body"></tbody></table>
+    <div class="pager" id="t-pg"></div>
+    <div class="src">Monto del contrato: Infobras. Costo de obra según expediente técnico (costo_et): Anexo 01 de la CGR. Orden: mayor costo de obra. “Consultorías de obra con este CUI” son procesos de consultoría (supervisión o expediente técnico) adjudicados en el SEACE cuya descripción cita el mismo CUI: <b>no se confirmó</b> que sean la supervisión de la obra. Descarga: <a href="data/contratistas.json">contratistas.json</a> · <a href="data/contratistas_meta.json">metadatos</a>.</div></div>
+</div></section>
+
+<section id="refs" style="padding-top:0"><div class="wrap">
+  <h2>Método y referencias</h2>
+  <p class="note">Consultas hechas el <span data-m="generado">—</span>. El método completo está en <code>etl/contratistas_infobras.py</code> y <code>etl/contratistas_build.py</code>. Resumen: (1) se toma el contratista de Infobras de cada obra; (2) se busca en las adjudicaciones de obras del SEACE (2018-2026) un proceso cuya descripción cite el mismo CUI y cuyo adjudicatario tenga un nombre similar (≥0.88), lo que da el RUC o el código del consorcio; (3) si no hay CUI, se acepta el nombre exacto solo si corresponde a un único RUC o, en el caso de los consorcios, si además coinciden la entidad o el monto (±10 %); (4) los integrantes salen del registro de consorcios; (5) las sanciones se cruzan solo por RUC exacto. Las estimaciones son propias.</p>
+  <ol class="refs">
+    <li id="r1">Contraloría General de la República, Infobras — ficha de cada obra (consultada vía el servicio de datos que usa su mapa público). <a href="https://infobras.contraloria.gob.pe/InfobrasWeb/" target="_blank" rel="noopener">infobras.contraloria.gob.pe</a></li>
+    <li id="r2">OECE / CONOSCE — Datos abiertos, adjudicaciones 2018-2026 (ej. <a href="https://conosce.osce.gob.pe/buscador/assets/67ae6c4a/reportes/adjudicaciones/2025/ADJUDICACIONES2025_0.xlsx" target="_blank" rel="noopener">ADJUDICACIONES2025</a>).</li>
+    <li id="r3">OECE / CONOSCE — Datos abiertos, consorcios e integrantes 2018-2026 (ej. <a href="https://conosce.osce.gob.pe/buscador/assets/67ae6c4a/reportes/consorcios/2025/CONSORCIO2025_0.xlsx" target="_blank" rel="noopener">CONSORCIO2025</a>).</li>
+    <li id="r4">Indecopi, Comisión de Defensa de la Libre Competencia (2024). <em>Guía para identificar consorcios inusuales en las contrataciones públicas bajo la Ley de Represión de Conductas Anticompetitivas</em>, pp. 4-7 y nota 17. <a href="https://www.gob.pe/institucion/indecopi/colecciones/43084-publicaciones-de-libre-competencia" target="_blank" rel="noopener">Publicaciones de libre competencia (gob.pe)</a> · <a href="https://img.lpderecho.pe/wp-content/uploads/2024/08/Guia-para-identificar-consorcios-inusuales-en-las-contrataciones-publicas-LPDerecho.pdf" target="_blank" rel="noopener">copia en PDF</a></li>
+    <li id="r5">Ley N.º 32069, Ley General de Contrataciones Públicas, texto consolidado (Tribunal de Contrataciones Públicas, arts. 12.1.c y 16; sanciones a consorcios, art. 92.5). <a href="https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32069-TXM.pdf" target="_blank" rel="noopener">leyes.congreso.gob.pe</a></li>
+    <li id="r6">OECE — Proveedores sancionados por el Tribunal: <a href="https://conosce.osce.gob.pe/buscador/assets/67ae6c4a/reportes/sancionados/sancionados.csv" target="_blank" rel="noopener">inhabilitaciones</a>, <a href="https://conosce.osce.gob.pe/buscador/assets/67ae6c4a/reportes/sancionados/sancionados_multa.csv" target="_blank" rel="noopener">multas</a>; <a href="https://conosce.osce.gob.pe/buscador/assets/67ae6c4a/reportes/penalidades/penalidades.csv" target="_blank" rel="noopener">penalidades aplicadas por entidades</a>.</li>
+  </ol>
+</div></section>
+</main>
+
+<footer class="site-foot"><div class="wrap">Fuente: Contraloría General de la República — Informe de obras paralizadas a setiembre 2026 (corte 30/09/2026), Infobras. Elaboración propia. Datos y código abiertos.</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<script src="assets/contratistas.js"></script>
+<script>
+(function(){var b=document.getElementById('themeBtn');b.addEventListener('click',function(){var r=document.documentElement,n=r.getAttribute('data-theme')==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('op_theme',n);}catch(e){}});})();
+</script>
+</body>
+</html>

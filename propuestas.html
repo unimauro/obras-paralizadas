@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qué hacer — Obras Paralizadas</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="canonical" href="https://unimauro.github.io/obras-paralizadas/propuestas.html">
+<meta name="description" content="Diagnóstico por causa de paralización y propuestas concretas: quién debe actuar, qué ya existe en la ley y qué falta. Mitos y realidades, y guía de vigilancia ciudadana.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Qué hacer con 2,238 obras paralizadas — Obras Paralizadas">
+<meta property="og:description" content="Cada causa pide un remedio distinto: diagnóstico, propuestas, qué ya existe en la ley, mitos y realidades, y cómo vigilar una obra.">
+<meta property="og:image" content="https://unimauro.github.io/obras-paralizadas/assets/og.png">
+<meta property="og:url" content="https://unimauro.github.io/obras-paralizadas/propuestas.html">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var t=localStorage.getItem('op_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/propuestas.css">
+</head>
+<body>
+<div class="tape"></div>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="index.html">Obras <b>Paralizadas</b></a>
+  <nav class="nav">
+    <a href="index.html">Panorama</a><a href="explorador.html">Explorador</a><a href="contratistas.html">Contratistas</a>
+    <a href="costo.html">Costo de oportunidad</a><a href="control.html">Control</a><a href="informe.html">Lo que dice la Contraloría</a>
+    <a href="propuestas.html" aria-current="page">Qué hacer</a><a href="metodologia.html">Metodología</a>
+  </nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">◐</button>
+</div></header>
+
+<main>
+<section class="pp-hero"><div class="wrap">
+  <div class="eyebrow">Qué hacer</div>
+  <h1>Cada causa pide un remedio distinto</h1>
+  <p class="lead">Al 30 de setiembre de 2026 hay <b>2,238 obras públicas paralizadas</b> con un saldo por ejecutar de <b>S/ 30,700 millones</b><sup class="fn"><a href="#ref1" id="c1a">1</a></sup>. No hay una sola causa ni una sola solución: la falta de dinero domina en número de obras; el incumplimiento de contrato domina en plata. Esta página cruza cada causa declarada con lo que ya dice la ley, lo que falta y quién tiene que moverse.</p>
+  <p class="pp-quote">“¡Se tiene que mejorar ese proceso sí o sí!” — y también: “hacerle seguimiento humano a tantas obras no es correcto”. Ambas cosas son ciertas, y la segunda es parte de la respuesta a la primera.</p>
+  <nav class="pp-toc" aria-label="En esta página">
+    <a href="#diagnostico">Diagnóstico por causa</a><a href="#propuestas">Propuestas</a><a href="#ley31589">¿Funciona la ley de reactivación?</a>
+    <a href="#corrupcion">Corrupción y sanciones</a><a href="#modalidades">Contrata vs. administración directa</a><a href="#mitos">Mitos y realidades</a>
+    <a href="#datos">Vigilar con datos</a><a href="#ciudadania">Vigilancia ciudadana</a><a href="#refs">Fuentes</a>
+  </nav>
+</div></section>
+
+<!-- 1. DIAGNÓSTICO -->
+<section id="diagnostico" style="padding-top:16px"><div class="wrap">
+  <div class="eyebrow">1 · Diagnóstico</div>
+  <h2>Por qué se paran las obras (según las propias entidades)</h2>
+  <p class="lead">La causal la declara cada entidad en Infobras; no es un dictamen de la Contraloría ni de un juez<sup class="fn"><a href="#ref1">1</a></sup>. Aun así, permite separar dos problemas: muchas obras chicas sin dinero, y pocas obras grandes con contratos que fallan.</p>
+  <div class="card" style="margin-top:16px">
+    <div class="legend" aria-hidden="true"><span><i style="background:var(--pv-a)"></i>% del número de obras</span><span><i style="background:var(--pv-b)"></i>% del costo actualizado</span></div>
+    <div id="chCausal" class="chart causal" role="img" aria-label="Gráfico de barras: participación de cada causal en el número de obras y en el costo actualizado"></div>
+    <details class="tbl"><summary>Ver como tabla</summary><div class="table-scroll"><table class="data" id="tbCausal"><thead><tr><th>Causal declarada</th><th class="num">Obras</th><th class="num">% obras</th><th class="num">% costo</th><th class="num">Saldo S/ M</th><th class="num">Avance prom.</th></tr></thead><tbody></tbody></table></div></details>
+    <div class="src">Fuente: CGR, Anexo 01 (corte 30/09/2026). Cálculo propio sobre costo actualizado (S/ 67,853 M) y saldo de inversión (S/ 30,700 M)<sup class="fn"><a href="#ref1">1</a></sup>.</div>
+  </div>
+  <p class="note" id="nota-l2" style="margin-top:10px">* <b>Ojo con los montos:</b> el costo actualizado es el de la <b>inversión completa</b> (CUI), no el del componente paralizado. Una sola fila, la de la Línea 2 del Metro de Lima (S/ 17,105 M, un cuarto del total), corresponde a un componente paralizado cuyo expediente cuesta S/ 19.1 M. Por eso mostramos también la cifra sin esa fila o con el costo de obra según expediente. Ver <a href="metodologia.html">Metodología</a>.</p>
+  <div class="grid g3" style="margin-top:16px">
+    <div class="card kpi"><div class="v">27.8 %</div><div class="l">de las obras se paró por <b>falta de recursos</b> (622), pero solo representan el 4.4 % del costo. 531 de ellas son de administración directa.</div></div>
+    <div class="card kpi alert"><div class="v">57.8 %</div><div class="l">del costo está en obras paradas por <b>incumplimiento de contrato</b> (551 obras). Sin la fila de la Línea 2 del Metro baja a 43.6 %; por costo de expediente, 44.3 %<a href="#nota-l2">*</a>.</div></div>
+    <div class="card kpi"><div class="v">523</div><div class="l">obras tienen <b>80 % o más de avance físico</b> al corte; su saldo de inversión suma S/ 3,717 M (cálculo propio). El informe dice 520 porque usa los tramos 80-90 % y 90-100 %: 3 obras con exactamente 80.0 % figuran en el tramo 70-80 %.</div></div>
+  </div>
+</div></section>
+
+<!-- 2. PROPUESTAS -->
+<section id="propuestas" style="padding-top:8px"><div class="wrap">
+  <div class="eyebrow">2 · Propuestas</div>
+  <h2>De la causa al remedio</h2>
+  <p class="lead">Para cada causa: qué dicen los datos, qué proponemos, quién debe hacerlo y si eso <b>ya existe</b> en la norma (y no se cumple) o <b>no existe</b>. El nivel de evidencia indica cuánto respaldo empírico tiene la medida, no cuánto nos gusta.</p>
+  <div class="legend"><span class="tag ev-a">Evidencia alta</span><span class="tag ev-m">Evidencia media</span><span class="tag ev-b">Evidencia baja / a probar</span><span class="tag ley-si">Ya existe</span><span class="tag ley-parcial">Existe en parte</span><span class="tag ley-no">No existe</span></div>
+
+  <div class="dx" style="margin-top:14px">
+
+    <article class="dx-card">
+      <div class="dx-head"><h3>Falta de recursos financieros y liquidez</h3><span class="dx-fig">622 obras · 27.8 % · saldo S/ 1,256 M</span></div>
+      <div class="dx-grid">
+        <div><div class="dx-lbl">Diagnóstico</div>
+          <p>Es la causa más frecuente y la más “barata”: obras pequeñas, casi todas municipales y por administración directa (531 de 622). El problema no es técnico sino de programación: se inician obras sin tener asegurado el financiamiento de todos los años. Además, el 66 % de las 2,238 obras no tiene presupuesto asignado (PIM) en 2026<sup class="fn"><a href="#ref1">1</a></sup>.</p>
+          <p>Dato clave: la ley de reactivación <b>excluye expresamente</b> las obras paralizadas por “limitación presupuestal” (Ley 31589, art. 2.4)<sup class="fn"><a href="#ref4">4</a></sup>. La causa más frecuente queda fuera de la herramienta diseñada para destrabar obras.</p></div>
+        <div><div class="dx-lbl">Propuesta</div>
+          <ul>
+            <li><b>Regla “terminar antes de empezar”:</b> una entidad con obras paralizadas por falta de fondos no puede iniciar inversiones nuevas de la misma función sin un plan financiado de culminación.</li>
+            <li><b>Certificación multianual obligatoria</b> del costo total antes de convocar o iniciar la obra (no solo del año en curso).</li>
+            <li>Un <b>fondo concursable de culminación</b> para obras con ≥ 80 % de avance (523 obras; S/ 3,717 M de saldo, estimación propia; el informe cuenta 520 por cómo arma los tramos), con desembolso contra hitos verificados.</li>
+          </ul></div>
+      </div>
+      <div class="dx-meta"><span class="tag who">MEF (Invierte.pe, Presupuesto)</span><span class="tag who">Congreso (Ley 31589)</span><span class="tag who">Gobiernos locales</span><span class="tag ev-m">Evidencia media</span><span class="tag ley-no">Regla y fondo: no existen</span></div>
+    </article>
+
+    <article class="dx-card">
+      <div class="dx-head"><h3>Incumplimiento de contrato y abandono</h3><span class="dx-fig">651 obras · saldo S/ 17,023 M (S/ 12,580 M sin Línea 2)</span></div>
+      <div class="dx-grid">
+        <div><div class="dx-lbl">Diagnóstico</div>
+          <p>551 obras se pararon por incumplimiento contractual y 100 por abandono. Es donde está el dinero grande: el incumplimiento solo explica el 57.8 % del costo actualizado de todas las obras paralizadas (43.6 % si se excluye la fila de la Línea 2<a href="#nota-l2">*</a>)<sup class="fn"><a href="#ref1">1</a></sup>. Que la entidad lo declare no prueba quién incumplió: puede ser el contratista o la propia entidad.</p>
+          <p>La Ley 32069 ya exige garantías “incondicionales, solidarias, irrevocables y de realización automática” (carta fianza, seguro, fideicomiso o retención) y permite contratar directamente el saldo de un contrato resuelto (art. 61 y art. 55, lit. k)<sup class="fn"><a href="#ref2">2</a></sup>. La garantía de fiel cumplimiento cubre un porcentaje del contrato, no la terminación de la obra.</p></div>
+        <div><div class="dx-lbl">Propuesta</div>
+          <ul>
+            <li><b>Registro público de desempeño</b> de contratistas, supervisores y proyectistas: plazos cumplidos, adicionales, resoluciones de contrato y laudos, visible al evaluar ofertas. Chile clasifica a sus contratistas de obras públicas por categorías según experiencia y capacidad económica en un registro del MOP<sup class="fn"><a href="#ref24">24</a></sup><sup class="fn"><a href="#ref25">25</a></sup>.</li>
+            <li><b>Garantía de culminación</b> (no solo de cumplimiento) en obras grandes: el garante paga o termina la obra.</li>
+            <li><b>Plazo máximo</b> (p. ej., 90 días) entre la resolución del contrato y la convocatoria del saldo, con alerta automática si se vence.</li>
+          </ul></div>
+      </div>
+      <div class="dx-meta"><span class="tag who">OECE</span><span class="tag who">Congreso</span><span class="tag who">SBS (garantías)</span><span class="tag who">Entidades contratantes</span><span class="tag ev-m">Evidencia media</span><span class="tag ley-parcial">Garantías y contratación del saldo: existen · registro de desempeño y garantía de culminación: no</span></div>
+    </article>
+
+    <article class="dx-card">
+      <div class="dx-head"><h3>Discrepancias, controversias y arbitraje</h3><span class="dx-fig">168 obras · 9.9 % del costo · saldo S/ 2,942 M</span></div>
+      <div class="dx-grid">
+        <div><div class="dx-lbl">Diagnóstico</div>
+          <p>134 son contratas y 8 son proyectos Gobierno a Gobierno<sup class="fn"><a href="#ref1">1</a></sup>. La última cifra sistemática que conocemos es antigua: la Contraloría analizó 2,796 laudos de 2003-2013 y concluyó que el Estado perdió el 70 % y pagó más de S/ 1,128 M, atribuyéndolo sobre todo a la gestión de sus contrataciones<sup class="fn"><a href="#ref8">8</a></sup>. Hay cifras más recientes de entidades concretas que van en sentido contrario (el MTC reportó ganar en promedio el 72 %)<sup class="fn"><a href="#ref9">9</a></sup>: no son comparables entre sí.</p>
+          <p>La Ley 32069 ya pone primero la <b>Junta de Prevención y Resolución de Disputas</b> (JPRD), exige que las instituciones arbitrales estén registradas en el OECE y que el inicio de una controversia no suspenda el contrato salvo decisión expresa (arts. 76, 77 y 79)<sup class="fn"><a href="#ref2">2</a></sup>.</p></div>
+        <div><div class="dx-lbl">Propuesta</div>
+          <ul>
+            <li><b>Datos abiertos de todos los laudos</b> con quién ganó, montos, árbitros e institución, y una estadística anual oficial (hoy el OECE publica informes de análisis, no una base consultable completa)<sup class="fn"><a href="#ref10">10</a></sup>.</li>
+            <li>JPRD activa desde el día uno en obras sobre un umbral, con informes publicados.</li>
+            <li>Procuradurías con equipos especializados en construcción y metas de recuperación.</li>
+          </ul></div>
+      </div>
+      <div class="dx-meta"><span class="tag who">OECE</span><span class="tag who">Procuraduría General del Estado</span><span class="tag who">Congreso</span><span class="tag ev-m">Evidencia media</span><span class="tag ley-parcial">JPRD y registro arbitral: existen · base abierta de laudos: no</span></div>
+    </article>
+
+    <article class="dx-card">
+      <div class="dx-head"><h3>Deficiencias en el expediente técnico</h3><span class="dx-fig">158 obras · saldo S/ 3,391 M · avance prom. 44.9 %</span></div>
+      <div class="dx-grid">
+        <div><div class="dx-lbl">Diagnóstico</div>
+          <p>Son las que se paran más temprano: el avance promedio es el más bajo de las causas grandes<sup class="fn"><a href="#ref1">1</a></sup>. Un mal expediente se descubre al excavar.</p>
+          <p>Ya es infracción sancionable “elaborar expedientes técnicos de obra con deficiencias” que retrasen la obra (Ley 32069, art. 87.1.f)<sup class="fn"><a href="#ref2">2</a></sup>. Desde el 14 de agosto de 2026, el MEF exige BIM en 14 tipologías (carreteras, hospitales, riego, defensas ribereñas, comisarías, entre otras), <b>pero solo para el Gobierno Nacional y los gobiernos regionales</b><sup class="fn"><a href="#ref11">11</a></sup><sup class="fn"><a href="#ref12">12</a></sup>. El 70.6 % de las obras paralizadas son municipales<sup class="fn"><a href="#ref1">1</a></sup>.</p></div>
+        <div><div class="dx-lbl">Propuesta</div>
+          <ul>
+            <li><b>Revisión independiente del expediente</b> antes de convocar en obras municipales grandes, financiada desde el propio proyecto.</li>
+            <li>Ampliar gradualmente BIM a municipalidades provinciales con obras sobre un umbral, con asistencia técnica del MEF.</li>
+            <li>Que la sanción al proyectista aparezca en el registro de desempeño (propuesta anterior).</li>
+          </ul></div>
+      </div>
+      <div class="dx-meta"><span class="tag who">MEF (Plan BIM)</span><span class="tag who">OECE / Tribunal</span><span class="tag who">Municipalidades</span><span class="tag ev-m">Evidencia media</span><span class="tag ley-parcial">Sanción y BIM (GN/GR): existen · BIM local: no</span></div>
+    </article>
+
+    <article class="dx-card">
+      <div class="dx-head"><h3>El Estado no paga a tiempo</h3><span class="dx-fig">81 obras · saldo S/ 2,970 M</span></div>
+      <div class="dx-grid">
+        <div><div class="dx-lbl">Diagnóstico</div>
+          <p>“Incumplimiento del pago de valorizaciones u otros”: aquí el que falla es el Estado. Pocas obras, pero de alto monto (5.6 % del costo)<sup class="fn"><a href="#ref1">1</a></sup>.</p></div>
+        <div><div class="dx-lbl">Propuesta</div>
+          <ul>
+            <li>Publicar en datos abiertos la <b>fecha de cada valorización y de su pago</b>, con alerta pública cuando el pago se atrasa.</li>
+            <li>Que el atraso de pago de la entidad cuente en su evaluación de capacidad de gasto (MEF) antes de transferirle nuevas obras.</li>
+          </ul></div>
+      </div>
+      <div class="dx-meta"><span class="tag who">MEF</span><span class="tag who">Entidades contratantes</span><span class="tag ev-b">Evidencia baja / a probar</span><span class="tag ley-no">Publicación y alerta: no existen</span></div>
+    </article>
+
+    <article class="dx-card">
+      <div class="dx-head"><h3>Terreno, permisos e interferencias</h3><span class="dx-fig">131 obras · saldo S/ 1,325 M</span></div>
+      <div class="dx-grid">
+        <div><div class="dx-lbl">Diagnóstico</div>
+          <p>Disponibilidad de terreno (55), falta de permisos o licencias (40) e interferencias con redes (36): son obras que nunca debieron arrancar sin resolver esto<sup class="fn"><a href="#ref1">1</a></sup>. Igual que con el presupuesto, la Ley 31589 excluye las paralizadas por falta de permiso, licencia o entrega de terreno (art. 2.4)<sup class="fn"><a href="#ref4">4</a></sup>.</p></div>
+        <div><div class="dx-lbl">Propuesta</div>
+          <ul><li><b>Candado de convocatoria:</b> no se convoca sin saneamiento físico-legal del terreno y sin las licencias críticas, verificado y publicado en el Banco de Inversiones.</li><li>Mesa única con empresas de servicios (agua, luz, telecomunicaciones) para interferencias en obras sobre un umbral.</li></ul></div>
+      </div>
+      <div class="dx-meta"><span class="tag who">MEF (Invierte.pe)</span><span class="tag who">Entidades</span><span class="tag who">Empresas de servicios públicos</span><span class="tag ev-m">Evidencia media</span><span class="tag ley-parcial">Existe en parte (requisitos dispersos)</span></div>
+    </article>
+
+    <article class="dx-card">
+      <div class="dx-head"><h3>Conflictos sociales, clima y desabastecimiento</h3><span class="dx-fig">216 obras · saldo S/ 683 M</span></div>
+      <div class="dx-grid">
+        <div><div class="dx-lbl">Diagnóstico</div>
+          <p>Conflictos sociales (73), eventos climáticos (73) y desabastecimiento de materiales (70; 68 de ellas por administración directa)<sup class="fn"><a href="#ref1">1</a></sup>. Son riesgos previsibles en el Perú, no sorpresas.</p></div>
+        <div><div class="dx-lbl">Propuesta</div>
+          <ul><li>Matriz de riesgos obligatoria con calendario de lluvias y plan de abastecimiento (la Ley 32069 ya incluye la gestión de riesgos como contenido del contrato)<sup class="fn"><a href="#ref2">2</a></sup>.</li><li>Diálogo y acuerdos previos con la población como requisito de inicio en zonas con conflictos registrados.</li></ul></div>
+      </div>
+      <div class="dx-meta"><span class="tag who">Entidades</span><span class="tag who">PCM (gestión de conflictos)</span><span class="tag ev-b">Evidencia baja / a probar</span><span class="tag ley-parcial">Existe en parte</span></div>
+    </article>
+  </div>
+</div></section>
+
+<!-- 3. LEY 31589 -->
+<section id="ley31589" style="padding-top:8px"><div class="wrap">
+  <div class="eyebrow">3 · La ley de reactivación</div>
+  <h2>¿Llega la Ley 31589 a las obras paralizadas?</h2>
+  <p class="lead">La Ley 31589 (2022), modificada por los D. Leg. 1584 (2023; el Gobierno anunció entonces que habilitaba la reactivación de 1,269 obras)<sup class="fn"><a href="#ref39">39</a></sup> y 1636 y ordenada en un TUO (D. S. 206-2024-EF), pide a cada entidad inventariar sus obras paralizadas en el Banco de Inversiones, elaborar un informe de estado situacional y aprobar una lista priorizada para reactivarlas<sup class="fn"><a href="#ref4">4</a></sup><sup class="fn"><a href="#ref5">5</a></sup><sup class="fn"><a href="#ref6">6</a></sup>. El Anexo 01 de la Contraloría permite ver cuántas obras pasaron cada paso.</p>
+  <div class="card" style="margin-top:14px">
+    <div class="funnel" id="funnel" aria-label="Embudo: obras paralizadas, en inventario, con informe de estado situacional y priorizadas"></div>
+    <p class="note" style="margin-top:12px">Además, <b id="elegN">1,286</b> obras superan el umbral de avance físico de la ley (≥ 40 % en contrata, ≥ 50 % en administración directa). <b>Es una estimación propia</b>: no verifica los otros requisitos (6 meses sin avance, contrato resuelto, exclusiones del art. 2.4).</p>
+    <div class="src">Fuente: CGR, Anexo 01<sup class="fn"><a href="#ref1">1</a></sup>. La columna rotulada “fecha de inventario” contiene SI/NO; la leemos como “registrada en el inventario”. Ver <a href="metodologia.html">Metodología</a>.</div>
+  </div>
+  <div class="callout" style="margin-top:16px"><b>Lectura:</b> solo 1 de cada 15 obras paralizadas está priorizada para reactivarse. La ley existe; el cuello de botella está en la ejecución y en sus exclusiones (presupuesto, terreno, permisos). <b>Propuesta:</b> que el inventario sea obligatorio y automático (alimentado por Infobras, no por voluntad de cada entidad) y que el MEF publique trimestralmente el avance del embudo por entidad.</div>
+</div></section>
+
+<!-- 4. CORRUPCIÓN -->
+<section id="corrupcion" style="padding-top:8px"><div class="wrap">
+  <div class="eyebrow">4 · Corrupción y sanciones</div>
+  <h2>“Sanción de por vida”: qué existe ya y qué no</h2>
+  <p class="lead">Paralizada no es sinónimo de corrupta. Pero cuando hay corrupción, la pregunta es si quien la comete puede volver a contratar con el Estado. La respuesta corta: existen sanciones perpetuas, pero con requisitos altos y caminos largos.</p>
+  <div class="table-scroll" style="margin-top:14px"><table class="data law-table">
+    <thead><tr><th>Norma</th><th>Qué establece</th><th>Límite</th></tr></thead>
+    <tbody>
+      <tr><td>Código Penal, arts. 38 y 426 (D. Leg. 1243, 2016)</td><td>Inhabilitación <b>perpetua</b> para funcionarios condenados por delitos contra la administración pública cuando actúan como parte de una organización criminal o el delito afecta programas sociales, entre otros supuestos<sup class="fn"><a href="#ref14">14</a></sup>.</td><td>Requiere sentencia; puede revisarse a los 20 años.</td></tr>
+      <tr><td>Ley 30717 (2018)</td><td>Impide postular a quienes tengan condena por peculado, colusión y otros delitos de corrupción.</td><td>El Tribunal Constitucional declaró inconstitucional la frase “aun cuando hubieran sido rehabilitadas” (Exp. 00015-2018-PI/TC y acumulado, 2020)<sup class="fn"><a href="#ref15">15</a></sup>.</td></tr>
+      <tr><td>Ley 30794 (2018)</td><td>Impide trabajar en el sector público a condenados por terrorismo, trata, violación y tráfico ilícito de drogas<sup class="fn"><a href="#ref16">16</a></sup>.</td><td><b>No cubre delitos de corrupción</b>, contra lo que a veces se cree.</td></tr>
+      <tr><td>Ley 30424 (2016), modificada por Ley 31740 (2023)</td><td>Responsabilidad de las <b>empresas</b> por cohecho, colusión y otros: el juez puede imponer la medida de no “contratar con el Estado de carácter definitivo”<sup class="fn"><a href="#ref17">17</a></sup><sup class="fn"><a href="#ref18">18</a></sup>.</td><td>Requiere proceso penal; en el texto original la suspensión era de hasta 5 años.</td></tr>
+      <tr><td>Ley 32069, arts. 88-93 y 92.7</td><td>El Tribunal de Contrataciones impone multa, inhabilitación temporal o definitiva; la sanción persigue a la empresa resultante de una reorganización societaria<sup class="fn"><a href="#ref2">2</a></sup>.</td><td>La definitiva exige más de dos inhabilitaciones temporales que sumen más de 36 meses en 4 años; las infracciones prescriben a los 4 años (7 para documentos falsos).</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="grid g2" style="margin-top:18px">
+    <div class="card">
+      <h3>El “Club de la Construcción”: lo que está probado y lo que no</h3>
+      <p><b>Vía administrativa (competencia):</b> en noviembre de 2021 la Comisión de Libre Competencia del Indecopi sancionó, <b>en primera instancia</b> (Res. 080-2021/CLC-INDECOPI), a 33 constructoras y 26 ejecutivos por un cártel para repartirse 112 procesos de contratación pública entre 2002 y 2016 (principalmente de Provías), con multas por 624,891.5 UIT (unos S/ 2,749 M) y un beneficio ilícito estimado en S/ 1,318 M; la decisión era apelable y no hemos verificado un pronunciamiento de segunda instancia<sup class="fn"><a href="#ref22">22</a></sup><sup class="fn"><a href="#ref23">23</a></sup>. Indecopi explicó entonces que las empresas podían seguir contratando con el Estado hasta que la resolución quedara firme<sup class="fn"><a href="#ref23">23</a></sup>.</p>
+      <p><b>Vía penal:</b> en febrero de 2025 la Fiscalía acusó a 29 personas naturales y 14 personas jurídicas, sobre 30 contrataciones investigadas<sup class="fn"><a href="#ref19">19</a></sup>; el abogado de Ollanta Humala, Juan Carlos Portugal, estimó que un eventual juicio oral podría extenderse hasta 2028, según Gestión<sup class="fn"><a href="#ref20">20</a></sup>. Las imputaciones han cambiado en el camino (según Infobae, en 2023 la Fiscalía archivó la de colusión agravada contra el expresidente Humala en ese expediente, donde sigue investigado por cohecho pasivo propio y asociación ilícita para delinquir)<sup class="fn"><a href="#ref21">21</a></sup>. No encontramos una fuente verificable sobre su etapa procesal a diciembre de 2026 ni noticia de sentencia. Mientras no haya sentencia firme, rige la presunción de inocencia: este sitio no atribuye responsabilidad penal a ninguna empresa o persona.</p>
+      <p class="note">Sobre el origen “en tiempos de Fujimori”: el periodo que acreditó Indecopi para el cártel va de noviembre de 2002 a diciembre de 2016<sup class="fn"><a href="#ref22">22</a></sup>. No encontramos una fuente oficial que establezca su existencia en los años noventa; tampoco que la descarte.</p>
+    </div>
+    <div class="card">
+      <h3>Qué falta</h3>
+      <ul>
+        <li><b>Conectar sistemas:</b> que una sanción firme de Indecopi por cártel en compras públicas, o una condena penal a la empresa, genere de forma automática el impedimento en el Registro Nacional de Proveedores, sin esperar otro proceso.</li>
+        <li><b>Medidas cautelares más rápidas</b> en casos con resolución de primera instancia, con control judicial, para no esperar años mientras se sigue contratando.</li>
+        <li><b>Empresas “hijas” o de fachada</b> (“empresas gigantes crean empresas pequeñas”): exigir declarar el beneficiario final y los vínculos societarios en la Ficha Única del Proveedor, y cruzarlos de forma automática. La Ley 32069 ya persigue a la empresa resultante de una reorganización (art. 92.7)<sup class="fn"><a href="#ref2">2</a></sup>, pero no a una empresa nueva creada por los mismos dueños.</li>
+        <li><b>Inhabilitación definitiva más alcanzable</b> para el fraude grave en obras, sin exigir tres sanciones previas.</li>
+      </ul>
+      <div class="dx-meta"><span class="tag who">Congreso</span><span class="tag who">OECE / RNP</span><span class="tag who">Indecopi</span><span class="tag who">Poder Judicial</span><span class="tag ev-m">Evidencia media</span><span class="tag ley-parcial">Existe en parte</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 5. MODALIDADES -->
+<section id="modalidades" style="padding-top:8px"><div class="wrap">
+  <div class="eyebrow">5 · Contrata vs. administración directa</div>
+  <h2>Dos maneras de hacer una obra, dos maneras de que se pare</h2>
+  <div class="grid g2" style="margin-top:10px">
+    <div class="card"><h3>Administración directa</h3><p>Sí: es cuando la propia entidad (municipalidad, gobierno regional o ministerio) ejecuta la obra con su presupuesto, su personal, sus equipos y su maquinaria, y asume toda la responsabilidad técnica y administrativa. Puede comprar insumos o contratar componentes puntuales (como la supervisión), pero no encarga la obra a una empresa. La regula la Directiva 017-2023-CG/GMPL de la Contraloría<sup class="fn"><a href="#ref1">1</a></sup>.</p></div>
+    <div class="card"><h3>Por contrata</h3><p>La entidad selecciona a una empresa mediante un procedimiento de la Ley 32069 (vigente desde el 22 de abril de 2025; reglamento D. S. 009-2025-EF y modificatorias) y le paga por avance (valorizaciones). El contratista asume los riesgos constructivos; la entidad, los de diseño<sup class="fn"><a href="#ref1">1</a></sup><sup class="fn"><a href="#ref2">2</a></sup><sup class="fn"><a href="#ref3">3</a></sup>.</p></div>
+  </div>
+  <div class="grid g4" style="margin-top:16px" id="modKpis"></div>
+  <div class="card" style="margin-top:16px">
+    <h3>Principales causales por modalidad (número de obras)</h3>
+    <div class="small-mult">
+      <div><div class="note"><b>Administración directa</b> (1,116 obras)</div><div id="chModAD" class="chart mod" role="img" aria-label="Causales de paralización en obras por administración directa"></div></div>
+      <div><div class="note"><b>Contrata</b> (1,077 obras)</div><div id="chModCT" class="chart mod" role="img" aria-label="Causales de paralización en obras por contrata"></div></div>
+    </div>
+    <div class="src">Fuente: CGR, Anexo 01<sup class="fn"><a href="#ref1">1</a></sup>. Cálculo propio.</div>
+  </div>
+  <div class="callout" style="margin-top:16px"><b>Sin dogma:</b> la administración directa se paraliza sobre todo por falta de dinero (obras chicas, municipales); la contrata, por incumplimiento y controversias (obras grandes). El avance físico promedio al corte es casi idéntico: 52.2 % y 51.9 %. Lo que <b>no</b> podemos decir con estos datos es cuál modalidad se paraliza más, porque el informe solo cuenta las paralizadas, no el total de obras ejecutadas en cada modalidad.</div>
+</div></section>
+
+<!-- 6. MITOS -->
+<section id="mitos" style="padding-top:8px"><div class="wrap">
+  <div class="eyebrow">6 · Mitos y realidades</div>
+  <h2>Lo que se dice y lo que muestran los números</h2>
+  <div class="myth" style="margin-top:14px">
+    <div class="myth-card">
+      <div class="m">“El privado funciona mejor.”</div>
+      <div class="split">
+        <div class="kpi"><div class="v">1,077</div><div class="l">obras por contrata paralizadas</div></div>
+        <div class="kpi"><div class="v">82.2 %</div><div class="l">del costo actualizado (cifra oficial)</div></div>
+        <div class="kpi"><div class="v">76.2 %</div><div class="l">sin la fila de la Línea 2<a href="#nota-l2">*</a></div></div>
+        <div class="kpi"><div class="v">79.5 %</div><div class="l">del costo de obra según expediente</div></div>
+      </div>
+      <p class="r">Con cualquiera de las tres medidas, las obras encargadas a empresas privadas concentran la mayor parte del dinero inmovilizado. Eso no prueba que la empresa privada sea peor (son obras más grandes y complejas, y el incumplimiento puede ser también de la entidad), pero sí que “privatizar la ejecución” no evita la paralización por sí solo.</p>
+    </div>
+    <div class="myth-card">
+      <div class="m">“El extranjero lo hace mejor: Gobierno a Gobierno.”</div>
+      <div class="split">
+        <div class="kpi"><div class="v" id="g2gN">12</div><div class="l">obras G2G paralizadas</div></div>
+        <div class="kpi"><div class="v">S/ 3,766 M</div><div class="l">de costo actualizado</div></div>
+        <div class="kpi"><div class="v">8 de 12</div><div class="l">paradas por controversias y arbitraje</div></div>
+      </div>
+      <p class="r">Las 12 son de la Autoridad Nacional de Infraestructura (defensas ribereñas y un colegio de la Reconstrucción)<sup class="fn"><a href="#ref1">1</a></sup>. El esquema G2G con el Reino Unido trajo contratos NEC y oficinas de gestión de proyectos, y el MEF los adoptó en 2024 como marco preferente para infraestructura<sup class="fn"><a href="#ref13">13</a></sup>. Funciona en muchos casos, pero no es inmune: cuando falla, falla en grande.</p>
+    </div>
+    <div class="myth-card">
+      <div class="m">“Obras por Impuestos resuelve todo.”</div>
+      <p class="r">Hay 7 obras por impuestos paralizadas (S/ 170 M), 3 de ellas por incumplimiento de contrato<sup class="fn"><a href="#ref1">1</a></sup>. Es poco frente al total, pero el modelo tampoco garantiza la culminación.</p>
+    </div>
+    <div class="myth-card">
+      <div class="m">“La administración directa es más segura porque no hay contratista.”</div>
+      <p class="r">Hay 1,116 obras por administración directa paralizadas (costo mediano de S/ 1.10 M, frente a S/ 7.16 M por contrata, contando solo las filas con monto: hay 168 filas sin costo actualizado registrado, 26 por compartir CUI y el resto con monto 0 en el anexo); 531 por falta de recursos y 67 por “abandono”<sup class="fn"><a href="#ref1">1</a></sup>. Sin contratista, el riesgo de financiamiento y de capacidad recae entero en la entidad.</p>
+    </div>
+    <div class="myth-card">
+      <div class="m">“Ya hay una ley para reactivarlas.”</div>
+      <p class="r">Existe (Ley 31589), pero solo 152 de 2,238 obras figuran como priorizadas, y la ley excluye las paralizadas por presupuesto, terreno o permisos<sup class="fn"><a href="#ref4">4</a></sup>. Ver <a href="#ley31589">sección 3</a>.</p>
+    </div>
+    <div class="myth-card">
+      <div class="m">“Falta control.”</div>
+      <p class="r">Hubo control: la Contraloría registra 3,581 servicios de control concluidos vinculados a estas obras (3,975 vínculos obra-servicio en el Anexo 02), el 94 % de control simultáneo<sup class="fn"><a href="#ref1">1</a></sup>, y desde 2021 las inversiones de más de S/ 10 M tienen control concurrente financiado con hasta 2 % de su valor (Ley 31358)<sup class="fn"><a href="#ref7">7</a></sup>. El problema es que el control advierte, pero no siempre hay quien corrija. Ver <a href="control.html">Control</a>.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 7. DATOS E IA -->
+<section id="datos" style="padding-top:8px"><div class="wrap">
+  <div class="eyebrow">7 · Vigilar con datos</div>
+  <h2>De la visita a la alerta: un semáforo para 2,238 obras</h2>
+  <p class="lead">No se puede mandar un auditor a cada obra cada mes. Sí se puede revisar cada mes, de forma automática, todas las obras con los datos que ya existen (Infobras, Invierte.pe, SEACE) y mandar personas solo donde hay alerta.</p>
+  <div class="sema" style="margin-top:14px">
+    <div class="card s-r"><h3>Rojo: intervenir</h3><p class="note">Sin avance físico en 90 días · contrato resuelto sin nueva convocatoria · controversia abierta sin JPRD · saldo &gt; S/ 10 M sin presupuesto del año.</p></div>
+    <div class="card s-a"><h3>Ámbar: vigilar</h3><p class="note">Avance real por debajo del programado (más de 20 puntos) · adicionales &gt; 15 % · valorizaciones impagas &gt; 60 días · cambio de residente o supervisor.</p></div>
+    <div class="card s-v"><h3>Verde: rutina</h3><p class="note">Avance dentro de lo programado, pagos al día, sin controversias. Revisión aleatoria y por monitores ciudadanos.</p></div>
+  </div>
+  <p class="note" style="margin-top:8px">Umbrales ilustrativos (propuesta propia, a calibrar con datos históricos). Imágenes satelitales y fotos georreferenciadas pueden confirmar si hubo movimiento en la obra sin visitarla.</p>
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h3>Lo que ya hacen otros</h3><ul>
+      <li><b>Brasil:</b> el robot “Alice” de la Contraloría General de la Unión revisa licitaciones con minería de texto y cruces de datos; en 2024 reportó ahorros por R$ 257 M en compras auditadas preventivamente<sup class="fn"><a href="#ref32">32</a></sup>.</li>
+      <li><b>Banco Mundial (GEMS):</b> supervisión remota de proyectos con formularios georreferenciados y, en alianza con la Agencia Espacial Europea, imágenes satelitales<sup class="fn"><a href="#ref31">31</a></sup>.</li>
+      <li><b>Corea del Sur (KONEPS):</b> todo el ciclo de compra pública en una sola plataforma electrónica desde 2002<sup class="fn"><a href="#ref27">27</a></sup>.</li>
+      <li><b>Colombia (SECOP II):</b> procesos y contratos en datos abiertos y pliegos tipo para obra pública<sup class="fn"><a href="#ref26">26</a></sup>.</li>
+      <li><b>Reino Unido:</b> BIM obligatorio en las obras de compra centralizada desde abril de 2016<sup class="fn"><a href="#ref28">28</a></sup>.</li>
+      <li><b>Estándar OC4IDS</b> (Open Contracting Partnership y CoST): cómo publicar datos de proyectos de infraestructura de punta a punta<sup class="fn"><a href="#ref29">29</a></sup><sup class="fn"><a href="#ref30">30</a></sup>.</li>
+    </ul></div>
+    <div class="card"><h3>Qué proponemos</h3><ul>
+      <li><b>Semáforo público mensual</b> calculado por la Contraloría o el MEF sobre todas las obras, con código Infobras y CUI, en datos abiertos.</li>
+      <li>Publicar Infobras e Invierte.pe en formato <b>OC4IDS</b>, con identificadores comunes (CUI, código Infobras, RUC del contratista, número de contrato).</li>
+      <li>Usar modelos de IA para <b>priorizar</b> visitas, no para sancionar: toda alerta la revisa una persona, y el modelo y sus errores se publican. En Brasil, una evaluación interna reportó muchas alertas improcedentes: la calibración importa.</li>
+    </ul>
+    <div class="dx-meta"><span class="tag who">Contraloría</span><span class="tag who">MEF</span><span class="tag who">OECE</span><span class="tag who">PCM (Gobierno Digital)</span><span class="tag ev-m">Evidencia media</span><span class="tag ley-no">Semáforo público: no existe</span></div></div>
+  </div>
+</div></section>
+
+<!-- 8. CIUDADANÍA -->
+<section id="ciudadania" style="padding-top:8px"><div class="wrap">
+  <div class="eyebrow">8 · Vigilancia ciudadana</div>
+  <h2>Cómo seguir una obra de tu distrito en 15 minutos</h2>
+  <ol class="steps" style="margin-top:14px">
+    <li><b>Búscala en el <a href="explorador.html">Explorador</a> de este sitio</b> por departamento, provincia o distrito. Anota el <b>código Infobras</b> y el <b>CUI</b>.</li>
+    <li><b>Abre Infobras</b> (Contraloría) y busca por código: verás fotos, avance mensual, contratista, supervisor, adicionales y la fecha del último reporte<sup class="fn"><a href="#ref34">34</a></sup>. Si el último reporte es antiguo, ya es una señal.</li>
+    <li><b>Revisa el CUI en Invierte.pe</b> (Consulta de inversiones del MEF): costo actualizado, devengado por año y si tiene presupuesto este año<sup class="fn"><a href="#ref35">35</a></sup>.</li>
+    <li><b>Lee los informes de control</b> vinculados (en la página <a href="control.html">Control</a> o en el buscador de informes de la Contraloría)<sup class="fn"><a href="#ref36">36</a></sup>: dicen qué riesgos se advirtieron y cuándo.</li>
+    <li><b>Si hay contratista</b>, revisa si tiene sanciones en las resoluciones del Tribunal de Contrataciones (OECE)<sup class="fn"><a href="#ref38">38</a></sup> y su historial en <a href="contratistas.html">Contratistas</a>.</li>
+    <li><b>Pregunta y, si corresponde, denuncia:</b> pide información a la entidad por transparencia; si ves indicios de irregularidad, la Contraloría recibe denuncias por formulario virtual, que pueden ser anónimas<sup class="fn"><a href="#ref37">37</a></sup>. Describe hechos y adjunta fotos con fecha; no acuses sin pruebas.</li>
+  </ol>
+  <div class="callout" style="margin-top:16px">La Contraloría tiene un programa de <b>Monitores Ciudadanos de Control</b>: voluntarios capacitados que visitan obras de su localidad y reportan con aplicativos. Una evaluación del BID (Pierri, 2020) encontró que estas visitas mejoraron la eficiencia de la ejecución de obras<sup class="fn"><a href="#ref33">33</a></sup>. Las convocatorias se publican en los canales de la Contraloría<sup class="fn"><a href="#ref36">36</a></sup>.</div>
+</div></section>
+
+<!-- REFERENCIAS -->
+<section id="refs" style="padding-top:8px"><div class="wrap">
+  <h2>Fuentes y notas</h2>
+  <p class="note">Enlaces verificados el 16/12/2026. Los marcados con † responden 403 a consultas automáticas (bloqueo antibots), pero se ubicaron mediante buscador. Las cifras sin nota de otra fuente son cálculos propios sobre el Anexo 01 de la Contraloría.</p>
+  <ol class="refs">
+    <li id="ref1">Contraloría General de la República (2026). <i>Informe de obras paralizadas en el territorio nacional a setiembre de 2026</i>, con Anexos 01 y 02. Copia local: <a href="data/raw/informe_obras_paralizadas_set2026.pdf">informe (PDF)</a>. Definición de modalidades: Tabla 2 del informe.</li>
+    <li id="ref2">Ley 32069, Ley General de Contrataciones Públicas, texto consolidado (arts. 46.6, 55.k, 61, 76-80, 87-93). <a href="https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32069-TXM.pdf" target="_blank" rel="noopener">leyes.congreso.gob.pe</a></li>
+    <li id="ref3">OECE. Ley 32069 y su Reglamento (D. S. 009-2025-EF y modificatorias). <a href="https://www.gob.pe/institucion/oece/colecciones/45029-ley-n-32069-ley-general-de-contrataciones-publicas-y-su-reglamento" target="_blank" rel="noopener">gob.pe/oece</a></li>
+    <li id="ref4">Ley 31589, Ley que garantiza la reactivación de obras públicas paralizadas (arts. 2-4). <a href="https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31589-TXM.pdf" target="_blank" rel="noopener">leyes.congreso.gob.pe</a></li>
+    <li id="ref5">D. S. 206-2024-EF, TUO de la Ley 31589 (El Peruano, 06/11/2024). <a href="https://busquedas.elperuano.pe/dispositivo/NL/2341232-1" target="_blank" rel="noopener">busquedas.elperuano.pe</a></li>
+    <li id="ref6">OECE. Resolución de Presidencia Ejecutiva 033-2025-OECE/PRE (bases estándar de los procedimientos especiales de la Ley 31589). <a href="https://www.gob.pe/institucion/oece/normas-legales/6850568-033-2025-oece-pre" target="_blank" rel="noopener">gob.pe/oece</a></li>
+    <li id="ref7">Contraloría. Expansión del Control Concurrente – Ley 31358 (umbrales de S/ 10 M y S/ 5 M; financiamiento hasta 2 %). <a href="https://www.gob.pe/28606-expansion-del-control-concurrente-ley-n-31358" target="_blank" rel="noopener">gob.pe</a></li>
+    <li id="ref8">Gestión. “El Estado ha perdido el 70% de los arbitrajes en contrataciones públicas” (estudio de la Contraloría sobre 2,796 laudos de 2003-2013). <a href="https://gestion.pe/economia/perdido-70-arbitrajes-contrataciones-publicas-82936-noticia/" target="_blank" rel="noopener">gestion.pe</a></li>
+    <li id="ref9">El Peruano. “MTC: se defienden los intereses del Estado” (72 % de arbitrajes ganados en promedio, según el MTC). <a href="https://elperuano.pe/noticia/158705-mtc-se-defienden-los-intereses-del-estado" target="_blank" rel="noopener">elperuano.pe</a></li>
+    <li id="ref10">OECE. Informes de análisis de laudos. <a href="https://www.gob.pe/institucion/oece/colecciones/1213-informes-de-analisis-de-laudos" target="_blank" rel="noopener">gob.pe/oece</a></li>
+    <li id="ref11">MEF (30/08/2026). “MEF hace obligatorio el uso de BIM en 14 tipologías de inversión pública”. <a href="https://www.gob.pe/institucion/mef/noticias/1436317-mef-hace-obligatorio-el-uso-de-bim-en-14-tipologias-de-inversion-publica-para-elevar-la-calidad-y-eficiencia-de-los-proyectos" target="_blank" rel="noopener">gob.pe/mef</a></li>
+    <li id="ref12">MEF. Plan BIM Perú. <a href="https://mef.gob.pe/planbimperu/planbim.html" target="_blank" rel="noopener">mef.gob.pe/planbimperu</a></li>
+    <li id="ref13">Embajada Británica en Lima (14/08/2024). “MoU between the Peruvian Government, NEC Contracts and the UK Government”. <a href="https://www.gov.uk/government/news/mou-between-the-peruvian-government-nec-contracts-and-the-uk-government" target="_blank" rel="noopener">gov.uk</a></li>
+    <li id="ref14">Decreto Legislativo 1243 (2016), modifica arts. 38, 69 y 426 del Código Penal (inhabilitación perpetua; revisión a los 20 años). <a href="https://busquedas.elperuano.pe/dispositivo/NL/1444966-1" target="_blank" rel="noopener">busquedas.elperuano.pe</a></li>
+    <li id="ref15">Tribunal Constitucional. Sentencia Exp. 00015-2018-PI/TC y 00024-2018-PI/TC (acumulados), sobre la Ley 30717. <a href="https://www.tc.gob.pe/jurisprudencia/2020/00024-2018-AI.pdf" target="_blank" rel="noopener">tc.gob.pe</a></li>
+    <li id="ref16">Ley 30794 (2018), texto. <a href="https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Texto_Consolidado/30794-TXM.pdf" target="_blank" rel="noopener">leyes.congreso.gob.pe</a></li>
+    <li id="ref17">Ley 30424 (2016), responsabilidad administrativa de las personas jurídicas (texto original). <a href="https://busquedas.elperuano.pe/dispositivo/NL/1370638-1" target="_blank" rel="noopener">busquedas.elperuano.pe</a></li>
+    <li id="ref18">Ley 31740 (2023), modifica la Ley 30424 (art. 5: prohibición de contratar con el Estado de carácter definitivo). <a href="https://busquedas.elperuano.pe/normaslegales/ley-que-modifica-la-ley-30424-ley-que-regula-la-responsabil-ley-n-31740-2177547-1/" target="_blank" rel="noopener">busquedas.elperuano.pe</a></li>
+    <li id="ref19">Andina (19/02/2025). “Fiscalía presenta acusación contra 29 personas por caso Club de la Construcción”. <a href="https://andina.pe/agencia/noticia-fiscalia-presenta-acusacion-contra-29-personas-caso-club-de-construccion-1019392.aspx" target="_blank" rel="noopener">andina.pe</a></li>
+    <li id="ref20">Gestión. “Club de la Construcción: estiman que si caso va a juicio oral se extendería hasta el 2028”. <a href="https://gestion.pe/peru/politica/club-de-la-construccion-estiman-que-si-caso-va-a-juicio-oral-se-extenderia-hasta-el-2028-ollanta-humala-fiscalia-german-juarez-atoche-noticia/" target="_blank" rel="noopener">gestion.pe</a></li>
+    <li id="ref21">Infobae (01/08/2026). “Ollanta Humala en libertad: ¿cuáles son los procesos judiciales pendientes…?” (menciona el caso como investigación en curso, sin precisar la etapa). <a href="https://www.infobae.com/peru/2026/08/01/ollanta-humala-en-libertad-cuales-son-los-procesos-judiciales-pendientes-contra-el-expresidente/" target="_blank" rel="noopener">infobae.com</a></li>
+    <li id="ref22">Forbes Perú (19/11/2021). “Indecopi sanciona con millonaria multa a ‘cártel de la construcción’” (Res. 080-2021/CLC-INDECOPI, primera instancia). <a href="https://forbes.pe/economia-y-finanzas/2021-11-19/indecopi-sanciona-con-millonaria-multa-a-cartel-de-la-construccion/" target="_blank" rel="noopener">forbes.pe</a></li>
+    <li id="ref23">Gestión. “Constructoras multadas por repartirse licitaciones aún podrán participar en concursos del Estado”. <a href="https://gestion.pe/economia/gestion-constructoras-multadas-por-repartirse-licitaciones-aun-podran-participar-en-concursos-del-estado-noticia/" target="_blank" rel="noopener">gestion.pe</a></li>
+    <li id="ref24">MOP Chile, Dirección General de Obras Públicas. Registro de Contratistas: categorías y especialidades. <a href="https://dgop.mop.gob.cl/uploads/sites/5/2024/08/Contratistas_Categorias_y_Especialidades.pdf" target="_blank" rel="noopener">dgop.mop.gob.cl</a></li>
+    <li id="ref25">Chile. D. S. MOP 75 de 2004, Reglamento para Contratos de Obras Públicas. <a href="https://www.bcn.cl/leychile/navegar?idNorma=233103" target="_blank" rel="noopener">bcn.cl</a></li>
+    <li id="ref26">Colombia Compra Eficiente. Datos abiertos y visualizaciones del SECOP. <a href="https://www.colombiacompra.gov.co/transparencia/datos-abiertos/visualizaciones" target="_blank" rel="noopener">colombiacompra.gov.co</a></li>
+    <li id="ref27">OCDE (2016). <i>The Korean Public Procurement Service: Innovating for Effectiveness</i>. <a href="https://www.oecd.org/en/publications/the-korean-public-procurement-service_9789264249431-en.html" target="_blank" rel="noopener">oecd.org</a> †</li>
+    <li id="ref28">Gobierno del Reino Unido. Government Construction Strategy (2011), meta de BIM nivel 2 en 2016. <a href="https://www.gov.uk/government/publications/government-construction-strategy" target="_blank" rel="noopener">gov.uk</a>; resumen: <a href="https://www.designingbuildings.co.uk/wiki/BIM_level_2" target="_blank" rel="noopener">Designing Buildings Wiki</a></li>
+    <li id="ref29">Open Contracting Partnership y CoST. Open Contracting for Infrastructure Data Standard (OC4IDS). <a href="https://standard.open-contracting.org/infrastructure/latest/en/" target="_blank" rel="noopener">standard.open-contracting.org</a></li>
+    <li id="ref30">CoST – Infrastructure Transparency Initiative. <a href="https://infrastructuretransparency.org/" target="_blank" rel="noopener">infrastructuretransparency.org</a></li>
+    <li id="ref31">Banco Mundial. Geo-Enabling initiative for Monitoring and Supervision (GEMS). <a href="https://www.worldbank.org/en/topic/fragilityconflictviolence/brief/geo-enabling-initiative-for-monitoring-and-supervision-gems" target="_blank" rel="noopener">worldbank.org</a></li>
+    <li id="ref32">Agência Gov (12/2024). “Órgãos federais economizaram em 2024 R$ 257 milhões com apoio do robô Alice da CGU”. <a href="https://agenciagov.ebc.com.br/noticias/202412/orgaos-federais-economizaram-em-2024-257-milhoes-de-reais-com-apoio-do-robo-alice-da-controladoria-geral-da-uniao" target="_blank" rel="noopener">agenciagov.ebc.com.br</a></li>
+    <li id="ref33">Pierri, G. (2020). <i>Gobierno digital y corrupción: el impacto de InfObras y el control ciudadano en la eficiencia de la ejecución de obras públicas en Perú</i>. BID. <a href="https://publications.iadb.org/es/gobierno-digital-y-corrupcion-el-impacto-de-infobras-y-el-control-ciudadano-en-la-eficiencia-de-la" target="_blank" rel="noopener">publications.iadb.org</a> † — No pudimos leer el texto completo; citamos solo su conclusión general.</li>
+    <li id="ref34">Contraloría. Infobras – Sistema Nacional de Información de Obras Públicas. <a href="https://infobras.contraloria.gob.pe/InfobrasWeb/" target="_blank" rel="noopener">infobras.contraloria.gob.pe</a></li>
+    <li id="ref35">MEF. Invierte.pe – Consulta de inversiones. <a href="https://ofi5.mef.gob.pe/invierte/consultapublica/consultainversiones" target="_blank" rel="noopener">ofi5.mef.gob.pe</a></li>
+    <li id="ref36">Contraloría. Trámites y servicios (acceso a informes de servicios de control y programas de participación). <a href="https://www.gob.pe/institucion/contraloria/tramites-y-servicios" target="_blank" rel="noopener">gob.pe/contraloria</a></li>
+    <li id="ref37">Contraloría. Denuncias ciudadanas a través del formulario virtual. <a href="https://www.gob.pe/institucion/contraloria/campa%C3%B1as/6643-denuncias-ciudadanas-a-traves-del-formulario-virtual" target="_blank" rel="noopener">gob.pe/contraloria</a></li>
+    <li id="ref38">OECE. Resoluciones del Tribunal de Contrataciones. <a href="https://www.gob.pe/institucion/oece/colecciones/716" target="_blank" rel="noopener">gob.pe/oece</a></li>
+    <li id="ref39">El Peruano (25/11/2023). “Entidades reactivarán 1,269 obras públicas inconclusas” (D. Leg. 1584). <a href="https://www.elperuano.pe/noticia/228784-entidades-reactivaran-1269-obras-publicas-inconclusas" target="_blank" rel="noopener">elperuano.pe</a></li>
+  </ol>
+</div></section>
+</main>
+
+<footer class="site-foot"><div class="wrap">Fuente: Contraloría General de la República — Informe de obras paralizadas a setiembre 2026 (corte 30/09/2026), Infobras. Elaboración propia. Datos y código abiertos.</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<script src="assets/propuestas.js"></script>
+</body>
+</html>

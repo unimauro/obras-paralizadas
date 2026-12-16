@@ -1,0 +1,6409 @@
+{
+ "generado_por": "etl/informe_conciliacion.py",
+ "criterio": "conteos exactos; montos ±S/ 1; porcentajes ±0.011 pp",
+ "resumen": {
+  "tablas": 14,
+  "tablas_ok": 13,
+  "celdas": 867,
+  "celdas_ok": 865
+ },
+ "tablas": [
+  {
+   "num": 3,
+   "pagina": 8,
+   "titulo": "Ubicación geográfica de las obras públicas paralizadas y costos de inversión",
+   "celdas": 156,
+   "celdas_ok": 156,
+   "ok": true,
+   "filas": [
+    {
+     "fila": "Cusco",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 364,
+       "calculado": 364,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.1626,
+       "calculado": 0.162645,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 3419630976.89,
+       "calculado": 3419630976.89,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0504,
+       "calculado": 0.050398,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 980693544.5,
+       "calculado": 980693544.5,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0319,
+       "calculado": 0.031944,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Puno",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 232,
+       "calculado": 232,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.1037,
+       "calculado": 0.103664,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 3335547285.71,
+       "calculado": 3335547285.71,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0492,
+       "calculado": 0.049159,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 2224478776.29,
+       "calculado": 2224478776.29,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0725,
+       "calculado": 0.072458,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Lima",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 177,
+       "calculado": 177,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0791,
+       "calculado": 0.079088,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 24888359976.36,
+       "calculado": 24888359976.36,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.3668,
+       "calculado": 0.3668,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 8672708376.69,
+       "calculado": 8672708376.69,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.2825,
+       "calculado": 0.282497,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Ancash",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 172,
+       "calculado": 172,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0769,
+       "calculado": 0.076854,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 2648250489.96,
+       "calculado": 2648250489.96,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.039,
+       "calculado": 0.039029,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 1055057703.47,
+       "calculado": 1055057703.47,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0344,
+       "calculado": 0.034366,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Ayacucho",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 165,
+       "calculado": 165,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0737,
+       "calculado": 0.073727,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 808746063.09,
+       "calculado": 808746063.09,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0119,
+       "calculado": 0.011919,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 367028603.03,
+       "calculado": 367028603.03,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.012,
+       "calculado": 0.011955,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Cajamarca",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 128,
+       "calculado": 128,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0571,
+       "calculado": 0.057194,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 2828956331.3,
+       "calculado": 2828956331.3,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0417,
+       "calculado": 0.041693,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 1677422062.39,
+       "calculado": 1677422062.39,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0546,
+       "calculado": 0.054639,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Piura",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 109,
+       "calculado": 109,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0486,
+       "calculado": 0.048704,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 6916704740.26,
+       "calculado": 6916704740.26,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.1019,
+       "calculado": 0.101937,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 4401444129.9,
+       "calculado": 4401444129.9,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.1434,
+       "calculado": 0.143369,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Arequipa",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 100,
+       "calculado": 100,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0447,
+       "calculado": 0.044683,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 2585729806.98,
+       "calculado": 2585729806.98,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0381,
+       "calculado": 0.038108,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 1019513716.05,
+       "calculado": 1019513716.05,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0332,
+       "calculado": 0.033209,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Huancavelica",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 93,
+       "calculado": 93,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0416,
+       "calculado": 0.041555,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 702131951.99,
+       "calculado": 702131951.99,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0103,
+       "calculado": 0.010348,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 316417596.17,
+       "calculado": 316417596.17,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0103,
+       "calculado": 0.010307,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Apurímac",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 89,
+       "calculado": 89,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0398,
+       "calculado": 0.039768,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 1485285650.81,
+       "calculado": 1485285650.81,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0219,
+       "calculado": 0.02189,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 748181936.67,
+       "calculado": 748181936.67,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0244,
+       "calculado": 0.024371,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "La Libertad",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 89,
+       "calculado": 89,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0398,
+       "calculado": 0.039768,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 4031230335.54,
+       "calculado": 4031230335.54,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0594,
+       "calculado": 0.059412,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 1775659974.9,
+       "calculado": 1775659974.9,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0578,
+       "calculado": 0.057839,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Junin",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 86,
+       "calculado": 86,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0384,
+       "calculado": 0.038427,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 1263100328.47,
+       "calculado": 1263100328.47,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0186,
+       "calculado": 0.018615,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 715700690.31,
+       "calculado": 715700690.31,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0233,
+       "calculado": 0.023313,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Huánuco",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 74,
+       "calculado": 74,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0331,
+       "calculado": 0.033065,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 4458230052.05,
+       "calculado": 4458230052.05,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0657,
+       "calculado": 0.065705,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 2545355788.95,
+       "calculado": 2545355788.95,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0829,
+       "calculado": 0.08291,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Lambayeque",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 66,
+       "calculado": 66,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0295,
+       "calculado": 0.029491,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 1070044509.52,
+       "calculado": 1070044509.52,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0158,
+       "calculado": 0.01577,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 265393089.94,
+       "calculado": 265393089.94,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0086,
+       "calculado": 0.008645,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Amazonas",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 44,
+       "calculado": 44,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0197,
+       "calculado": 0.01966,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 1396691518.74,
+       "calculado": 1396691518.74,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0206,
+       "calculado": 0.020584,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 497683331.18,
+       "calculado": 497683331.18,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0162,
+       "calculado": 0.016211,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Moquegua",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 41,
+       "calculado": 41,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0183,
+       "calculado": 0.01832,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 299073822.02,
+       "calculado": 299073822.02,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0044,
+       "calculado": 0.004408,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 93347004.31,
+       "calculado": 93347004.31,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.003,
+       "calculado": 0.003041,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Tacna",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 41,
+       "calculado": 41,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0183,
+       "calculado": 0.01832,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 1278763906.71,
+       "calculado": 1278763906.71,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0188,
+       "calculado": 0.018846,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 731980556.27,
+       "calculado": 731980556.27,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0238,
+       "calculado": 0.023843,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Loreto",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 34,
+       "calculado": 34,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0152,
+       "calculado": 0.015192,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 1031308453.01,
+       "calculado": 1031308453.01,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0152,
+       "calculado": 0.015199,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 683174366.81,
+       "calculado": 683174366.81,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0223,
+       "calculado": 0.022253,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Pasco",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 30,
+       "calculado": 30,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0134,
+       "calculado": 0.013405,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 522189079.92,
+       "calculado": 522189079.92,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0077,
+       "calculado": 0.007696,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 240131798.25,
+       "calculado": 240131798.25,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0078,
+       "calculado": 0.007822,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Ica",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 29,
+       "calculado": 29,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.013,
+       "calculado": 0.012958,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 1434914462.03,
+       "calculado": 1434914462.03,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0211,
+       "calculado": 0.021148,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 833234923.79,
+       "calculado": 833234923.79,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0271,
+       "calculado": 0.027141,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Ucayali",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 24,
+       "calculado": 24,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0107,
+       "calculado": 0.010724,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 286651030.96,
+       "calculado": 286651030.96,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0042,
+       "calculado": 0.004225,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 81481047.71,
+       "calculado": 81481047.71,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0027,
+       "calculado": 0.002654,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Madre de Dios",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 23,
+       "calculado": 23,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0103,
+       "calculado": 0.010277,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 241213091.55,
+       "calculado": 241213091.55,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0036,
+       "calculado": 0.003555,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 149283066.56,
+       "calculado": 149283066.56,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0049,
+       "calculado": 0.004863,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "San Martin",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 15,
+       "calculado": 15,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0067,
+       "calculado": 0.006702,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 611193052.77,
+       "calculado": 611193052.77,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.009,
+       "calculado": 0.009008,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 458708579.07,
+       "calculado": 458708579.07,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0149,
+       "calculado": 0.014942,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "P. C. del Callao",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 7,
+       "calculado": 7,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0031,
+       "calculado": 0.003128,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 142679324.64,
+       "calculado": 142679324.64,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0021,
+       "calculado": 0.002103,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 81786681.75,
+       "calculado": 81786681.75,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0027,
+       "calculado": 0.002664,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Tumbes",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 6,
+       "calculado": 6,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0027,
+       "calculado": 0.002681,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 166030584.05,
+       "calculado": 166030584.05,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0024,
+       "calculado": 0.002447,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 84335693.66,
+       "calculado": 84335693.66,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0027,
+       "calculado": 0.002747,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 2238,
+       "calculado": 2238,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 67852656825.33,
+       "calculado": 67852656825.33,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 30700203038.62,
+       "calculado": 30700203038.62,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "pagina": 9,
+   "titulo": "Obras públicas paralizadas por nivel de gobierno",
+   "celdas": 24,
+   "celdas_ok": 24,
+   "ok": true,
+   "filas": [
+    {
+     "fila": "Gobierno Nacional",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 363,
+       "calculado": 363,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.1622,
+       "calculado": 0.162198,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 42530249525.58,
+       "calculado": 42530249525.58,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.6268,
+       "calculado": 0.626803,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 16797713554.7,
+       "calculado": 16797713554.7,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.5472,
+       "calculado": 0.547153,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Gobierno Regional",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 294,
+       "calculado": 294,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.1314,
+       "calculado": 0.131367,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 13060384916.2,
+       "calculado": 13060384916.2,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.1925,
+       "calculado": 0.192482,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 6948430234.55,
+       "calculado": 6948430234.55,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.2263,
+       "calculado": 0.226332,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Gobierno Local",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 1581,
+       "calculado": 1581,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.7064,
+       "calculado": 0.706434,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 12262022383.55,
+       "calculado": 12262022383.55,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.1807,
+       "calculado": 0.180715,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 6954059249.37,
+       "calculado": 6954059249.37,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.2265,
+       "calculado": 0.226515,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 2238,
+       "calculado": 2238,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 67852656825.33,
+       "calculado": 67852656825.33,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 30700203038.62,
+       "calculado": 30700203038.62,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "pagina": 9,
+   "titulo": "Obras públicas paralizadas por sector de gobierno",
+   "celdas": 49,
+   "celdas_ok": 49,
+   "ok": true,
+   "filas": [
+    {
+     "fila": "Transportes y Comunicaciones",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 75,
+       "calculado": 75,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 66,
+       "calculado": 66,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 469,
+       "calculado": 469,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 610,
+       "calculado": 610,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.2726,
+       "calculado": 0.272565,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 33885522185.05,
+       "calculado": 33885522185.05,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.4994,
+       "calculado": 0.499399,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Vivienda, Construcción y Saneamiento",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 71,
+       "calculado": 71,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 40,
+       "calculado": 40,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 377,
+       "calculado": 377,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 488,
+       "calculado": 488,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.2181,
+       "calculado": 0.218052,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 10227761740.33,
+       "calculado": 10227761740.33,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.1507,
+       "calculado": 0.150735,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Educación",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 62,
+       "calculado": 62,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 57,
+       "calculado": 57,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 215,
+       "calculado": 215,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 334,
+       "calculado": 334,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.1492,
+       "calculado": 0.14924,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 3831303925.36,
+       "calculado": 3831303925.36,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0565,
+       "calculado": 0.056465,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Agricultura",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 65,
+       "calculado": 65,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 65,
+       "calculado": 65,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 162,
+       "calculado": 162,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 292,
+       "calculado": 292,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.1305,
+       "calculado": 0.130474,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 6762733162.38,
+       "calculado": 6762733162.38,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0997,
+       "calculado": 0.099668,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Salud",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 8,
+       "calculado": 8,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 30,
+       "calculado": 30,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 41,
+       "calculado": 41,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 79,
+       "calculado": 79,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0353,
+       "calculado": 0.035299,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 4368545871.23,
+       "calculado": 4368545871.23,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0644,
+       "calculado": 0.064383,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Otros sectores",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 82,
+       "calculado": 82,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 36,
+       "calculado": 36,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 317,
+       "calculado": 317,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 435,
+       "calculado": 435,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.1943,
+       "calculado": 0.19437,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 8776789940.99,
+       "calculado": 8776789940.98,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.1293,
+       "calculado": 0.129351,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 363,
+       "calculado": 363,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 294,
+       "calculado": 294,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 1581,
+       "calculado": 1581,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 2238,
+       "calculado": 2238,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 67852656825.33,
+       "calculado": 67852656825.33,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "pagina": 10,
+   "titulo": "Obras públicas paralizadas por modalidad de ejecución",
+   "celdas": 72,
+   "celdas_ok": 72,
+   "ok": true,
+   "filas": [
+    {
+     "fila": "Contrata",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 299,
+       "calculado": 299,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 37984517402.65,
+       "calculado": 37984517402.65,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 202,
+       "calculado": 202,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": 9876885816.9,
+       "calculado": 9876885816.9,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 576,
+       "calculado": 576,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": 7912715222.49,
+       "calculado": 7912715222.49,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 1077,
+       "calculado": 1077,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.4812,
+       "calculado": 0.481233,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 55774118442.04,
+       "calculado": 55774118442.04,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Administración directa",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 27,
+       "calculado": 27,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 393584833.52,
+       "calculado": 393584833.52,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 90,
+       "calculado": 90,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": 3164706069.39,
+       "calculado": 3164706069.39,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 999,
+       "calculado": 999,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": 4196067480.99,
+       "calculado": 4196067480.99,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 1116,
+       "calculado": 1116,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.4987,
+       "calculado": 0.49866,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 7754358383.9,
+       "calculado": 7754358383.9,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Por núcleo ejecutor",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 23,
+       "calculado": 23,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 23659383.94,
+       "calculado": 23659383.94,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 23,
+       "calculado": 23,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0103,
+       "calculado": 0.010277,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 23659383.94,
+       "calculado": 23659383.94,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Gobierno a Gobierno",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 12,
+       "calculado": 12,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 3766041045.61,
+       "calculado": 3766041045.61,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 12,
+       "calculado": 12,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0054,
+       "calculado": 0.005362,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 3766041045.61,
+       "calculado": 3766041045.61,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Con organismo internacional",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 2,
+       "calculado": 2,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 362446859.86,
+       "calculado": 362446859.86,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 2,
+       "calculado": 2,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0009,
+       "calculado": 0.000894,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 362446859.86,
+       "calculado": 362446859.86,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Obras por impuestos",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 1,
+       "calculado": 1,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": 16652513.13,
+       "calculado": 16652513.13,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 6,
+       "calculado": 6,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": 153239680.07,
+       "calculado": 153239680.07,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 7,
+       "calculado": 7,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0031,
+       "calculado": 0.003128,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 169892193.2,
+       "calculado": 169892193.2,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Por convenio entre entidades",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 1,
+       "calculado": 1,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": 2140516.78,
+       "calculado": 2140516.78,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 1,
+       "calculado": 1,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0004,
+       "calculado": 0.000447,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 2140516.78,
+       "calculado": 2140516.78,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 363,
+       "calculado": 363,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 42530249525.58,
+       "calculado": 42530249525.58,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 294,
+       "calculado": 294,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": 13060384916.2,
+       "calculado": 13060384916.2,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 1581,
+       "calculado": 1581,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": 12262022383.55,
+       "calculado": 12262022383.55,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 2238,
+       "calculado": 2238,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 67852656825.33,
+       "calculado": 67852656825.33,
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "pagina": 10,
+   "titulo": "Obras públicas paralizadas por rango de costo actualizado",
+   "celdas": 48,
+   "celdas_ok": 48,
+   "ok": true,
+   "filas": [
+    {
+     "fila": "<= 1 millón",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 763,
+       "calculado": 763,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.3409,
+       "calculado": 0.340929,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 294056686.48,
+       "calculado": 294056686.48,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0043,
+       "calculado": 0.004334,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 129296661.5,
+       "calculado": 129296661.5,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0042,
+       "calculado": 0.004212,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Entre 1 y 3 millones",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 396,
+       "calculado": 396,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.1769,
+       "calculado": 0.176944,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 738484688.11,
+       "calculado": 738484688.11,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0109,
+       "calculado": 0.010884,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 312902439.71,
+       "calculado": 312902439.71,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0102,
+       "calculado": 0.010192,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Entre 3 y 10 millones",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 569,
+       "calculado": 569,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.2542,
+       "calculado": 0.254245,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 3297291451.85,
+       "calculado": 3297291451.85,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0486,
+       "calculado": 0.048595,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 1319868430.87,
+       "calculado": 1319868430.87,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.043,
+       "calculado": 0.042992,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Entre 10 y 100 millones",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 420,
+       "calculado": 420,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.1877,
+       "calculado": 0.187668,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 11842392194.5,
+       "calculado": 11842392194.5,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.1745,
+       "calculado": 0.174531,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 5089524476.33,
+       "calculado": 5089524476.33,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.1658,
+       "calculado": 0.165781,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Entre 100 y 200 millones",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 39,
+       "calculado": 39,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0174,
+       "calculado": 0.017426,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 4808564553.8,
+       "calculado": 4808564553.8,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0709,
+       "calculado": 0.070868,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 2440227267.44,
+       "calculado": 2440227267.44,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0795,
+       "calculado": 0.079486,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Entre 200 y 1000 millones",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 41,
+       "calculado": 41,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0184,
+       "calculado": 0.01832,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 18116565549.03,
+       "calculado": 18116565549.03,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.267,
+       "calculado": 0.266999,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 9186401402.89,
+       "calculado": 9186401402.89,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.2992,
+       "calculado": 0.299229,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": ">1000 millones",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 10,
+       "calculado": 10,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0045,
+       "calculado": 0.004468,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 28755301701.56,
+       "calculado": 28755301701.56,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.4238,
+       "calculado": 0.42379,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 12221982359.88,
+       "calculado": 12221982359.88,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.3981,
+       "calculado": 0.398108,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 2238,
+       "calculado": 2238,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 67852656825.33,
+       "calculado": 67852656825.33,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 30700203038.62,
+       "calculado": 30700203038.62,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "pagina": 11,
+   "titulo": "Obras públicas paralizadas por rango de avance físico",
+   "celdas": 66,
+   "celdas_ok": 66,
+   "ok": true,
+   "filas": [
+    {
+     "fila": "90 - 100%",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 259,
+       "calculado": 259,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.1158,
+       "calculado": 0.115728,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 7031623737.96,
+       "calculado": 7031623737.96,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.1036,
+       "calculado": 0.103631,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 2536861628.66,
+       "calculado": 2536861628.66,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0826,
+       "calculado": 0.082633,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "80 - 90%",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 261,
+       "calculado": 261,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.1166,
+       "calculado": 0.116622,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 4941408779.49,
+       "calculado": 4941408779.49,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0728,
+       "calculado": 0.072826,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 1175125087.42,
+       "calculado": 1175125087.42,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0383,
+       "calculado": 0.038277,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "70 - 80%",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 223,
+       "calculado": 223,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0996,
+       "calculado": 0.099643,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 2215580161.59,
+       "calculado": 2215580161.59,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0327,
+       "calculado": 0.032653,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 938433203.8,
+       "calculado": 938433203.8,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0306,
+       "calculado": 0.030568,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "60 - 70%",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 253,
+       "calculado": 253,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.113,
+       "calculado": 0.113047,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 4497723040.99,
+       "calculado": 4497723040.99,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0663,
+       "calculado": 0.066287,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 1186294315.86,
+       "calculado": 1186294315.86,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0386,
+       "calculado": 0.038641,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "50 - 60%",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 222,
+       "calculado": 222,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0993,
+       "calculado": 0.099196,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 2885881991.38,
+       "calculado": 2885881991.38,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0425,
+       "calculado": 0.042532,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 1515824388.39,
+       "calculado": 1515824388.39,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0494,
+       "calculado": 0.049375,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "40 - 50%",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 220,
+       "calculado": 220,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0983,
+       "calculado": 0.098302,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 22007912368.87,
+       "calculado": 22007912368.87,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.3243,
+       "calculado": 0.324349,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 6465955656.94,
+       "calculado": 6465955656.94,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.2106,
+       "calculado": 0.210616,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "30 - 40%",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 206,
+       "calculado": 206,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.092,
+       "calculado": 0.092046,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 4275627307.37,
+       "calculado": 4275627307.37,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.063,
+       "calculado": 0.063013,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 2153062022.03,
+       "calculado": 2153062022.03,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0701,
+       "calculado": 0.070132,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "20 - 30%",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 179,
+       "calculado": 179,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.08,
+       "calculado": 0.079982,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 2719056378.63,
+       "calculado": 2719056378.63,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0401,
+       "calculado": 0.040073,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 1852983476.21,
+       "calculado": 1852983476.21,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0604,
+       "calculado": 0.060357,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "10 - 20%",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 162,
+       "calculado": 162,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0724,
+       "calculado": 0.072386,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 9878273428.42,
+       "calculado": 9878273428.42,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.1456,
+       "calculado": 0.145584,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 7861738316.29,
+       "calculado": 7861738316.29,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.2561,
+       "calculado": 0.256081,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "0 - 10%",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 253,
+       "calculado": 253,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.113,
+       "calculado": 0.113047,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 7399569630.63,
+       "calculado": 7399569630.63,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.1091,
+       "calculado": 0.109053,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 5013924943.02,
+       "calculado": 5013924943.02,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.1633,
+       "calculado": 0.163319,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 2238,
+       "calculado": 2238,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 67852656825.33,
+       "calculado": 67852656825.33,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 30700203038.62,
+       "calculado": 30700203038.62,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "pagina": 11,
+   "titulo": "Obras públicas paralizadas según causal de paralización reportada por las entidades públicas",
+   "celdas": 96,
+   "celdas_ok": 96,
+   "ok": true,
+   "filas": [
+    {
+     "fila": "Falta de recursos financieros y liquidez",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 622,
+       "calculado": 622,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.2779,
+       "calculado": 0.277927,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 3004870781.23,
+       "calculado": 3004870781.23,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0443,
+       "calculado": 0.044285,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 1255719937.35,
+       "calculado": 1255719937.35,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0409,
+       "calculado": 0.040903,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Incumplimiento de contrato",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 551,
+       "calculado": 551,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.2462,
+       "calculado": 0.246202,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 39231470400.43,
+       "calculado": 39231470400.43,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.5782,
+       "calculado": 0.578186,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 16062901057.04,
+       "calculado": 16062901057.04,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.5232,
+       "calculado": 0.523218,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Discrepancias, controversias y arbitraje",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 168,
+       "calculado": 168,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0751,
+       "calculado": 0.075067,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 6693028659.22,
+       "calculado": 6693028659.22,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0986,
+       "calculado": 0.098641,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 2941979025.7,
+       "calculado": 2941979025.7,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0958,
+       "calculado": 0.095829,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Deficiencias en el expediente técnico",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 158,
+       "calculado": 158,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0706,
+       "calculado": 0.070599,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 5095400809.75,
+       "calculado": 5095400809.75,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0751,
+       "calculado": 0.075095,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 3390687768.88,
+       "calculado": 3390687768.88,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.1104,
+       "calculado": 0.110445,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Abandono de obra",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 100,
+       "calculado": 100,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0447,
+       "calculado": 0.044683,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 1187764974.33,
+       "calculado": 1187764974.33,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0175,
+       "calculado": 0.017505,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 960176343.53,
+       "calculado": 960176343.53,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0313,
+       "calculado": 0.031276,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Incumplimiento del pago de valorizaciones u otros",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 81,
+       "calculado": 81,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0362,
+       "calculado": 0.036193,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 3798759222.01,
+       "calculado": 3798759222.01,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.056,
+       "calculado": 0.055985,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 2969988947.5,
+       "calculado": 2969988947.5,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0967,
+       "calculado": 0.096742,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Conflictos sociales",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 73,
+       "calculado": 73,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0326,
+       "calculado": 0.032618,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 771734754.74,
+       "calculado": 771734754.74,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0114,
+       "calculado": 0.011374,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 380833898.91,
+       "calculado": 380833898.91,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0124,
+       "calculado": 0.012405,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Eventos climáticos",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 73,
+       "calculado": 73,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0326,
+       "calculado": 0.032618,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 610801220.35,
+       "calculado": 610801220.35,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.009,
+       "calculado": 0.009002,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 225725111.42,
+       "calculado": 225725111.42,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0074,
+       "calculado": 0.007353,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Desabastecimiento sostenido de materiales",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 70,
+       "calculado": 70,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0313,
+       "calculado": 0.031278,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 299877202.39,
+       "calculado": 299877202.39,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0044,
+       "calculado": 0.00442,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 76680877.88,
+       "calculado": 76680877.88,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0025,
+       "calculado": 0.002498,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Disponibilidad de terreno",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 55,
+       "calculado": 55,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0246,
+       "calculado": 0.024576,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 1215265668.41,
+       "calculado": 1215265668.41,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0179,
+       "calculado": 0.01791,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 802974630.62,
+       "calculado": 802974630.62,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0262,
+       "calculado": 0.026155,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Falta de permisos, licencias y autorizaciones",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 40,
+       "calculado": 40,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0179,
+       "calculado": 0.017873,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 398907488.79,
+       "calculado": 398907488.79,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0059,
+       "calculado": 0.005879,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 243339499.5,
+       "calculado": 243339499.5,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0079,
+       "calculado": 0.007926,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Interferencias",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 36,
+       "calculado": 36,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.016,
+       "calculado": 0.016086,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 433762210.48,
+       "calculado": 433762210.48,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0064,
+       "calculado": 0.006393,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 278806632.96,
+       "calculado": 278806632.96,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0091,
+       "calculado": 0.009082,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Otras situaciones imprevisibles posteriores al perfeccionamiento del contrato",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 8,
+       "calculado": 8,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0036,
+       "calculado": 0.003575,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 61757176.3,
+       "calculado": 61757176.3,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0009,
+       "calculado": 0.00091,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 23714329.01,
+       "calculado": 23714329.01,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0008,
+       "calculado": 0.000772,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Falta de personal clave",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 6,
+       "calculado": 6,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0027,
+       "calculado": 0.002681,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 58053244.33,
+       "calculado": 58053244.33,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0009,
+       "calculado": 0.000856,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 19317226.88,
+       "calculado": 19317226.88,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0006,
+       "calculado": 0.000629,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Otros",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 197,
+       "calculado": 197,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.088,
+       "calculado": 0.088025,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 4991203012.57,
+       "calculado": 4991203012.57,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.0736,
+       "calculado": 0.073559,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 1067357751.44,
+       "calculado": 1067357751.44,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 0.0348,
+       "calculado": 0.034767,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 2238,
+       "calculado": 2238,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 67852656825.33,
+       "calculado": 67852656825.33,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "saldo_inv",
+       "informe": 30700203038.62,
+       "calculado": 30700203038.62,
+       "ok": true
+      },
+      {
+       "col": "pct_saldo",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "pagina": 12,
+   "titulo": "Obras públicas paralizadas según el evento registrado en Infobras, por nivel de gobierno y costo actualizado",
+   "celdas": 40,
+   "celdas_ok": 40,
+   "ok": true,
+   "filas": [
+    {
+     "fila": "Proceso Normal",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 234,
+       "calculado": 234,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 33765025865.26,
+       "calculado": 33765025865.26,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 245,
+       "calculado": 245,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": 7711751487.6,
+       "calculado": 7711751487.6,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 1464,
+       "calculado": 1464,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": 9822496485.06,
+       "calculado": 9822496485.06,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 1943,
+       "calculado": 1943,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 51299273837.92,
+       "calculado": 51299273837.92,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Reconstrucción con Cambios",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 110,
+       "calculado": 110,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 6374266306.43,
+       "calculado": 6374266306.43,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 15,
+       "calculado": 15,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": 735184581.55,
+       "calculado": 735184581.55,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 64,
+       "calculado": 64,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": 689315911.18,
+       "calculado": 689315911.18,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 189,
+       "calculado": 189,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 7798766799.16,
+       "calculado": 7798766799.16,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Emblemáticas",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 18,
+       "calculado": 18,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 1941355411.96,
+       "calculado": 1941355411.96,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 27,
+       "calculado": 27,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": 4337919321.02,
+       "calculado": 4337919321.02,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 42,
+       "calculado": 42,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": 1458766644.78,
+       "calculado": 1458766644.78,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 87,
+       "calculado": 87,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 7738041377.76,
+       "calculado": 7738041377.76,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Reactivación Económica",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 1,
+       "calculado": 1,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 449601941.93,
+       "calculado": 449601941.93,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 7,
+       "calculado": 7,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": 275529526.03,
+       "calculado": 275529526.03,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 11,
+       "calculado": 11,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": 291443342.53,
+       "calculado": 291443342.53,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 19,
+       "calculado": 19,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 1016574810.49,
+       "calculado": 1016574810.49,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 363,
+       "calculado": 363,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 42530249525.58,
+       "calculado": 42530249525.58,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 294,
+       "calculado": 294,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": 13060384916.2,
+       "calculado": 13060384916.2,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 1581,
+       "calculado": 1581,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": 12262022383.55,
+       "calculado": 12262022383.55,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 2238,
+       "calculado": 2238,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 67852656825.33,
+       "calculado": 67852656825.33,
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 11,
+   "pagina": 12,
+   "titulo": "Obras públicas paralizadas según modalidad de ejecución (solo administración directa y contrata)",
+   "celdas": 27,
+   "celdas_ok": 27,
+   "ok": true,
+   "filas": [
+    {
+     "fila": "Administración directa",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 27,
+       "calculado": 27,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 393584833.52,
+       "calculado": 393584833.52,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 90,
+       "calculado": 90,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": 3164706069.39,
+       "calculado": 3164706069.39,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 999,
+       "calculado": 999,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": 4196067480.99,
+       "calculado": 4196067480.99,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 1116,
+       "calculado": 1116,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.509,
+       "calculado": 0.508892,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 7754358383.9,
+       "calculado": 7754358383.9,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Contrata",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 299,
+       "calculado": 299,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 37984517402.65,
+       "calculado": 37984517402.65,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 202,
+       "calculado": 202,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": 9876885816.9,
+       "calculado": 9876885816.9,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 576,
+       "calculado": 576,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": 7912715222.49,
+       "calculado": 7912715222.49,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 1077,
+       "calculado": 1077,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.491,
+       "calculado": 0.491108,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 55774118442.04,
+       "calculado": 55774118442.04,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 326,
+       "calculado": 326,
+       "ok": true
+      },
+      {
+       "col": "gn_costo",
+       "informe": 38378102236.17,
+       "calculado": 38378102236.17,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 292,
+       "calculado": 292,
+       "ok": true
+      },
+      {
+       "col": "gr_costo",
+       "informe": 13041591886.29,
+       "calculado": 13041591886.29,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 1575,
+       "calculado": 1575,
+       "ok": true
+      },
+      {
+       "col": "gl_costo",
+       "informe": 12108782703.48,
+       "calculado": 12108782703.48,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 2193,
+       "calculado": 2193,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 63528476825.94,
+       "calculado": 63528476825.94,
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "pagina": 13,
+   "titulo": "Asignación de PIM 2026",
+   "celdas": 15,
+   "celdas_ok": 13,
+   "ok": false,
+   "filas": [
+    {
+     "fila": "Con PIM 2026 (SI)",
+     "ok": false,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 763,
+       "calculado": 763,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.3409,
+       "calculado": 0.340929,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 56273245487.44,
+       "calculado": 56273245487.44,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.8293,
+       "calculado": 0.829345,
+       "ok": true
+      },
+      {
+       "col": "pim2026",
+       "informe": 3534762642.0,
+       "calculado": 3196992061.0,
+       "ok": false,
+       "diferencia": -337770581.0
+      }
+     ]
+    },
+    {
+     "fila": "Sin PIM 2026 (NO, incluye obras sin CUI)",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 1475,
+       "calculado": 1475,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.6591,
+       "calculado": 0.659071,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 11579411337.89,
+       "calculado": 11579411337.89,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 0.1707,
+       "calculado": 0.170655,
+       "ok": true
+      },
+      {
+       "col": "pim2026",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": false,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 2238,
+       "calculado": 2238,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "costo_act",
+       "informe": 67852656825.33,
+       "calculado": 67852656825.33,
+       "ok": true
+      },
+      {
+       "col": "pct_costo",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      },
+      {
+       "col": "pim2026",
+       "informe": 3534762642.0,
+       "calculado": 3196992061.0,
+       "ok": false,
+       "diferencia": -337770581.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "pagina": 13,
+   "titulo": "Asignación de PIM 2026 por Departamento",
+   "celdas": 130,
+   "celdas_ok": 130,
+   "ok": true,
+   "filas": [
+    {
+     "fila": "Amazonas",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 22,
+       "calculado": 22,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.5,
+       "calculado": 0.5,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 22,
+       "calculado": 22,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.5,
+       "calculado": 0.5,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 44,
+       "calculado": 44,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Ancash",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 76,
+       "calculado": 76,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.4419,
+       "calculado": 0.44186,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 96,
+       "calculado": 96,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.5581,
+       "calculado": 0.55814,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 172,
+       "calculado": 172,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Apurímac",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 29,
+       "calculado": 29,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.3258,
+       "calculado": 0.325843,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 60,
+       "calculado": 60,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.6742,
+       "calculado": 0.674157,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 89,
+       "calculado": 89,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Arequipa",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 48,
+       "calculado": 48,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.48,
+       "calculado": 0.48,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 52,
+       "calculado": 52,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.52,
+       "calculado": 0.52,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 100,
+       "calculado": 100,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Ayacucho",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 45,
+       "calculado": 45,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.2727,
+       "calculado": 0.272727,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 120,
+       "calculado": 120,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.7273,
+       "calculado": 0.727273,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 165,
+       "calculado": 165,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Cajamarca",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 43,
+       "calculado": 43,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.3359,
+       "calculado": 0.335938,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 85,
+       "calculado": 85,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.6641,
+       "calculado": 0.664062,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 128,
+       "calculado": 128,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Cusco",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 81,
+       "calculado": 81,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.2225,
+       "calculado": 0.222527,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 283,
+       "calculado": 283,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.7775,
+       "calculado": 0.777473,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 364,
+       "calculado": 364,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Huancavelica",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 29,
+       "calculado": 29,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.3118,
+       "calculado": 0.311828,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 64,
+       "calculado": 64,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.6882,
+       "calculado": 0.688172,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 93,
+       "calculado": 93,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Huánuco",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 31,
+       "calculado": 31,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.4189,
+       "calculado": 0.418919,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 43,
+       "calculado": 43,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.5811,
+       "calculado": 0.581081,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 74,
+       "calculado": 74,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Ica",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 14,
+       "calculado": 14,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.4828,
+       "calculado": 0.482759,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 15,
+       "calculado": 15,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.5172,
+       "calculado": 0.517241,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 29,
+       "calculado": 29,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Junin",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 33,
+       "calculado": 33,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.3837,
+       "calculado": 0.383721,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 53,
+       "calculado": 53,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.6163,
+       "calculado": 0.616279,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 86,
+       "calculado": 86,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "La Libertad",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 48,
+       "calculado": 48,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.5393,
+       "calculado": 0.539326,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 41,
+       "calculado": 41,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.4607,
+       "calculado": 0.460674,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 89,
+       "calculado": 89,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Lambayeque",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 28,
+       "calculado": 28,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.4242,
+       "calculado": 0.424242,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 38,
+       "calculado": 38,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.5758,
+       "calculado": 0.575758,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 66,
+       "calculado": 66,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Lima",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 55,
+       "calculado": 55,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.3107,
+       "calculado": 0.310734,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 122,
+       "calculado": 122,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.6893,
+       "calculado": 0.689266,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 177,
+       "calculado": 177,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Loreto",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 16,
+       "calculado": 16,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.4706,
+       "calculado": 0.470588,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 18,
+       "calculado": 18,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.5294,
+       "calculado": 0.529412,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 34,
+       "calculado": 34,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Madre de Dios",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 8,
+       "calculado": 8,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.3478,
+       "calculado": 0.347826,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 15,
+       "calculado": 15,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.6522,
+       "calculado": 0.652174,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 23,
+       "calculado": 23,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Moquegua",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 11,
+       "calculado": 11,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.2683,
+       "calculado": 0.268293,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 30,
+       "calculado": 30,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.7317,
+       "calculado": 0.731707,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 41,
+       "calculado": 41,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "P. C. del Callao",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 3,
+       "calculado": 3,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.4286,
+       "calculado": 0.428571,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 4,
+       "calculado": 4,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.5714,
+       "calculado": 0.571429,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 7,
+       "calculado": 7,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Pasco",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 9,
+       "calculado": 9,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.3,
+       "calculado": 0.3,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 21,
+       "calculado": 21,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.7,
+       "calculado": 0.7,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 30,
+       "calculado": 30,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Piura",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 51,
+       "calculado": 51,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.4679,
+       "calculado": 0.46789,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 58,
+       "calculado": 58,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.5321,
+       "calculado": 0.53211,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 109,
+       "calculado": 109,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Puno",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 41,
+       "calculado": 41,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.1767,
+       "calculado": 0.176724,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 191,
+       "calculado": 191,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.8233,
+       "calculado": 0.823276,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 232,
+       "calculado": 232,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "San Martin",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 8,
+       "calculado": 8,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.5333,
+       "calculado": 0.533333,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 7,
+       "calculado": 7,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.4667,
+       "calculado": 0.466667,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 15,
+       "calculado": 15,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Tacna",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 20,
+       "calculado": 20,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.4878,
+       "calculado": 0.487805,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 21,
+       "calculado": 21,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.5122,
+       "calculado": 0.512195,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 41,
+       "calculado": 41,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Tumbes",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 2,
+       "calculado": 2,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.3333,
+       "calculado": 0.333333,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 4,
+       "calculado": 4,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.6667,
+       "calculado": 0.666667,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 6,
+       "calculado": 6,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Ucayali",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 12,
+       "calculado": 12,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.5,
+       "calculado": 0.5,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 12,
+       "calculado": 12,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.5,
+       "calculado": 0.5,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 24,
+       "calculado": 24,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "con_pim_n",
+       "informe": 763,
+       "calculado": 763,
+       "ok": true
+      },
+      {
+       "col": "con_pim_pct",
+       "informe": 0.3409,
+       "calculado": 0.340929,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_n",
+       "informe": 1475,
+       "calculado": 1475,
+       "ok": true
+      },
+      {
+       "col": "sin_pim_pct",
+       "informe": 0.6591,
+       "calculado": 0.659071,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 2238,
+       "calculado": 2238,
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 14,
+   "pagina": 13,
+   "titulo": "Total de servicios de control efectuados",
+   "celdas": 8,
+   "celdas_ok": 8,
+   "ok": true,
+   "filas": [
+    {
+     "fila": "Control Previo",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 43,
+       "calculado": 43,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.012,
+       "calculado": 0.012008,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Control Simultáneo",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 3383,
+       "calculado": 3383,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.9447,
+       "calculado": 0.944708,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Control Posterior",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 155,
+       "calculado": 155,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0433,
+       "calculado": 0.043284,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "n",
+       "informe": 3581,
+       "calculado": 3581,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 15,
+   "pagina": 14,
+   "titulo": "Servicios de control por nivel de gobierno",
+   "celdas": 32,
+   "celdas_ok": 32,
+   "ok": true,
+   "filas": [
+    {
+     "fila": "Control Previo",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 30,
+       "calculado": 30,
+       "ok": true
+      },
+      {
+       "col": "gn_pct",
+       "informe": 0.0084,
+       "calculado": 0.008378,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 6,
+       "calculado": 6,
+       "ok": true
+      },
+      {
+       "col": "gl_pct",
+       "informe": 0.0017,
+       "calculado": 0.001676,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 7,
+       "calculado": 7,
+       "ok": true
+      },
+      {
+       "col": "gr_pct",
+       "informe": 0.002,
+       "calculado": 0.001955,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 43,
+       "calculado": 43,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.012,
+       "calculado": 0.012008,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Control Simultáneo",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 932,
+       "calculado": 932,
+       "ok": true
+      },
+      {
+       "col": "gn_pct",
+       "informe": 0.2603,
+       "calculado": 0.260262,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 1812,
+       "calculado": 1812,
+       "ok": true
+      },
+      {
+       "col": "gl_pct",
+       "informe": 0.506,
+       "calculado": 0.506004,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 639,
+       "calculado": 639,
+       "ok": true
+      },
+      {
+       "col": "gr_pct",
+       "informe": 0.1784,
+       "calculado": 0.178442,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 3383,
+       "calculado": 3383,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.9447,
+       "calculado": 0.944708,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Control Posterior",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 27,
+       "calculado": 27,
+       "ok": true
+      },
+      {
+       "col": "gn_pct",
+       "informe": 0.0075,
+       "calculado": 0.00754,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 92,
+       "calculado": 92,
+       "ok": true
+      },
+      {
+       "col": "gl_pct",
+       "informe": 0.0257,
+       "calculado": 0.025691,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 36,
+       "calculado": 36,
+       "ok": true
+      },
+      {
+       "col": "gr_pct",
+       "informe": 0.0101,
+       "calculado": 0.010053,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 155,
+       "calculado": 155,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 0.0433,
+       "calculado": 0.043284,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "gn_n",
+       "informe": 989,
+       "calculado": 989,
+       "ok": true
+      },
+      {
+       "col": "gn_pct",
+       "informe": 0.2762,
+       "calculado": 0.27618,
+       "ok": true
+      },
+      {
+       "col": "gl_n",
+       "informe": 1910,
+       "calculado": 1910,
+       "ok": true
+      },
+      {
+       "col": "gl_pct",
+       "informe": 0.5334,
+       "calculado": 0.533371,
+       "ok": true
+      },
+      {
+       "col": "gr_n",
+       "informe": 682,
+       "calculado": 682,
+       "ok": true
+      },
+      {
+       "col": "gr_pct",
+       "informe": 0.1904,
+       "calculado": 0.19045,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 3581,
+       "calculado": 3581,
+       "ok": true
+      },
+      {
+       "col": "pct_n",
+       "informe": 1.0,
+       "calculado": 1.0,
+       "ok": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "num": 16,
+   "pagina": 14,
+   "titulo": "Servicios de control a obras públicas paralizadas, por departamento",
+   "celdas": 104,
+   "celdas_ok": 104,
+   "ok": true,
+   "filas": [
+    {
+     "fila": "Amazonas",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 12,
+       "calculado": 12,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 126,
+       "calculado": 126,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 3,
+       "calculado": 3,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 141,
+       "calculado": 141,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Áncash",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 2,
+       "calculado": 2,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 340,
+       "calculado": 340,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 11,
+       "calculado": 11,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 353,
+       "calculado": 353,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Apurímac",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 148,
+       "calculado": 148,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 7,
+       "calculado": 7,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 155,
+       "calculado": 155,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Arequipa",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 1,
+       "calculado": 1,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 171,
+       "calculado": 171,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 3,
+       "calculado": 3,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 175,
+       "calculado": 175,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Ayacucho",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 1,
+       "calculado": 1,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 155,
+       "calculado": 155,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 11,
+       "calculado": 11,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 167,
+       "calculado": 167,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Cajamarca",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 1,
+       "calculado": 1,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 161,
+       "calculado": 161,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 4,
+       "calculado": 4,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 166,
+       "calculado": 166,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Cusco",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 13,
+       "calculado": 13,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 291,
+       "calculado": 291,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 8,
+       "calculado": 8,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 312,
+       "calculado": 312,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Huancavelica",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 108,
+       "calculado": 108,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 15,
+       "calculado": 15,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 123,
+       "calculado": 123,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Huánuco",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 1,
+       "calculado": 1,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 124,
+       "calculado": 124,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 4,
+       "calculado": 4,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 129,
+       "calculado": 129,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Ica",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 1,
+       "calculado": 1,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 42,
+       "calculado": 42,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 10,
+       "calculado": 10,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 53,
+       "calculado": 53,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Junín",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 106,
+       "calculado": 106,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 5,
+       "calculado": 5,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 111,
+       "calculado": 111,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "La Libertad",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 2,
+       "calculado": 2,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 264,
+       "calculado": 264,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 7,
+       "calculado": 7,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 273,
+       "calculado": 273,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Lambayeque",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 133,
+       "calculado": 133,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 7,
+       "calculado": 7,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 140,
+       "calculado": 140,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Lima",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 3,
+       "calculado": 3,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 281,
+       "calculado": 281,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 15,
+       "calculado": 15,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 299,
+       "calculado": 299,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Loreto",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 31,
+       "calculado": 31,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 31,
+       "calculado": 31,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Madre de Dios",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 21,
+       "calculado": 21,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 4,
+       "calculado": 4,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 25,
+       "calculado": 25,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Moquegua",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 43,
+       "calculado": 43,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 2,
+       "calculado": 2,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 45,
+       "calculado": 45,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "P. C. del Callao",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 12,
+       "calculado": 12,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 2,
+       "calculado": 2,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 14,
+       "calculado": 14,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Pasco",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 41,
+       "calculado": 41,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 1,
+       "calculado": 1,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 42,
+       "calculado": 42,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Piura",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 4,
+       "calculado": 4,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 313,
+       "calculado": 313,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 17,
+       "calculado": 17,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 334,
+       "calculado": 334,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Puno",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 1,
+       "calculado": 1,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 151,
+       "calculado": 151,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 4,
+       "calculado": 4,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 156,
+       "calculado": 156,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "San Martín",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 66,
+       "calculado": 66,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 1,
+       "calculado": 1,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 67,
+       "calculado": 67,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Tacna",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 1,
+       "calculado": 1,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 244,
+       "calculado": 244,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 9,
+       "calculado": 9,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 254,
+       "calculado": 254,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Tumbes",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 15,
+       "calculado": 15,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 2,
+       "calculado": 2,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 17,
+       "calculado": 17,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Ucayali",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": null,
+       "calculado": 0,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 46,
+       "calculado": 46,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 3,
+       "calculado": 3,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 49,
+       "calculado": 49,
+       "ok": true
+      }
+     ]
+    },
+    {
+     "fila": "Total",
+     "ok": true,
+     "celdas": [
+      {
+       "col": "previo",
+       "informe": 43,
+       "calculado": 43,
+       "ok": true
+      },
+      {
+       "col": "simultaneo",
+       "informe": 3383,
+       "calculado": 3383,
+       "ok": true
+      },
+      {
+       "col": "posterior",
+       "informe": 155,
+       "calculado": 155,
+       "ok": true
+      },
+      {
+       "col": "n",
+       "informe": 3581,
+       "calculado": 3581,
+       "ok": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmaciones_texto": [
+  {
+   "afirmacion": "Cusco, Puno, Lima, Áncash y Ayacucho suman el 49.60% de las obras",
+   "pagina": 8,
+   "calculado": 0.495979,
+   "ok": true
+  },
+  {
+   "afirmacion": "Contrata representa el 82.2% del costo actualizado",
+   "pagina": 10,
+   "calculado": 0.821989,
+   "ok": true
+  },
+  {
+   "afirmacion": "520 obras con avance ≥80% = 23,24% del total",
+   "pagina": 10,
+   "calculado": 0.23235,
+   "ok": true
+  },
+  {
+   "afirmacion": "22 obras (0.98%) bajo otras modalidades (distintas de AD, contrata y núcleo ejecutor)",
+   "pagina": 15,
+   "calculado": 22,
+   "ok": true
+  },
+  {
+   "afirmacion": "Nota (*) Tabla 16: 3,433 registros de Control Simultáneo por departamento; 3,383 únicos",
+   "pagina": 14,
+   "calculado": {
+    "registros_servicio_x_departamento": 3433,
+    "unicos": 3383
+   },
+   "ok": true
+  },
+  {
+   "afirmacion": "Suma PIM 2026 de obras con PIM = S/ 3,534.76 millones",
+   "pagina": 12,
+   "calculado": 3196992061.0,
+   "ok": false
+  }
+ ],
+ "inventario_mef": {
+  "problema": "En el Anexo 01, la columna \"ESTA EN EL INVENTARIO OBRAS PARALIZADAS MEF\" (en_inventario) está vacía en las 2,238 filas, y la columna siguiente \"FECHA DE REGISTRO EN EL INVENTARIO\" (fecha_inventario) no contiene fechas sino SI/NO.",
+  "conteos": {
+   "en_inventario_vacio": 2238,
+   "fecha_inventario_SI": 729,
+   "fecha_inventario_NO": 1509,
+   "tiene_inf_sit_SI": 306,
+   "tiene_inf_sit_SI_y_inventario_SI": 306,
+   "tiene_inf_sit_SI_y_inventario_NO": 0,
+   "priorizada_SI": 152,
+   "priorizada_SI_y_inventario_SI": 152,
+   "fecha_prior_vacia_y_inventario_NO": 1509,
+   "fecha_prior_cero_y_inventario_SI_no_priorizada": 577,
+   "fecha_prior_fecha_y_priorizada_SI": 152,
+   "url_inf_sit_presente_si_tiene_inf_sit": 306,
+   "url_prior_presente_si_priorizada": 152
+  },
+  "interpretacion": "fecha_inventario contiene en realidad la respuesta SI/NO a \"¿Está en el Inventario de obras paralizadas del MEF?\", y la fecha de registro en el inventario NO viene en el Anexo (la columna en_inventario vacía es la que quedó sin datos). No es un corrimiento de todo el bloque: las columnas siguientes (informe de estado situacional, lista priorizada y sus fechas/URL) son coherentes entre sí. Evidencia: (1) las 306 obras con informe de estado situacional y las 152 en lista priorizada están todas marcadas SI en fecha_inventario (sólo una obra del inventario puede tener esos registros); (2) fecha_prior está vacía exactamente en las 1,509 obras con NO y vale 0 en las 577 del inventario no priorizadas, es decir, sólo se rellenó para obras del inventario. El informe (p. 8) confirma que usó el \"Inventario de obras públicas paralizadas del Banco de Inversiones\" como fuente, pero no publica cuántas obras están en él.",
+  "uso_recomendado": "Tratar fecha_inventario como booleano en_inventario_mef (SI/NO). No hay fecha de registro. fecha_prior = 0 debe leerse como \"sin fecha\" (no priorizada).",
+  "resultado": {
+   "en_inventario_mef_SI": 729,
+   "pct": 0.325737,
+   "fuera_del_inventario": 1509
+  }
+ },
+ "calidad_datos": {
+  "saldo_obra_negativo": 99,
+  "saldo_obra_nulo": 0,
+  "costo_act_nulo_cui_compartido": 26,
+  "costo_act_cero": 142,
+  "costo_act_cero_sin_cui": 141,
+  "infobras_duplicados": [
+   26346,
+   539557
+  ],
+  "mayor_fila": {
+   "infobras": 514406,
+   "cui": "2233850",
+   "costo_act": 17105139853.64,
+   "pct_total": 0.252092,
+   "costo_et": 19089761,
+   "rango_avance": "40 - 50%"
+  },
+  "saldo_inv_mayor_que_costo_act": 0,
+  "cui_nulo": 141,
+  "avance_fuera_0_100": 0,
+  "anio_inicio_min": 2007,
+  "anio_inicio_max": 2026,
+  "anio_inicio_no_declarado": 38,
+  "sectores_en_anexo": {
+   "TRANSPORTES Y COMUNICACIONES": 610,
+   "VIVIENDA CONSTRUCCIÓN Y SANEAMIENTO": 488,
+   "AGRICULTURA": 292,
+   "EDUCACIÓN/CULTURA": 272,
+   "OTRAS INFRAESTRUCTURAS": 252,
+   "SALUD": 79,
+   "EDUCACIÓN": 62,
+   "ENERGÍA Y MINAS": 58,
+   "SANEAMIENTO": 34,
+   "ORDEN PÚBLICO/DEFENSA Y SEGURIDAD": 23,
+   "PROTECCIÓN/READAPTACIÓN SOCIAL": 14,
+   "PRESIDENCIA CONSEJO MINISTROS": 13,
+   "DESARROLLO E INCLUSIÓN SOCIAL": 11,
+   "CULTURA": 7,
+   "DEFENSA": 6,
+   "INTERIOR": 6,
+   "JUSTICIA": 4,
+   "PRODUCCIÓN": 3,
+   "PODER JUDICIAL": 2,
+   "MUJER Y POBLACIONES VULNERABLES": 1,
+   "ECONOMÍA Y FINANZAS": 1
+  },
+  "nota_sectores": "La Tabla 5 agrupa los sectores del Anexo: \"Educación\" = EDUCACIÓN/CULTURA + EDUCACIÓN; \"Otros sectores\" = todos los no listados (incluye SANEAMIENTO, ENERGÍA Y MINAS, OTRAS INFRAESTRUCTURAS, etc.).",
+  "control_url_localhost": 1,
+  "control_sin_url": 575,
+  "control_filas_vs_servicios": {
+   "filas_anexo02": 3975,
+   "servicios_unicos_numero_informe": 3581,
+   "obras_con_al_menos_un_servicio": 1185
+  },
+  "pim2026": {
+   "informe_tabla12": 3534762642.0,
+   "suma_anexo01": 3196992061.0,
+   "diferencia": -337770581.0,
+   "obras_tiene_pim_SI_con_monto_vacio_o_cero": 15,
+   "infobras_de_esas_obras": [
+    7248,
+    15934,
+    22262,
+    26346,
+    30347,
+    42860,
+    84089,
+    139191,
+    141926,
+    145481,
+    504039,
+    507248,
+    507252,
+    510000,
+    536930
+   ],
+   "cui_repetidos_en_anexo": 23,
+   "explicacion": "No se pudo reproducir el PIM 2026 total de la Tabla 12 (S/ 3,534.76 millones) desde el Anexo 01, que suma S/ 3,196.99 millones (S/ 337.77 millones menos). El número de obras con PIM (763) sí coincide. Hipótesis no verificada: las obras marcadas \"SI\" con monto vacío o 0 y los CUI repetidos (una inversión con varias obras) cuyo PIM sólo se registró en una fila. Para cifras de PIM se usa la del informe."
+  }
+ }
+}

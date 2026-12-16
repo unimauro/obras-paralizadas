@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Control — ¿Quién vigiló las obras paralizadas? | Obras Paralizadas</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="canonical" href="https://unimauro.github.io/obras-paralizadas/control.html">
+<meta name="description" content="Cruce de las 2,238 obras paralizadas con los 3,581 servicios de control de la Contraloría y los OCI (corte 30-sep-2026): qué obras tuvieron control, de qué tipo, cuándo llegó y qué encontró.">
+<meta property="og:title" content="¿Quién vigiló las obras paralizadas?">
+<meta property="og:description" content="1,052 de las 2,238 obras paralizadas no registran ningún servicio de control. Cruce de los Anexos 01 y 02 de la Contraloría.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://unimauro.github.io/obras-paralizadas/control.html">
+<meta property="og:image" content="https://unimauro.github.io/obras-paralizadas/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var t=localStorage.getItem('op_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/control.css">
+</head>
+<body>
+<div class="tape"></div>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="index.html">Obras <b>Paralizadas</b></a>
+  <nav class="nav">
+    <a href="index.html">Panorama</a><a href="explorador.html">Explorador</a><a href="contratistas.html">Contratistas</a>
+    <a href="costo.html">Costo de oportunidad</a><a href="control.html" aria-current="page">Control</a><a href="informe.html">Lo que dice la Contraloría</a>
+    <a href="propuestas.html">Qué hacer</a><a href="metodologia.html">Metodología</a>
+  </nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">◐</button>
+</div></header>
+
+<main>
+<section class="ct-hero"><div class="wrap">
+  <div class="eyebrow">Control gubernamental</div>
+  <h1>¿Quién vigiló estas obras?</h1>
+  <p class="lead">La Contraloría publicó, junto con su lista de 2,238 obras paralizadas, la relación de servicios de control que ella y los Órganos de Control Institucional (OCI) hicieron sobre esas obras<sup class="fn"><a href="#ref1" id="fn1">1</a></sup>. Cruzamos ambas bases obra por obra. Resultado: el control se concentró, con razón, en las obras grandes; pero casi la mitad de las obras —sobre todo las pequeñas y las hechas por administración directa— no registra ningún servicio.</p>
+  <p class="note" id="ct-status" role="status">Cargando datos…</p>
+</div></section>
+
+<section class="ct-sec" aria-labelledby="h-kpi"><div class="wrap">
+  <h2 id="h-kpi" class="sr">Cifras clave</h2>
+  <div class="grid g4" id="kpis"></div>
+  <p class="src">Fuente: Contraloría, Anexo 01 (obras) y Anexo 02 (servicios de control), corte 30/09/2026<sup class="fn"><a href="#ref1">1</a></sup>. Cruce por código Infobras. "Con control" = al menos un servicio concluido vinculado a la obra, de cualquier tipo y año. Montos en soles corrientes (costo actualizado de la inversión). Obras contadas por fila del Anexo 01: los códigos Infobras 26346 y 539557 aparecen dos veces, por eso 1,185 códigos con control equivalen a 1,186 filas.</p>
+</div></section>
+
+<section class="ct-sec" aria-labelledby="h-cob"><div class="wrap">
+  <div class="eyebrow">1 · Cobertura</div>
+  <h2 id="h-cob">Cuanto más grande la obra, más probable que alguien la haya revisado</h2>
+  <p class="lead" id="cob-lead"></p>
+  <div class="callout" id="l2-note"></div>
+  <fieldset class="ct-tog" aria-label="Medir el tamaño de la obra por"><legend>Medir el tamaño por:</legend>
+    <label><input type="radio" name="medida1" value="act" checked> Costo actualizado de la inversión (oficial)</label>
+    <label><input type="radio" name="medida1" value="et"> Costo de la obra según expediente técnico</label></fieldset>
+  <div class="grid g2">
+    <div class="card"><h3>Obras con al menos un servicio de control, por tamaño</h3><div class="chart" id="ch-rango" role="img" aria-label="Porcentaje de obras con control por rango de inversión"></div>
+      <p class="note" id="rango-note">Rangos de inversión del Anexo 01. Pasa el cursor (o toca) para ver obras con y sin control.</p></div>
+    <div class="card"><h3>Por nivel de gobierno</h3><div class="chart" id="ch-nivel" role="img" aria-label="Porcentaje de obras con control por nivel de gobierno"></div>
+      <p class="note">Gobierno Nacional, Regional y Local según el Anexo 01.</p></div>
+  </div>
+  <div class="callout ct-mt" id="ley31358"></div>
+</div></section>
+
+<section class="ct-sec" aria-labelledby="h-sin"><div class="wrap">
+  <div class="eyebrow">2 · Sin control registrado</div>
+  <h2 id="h-sin">Las obras más caras que no registran ningún servicio de control</h2>
+  <fieldset class="ct-tog" aria-label="Medir el tamaño de la obra por"><legend>Medir el tamaño por:</legend>
+    <label><input type="radio" name="medida2" value="act" checked> Costo actualizado de la inversión (oficial)</label>
+    <label><input type="radio" name="medida2" value="et"> Costo de la obra según expediente técnico</label></fieldset>
+  <p class="lead">Estas 25 obras paralizadas no aparecen en el Anexo 02. Eso <b>no</b> significa que tengan irregularidades: significa que, según la Contraloría, no tienen un servicio de control concluido vinculado a su código Infobras. Puede haber servicios en curso o vinculados a otro código.</p>
+  <div class="card table-scroll">
+    <table class="data ct-table" id="tb-sin">
+      <thead><tr><th>Obra</th><th>Entidad</th><th class="num">Costo actualizado de la inversión (S/ M)</th><th class="num">Costo de obra, exp. técnico (S/ M)</th><th class="num">Saldo por ejecutar (S/ M)</th><th class="num">Avance</th><th>Inicio</th><th>Causal declarada</th><th>Ficha</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <p class="src"><span class="pill">inversión ≫ obra</span> marca las filas donde el costo actualizado de la inversión (CUI) es más de 10 veces el costo de la obra según su expediente técnico: la obra paralizada puede ser solo un componente de un proyecto mayor, o hay un error de registro. Verifícalo en Infobras<sup class="fn"><a href="#ref2">2</a></sup> y en el Banco de Inversiones del MEF antes de citar el monto. "Compartido" = la inversión (CUI) tiene varias obras y el Anexo 01 registra su costo en otra fila. Ver <a href="metodologia.html">Metodología</a>.</p>
+</div></section>
+
+<section class="ct-sec" aria-labelledby="h-tipos"><div class="wrap">
+  <div class="eyebrow">3 · Tipos de control</div>
+  <h2 id="h-tipos">Casi todo fue control "en el camino", no auditoría</h2>
+  <p class="lead" id="tipos-lead"></p>
+  <div class="grid g3 ct-glos">
+    <div class="card"><span class="pill">Control previo</span><h3>Antes de decidir</h3><p>La Contraloría revisa algo <b>antes</b> de que la entidad lo ejecute. En esta base: evaluar presupuestos adicionales de obra (y de supervisión) que necesitan su autorización, y opinar sobre operaciones de endeudamiento.</p></div>
+    <div class="card"><span class="pill">Control simultáneo</span><h3>Mientras la obra avanza</h3><p>Revisa la obra <b>en curso</b> y comunica a la entidad "situaciones adversas" (riesgos) para que las corrija a tiempo. Es preventivo: <b>no está diseñado para determinar responsabilidades</b> de funcionarios<sup class="fn"><a href="#ref3">3</a></sup>.</p></div>
+    <div class="card"><span class="pill alert">Control posterior</span><h3>Después de los hechos</h3><p>Examina decisiones ya tomadas. Es el que puede <b>identificar presuntas responsabilidades</b> administrativas, civiles o penales, que luego deben ser procesadas por otras instancias (órgano sancionador, Procuraduría, Ministerio Público, Poder Judicial)<sup class="fn"><a href="#ref3">3</a></sup>.</p></div>
+  </div>
+  <div class="card ct-mt"><h3>Informes por modalidad</h3><div class="chart tall" id="ch-accion" role="img" aria-label="Número de informes por modalidad de servicio de control"></div>
+    <p class="note">Informes únicos (3,581). Color = tipo de control. La explicación de cada modalidad está debajo.</p></div>
+  <details class="card ct-mt ct-det"><summary>Qué significa cada modalidad (en simple)</summary>
+    <dl class="ct-dl">
+      <dt>Control concurrente <span class="pill">simultáneo</span></dt><dd>Acompañamiento por "hitos" durante la ejecución (p. ej., expediente, avance, valorizaciones). Cada hito produce un informe. La Ley 31358 lo extendió a inversiones de más de S/ 10 millones<sup class="fn"><a href="#ref4">4</a></sup>.</dd>
+      <dt>Orientación de oficio <span class="pill">simultáneo</span></dt><dd>Alerta puntual a la entidad sobre una situación de riesgo detectada, que puede originarse en una denuncia o en información pública. Es breve y no implica visita prolongada.</dd>
+      <dt>Visita de control / visita preventiva <span class="pill">simultáneo</span></dt><dd>Verificación en campo, en un momento determinado, de lo que ocurre en la obra.</dd>
+      <dt>Acción simultánea <span class="pill">simultáneo</span></dt><dd>Modalidad anterior (aparece hasta 2018) para revisar actividades en curso.</dd>
+      <dt>Control preventivo a obras públicas paralizadas <span class="pill">simultáneo</span></dt><dd>Modalidad creada en 2025 (Directiva N.° 004-2025-CG/VCST) para examinar obras ya paralizadas, su situación y causas<sup class="fn"><a href="#ref1">1</a></sup>.</dd>
+      <dt>Auditoría de cumplimiento <span class="pill alert">posterior</span></dt><dd>Evalúa si la entidad cumplió la normativa y el contrato en una materia (selección, pagos, adicionales, resolución de contrato…). Puede identificar presuntas responsabilidades.</dd>
+      <dt>Servicio de control específico a hechos con presunta irregularidad (SCEHPI) <span class="pill alert">posterior</span></dt><dd>Examen acotado de hechos concretos con indicios de irregularidad. También puede identificar presuntas responsabilidades.</dd>
+      <dt>Acción de oficio posterior <span class="pill alert">posterior</span></dt><dd>Comunica a la entidad hechos ya ocurridos para que adopte acciones; no es una auditoría.</dd>
+      <dt>Evaluación de presupuestos adicionales / opinión de endeudamiento <span class="pill">previo</span></dt><dd>Pronunciamientos que la ley exige antes de que la entidad ejecute ciertos gastos.</dd>
+    </dl>
+    <p class="note">Descripciones simplificadas por el equipo a partir de la Ley 27785 y la normativa de la Contraloría<sup class="fn"><a href="#ref3">3</a></sup><sup class="fn"><a href="#ref4">4</a></sup>; no sustituyen las definiciones oficiales.</p>
+  </details>
+</div></section>
+
+<section class="ct-sec" aria-labelledby="h-crono"><div class="wrap">
+  <div class="eyebrow">4 · Cronología</div>
+  <h2 id="h-crono">¿El control llegó a tiempo?</h2>
+  <p class="lead" id="crono-lead"></p>
+  <div class="grid g2">
+    <div class="card"><h3>Informes emitidos por año</h3><div class="chart" id="ch-anio" role="img" aria-label="Informes de control por año de emisión y tipo"></div>
+      <p class="note">Informes únicos por año de emisión, apilados por tipo de control. 2026 llega hasta el corte (30/09).</p></div>
+    <div class="card"><h3>Años entre el inicio de la obra y cada informe</h3><div class="chart" id="ch-desfase" role="img" aria-label="Distribución de años entre inicio de obra e informe"></div>
+      <p class="note">Cada servicio vinculado a una obra con año de inicio declarado. Negativo = informe antes del inicio (control previo, estudios, selección). Los extremos se agrupan en −3 y 10+.</p></div>
+  </div>
+  <div class="callout ct-mt"><b>Límite del dato:</b> el Anexo 01 no trae la fecha en que cada obra se paralizó, solo el año de inicio. Por eso no podemos afirmar, obra por obra, si el control llegó antes o después de la paralización. Lo que sí podemos decir: <span id="crono-paraliz"></span></div>
+</div></section>
+
+<section class="ct-sec" aria-labelledby="h-org"><div class="wrap">
+  <div class="eyebrow">5 · Quién controla</div>
+  <h2 id="h-org">El OCI de la propia entidad hizo la mayoría</h2>
+  <p class="lead" id="org-lead"></p>
+  <div class="grid g2">
+    <div class="card"><h3>Informes por órgano y tipo de control</h3><div class="chart" id="ch-organo" role="img" aria-label="Informes por tipo de órgano auditor y tipo de control"></div></div>
+    <div class="card table-scroll"><h3>Órganos con más informes</h3>
+      <table class="data" id="tb-org"><thead><tr><th>Órgano auditor</th><th>Tipo</th><th class="num">Informes</th></tr></thead><tbody></tbody></table></div>
+  </div>
+  <p class="src">Estado del servicio: los 3,975 registros figuran como "Concluida" (el Anexo 02 solo lista servicios concluidos). "OCI" = Órgano de Control Institucional, que funciona dentro de cada entidad pero depende funcionalmente de la Contraloría.</p>
+</div></section>
+
+<section class="ct-sec" aria-labelledby="h-resp"><div class="wrap">
+  <div class="eyebrow">6 · Qué encontraron</div>
+  <h2 id="h-resp">Lo que dicen los informes: una muestra de 30 resúmenes</h2>
+  <p class="lead" id="resp-lead"></p>
+  <div class="callout"><b>Cómo leer esto.</b> Un informe de control posterior que señala "presunta responsabilidad" <b>no es una condena ni una sanción firme</b>: es el inicio de procesos que otras instancias deben resolver, con derecho de defensa. No publicamos nombres de funcionarios, aunque las fichas oficiales los incluyen. Que una obra esté paralizada tampoco significa que haya corrupción: la causa más declarada es la falta de recursos.</div>
+  <div class="grid g2 ct-mt">
+    <div class="card"><h3>Problemas recurrentes en la muestra</h3><div class="chart" id="ch-temas" role="img" aria-label="Temas encontrados en la muestra de resúmenes"></div>
+      <p class="note">Un informe puede tener varios temas. Clasificación propia a partir de la ficha resumen; n = 30 (20 posteriores, 10 concurrentes).</p></div>
+    <div class="card"><h3>Cómo se eligió la muestra</h3>
+      <ul class="ct-list" id="muestra-metodo"></ul></div>
+  </div>
+  <div class="card table-scroll ct-mt">
+    <table class="data ct-table" id="tb-muestra">
+      <thead><tr><th>Informe</th><th>Obra (costo de la inversión)</th><th>Qué encontró (resumen propio)</th><th>Monto señalado</th><th>Ficha</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <p class="src">Fichas resumen descargadas del Servicio de Publicidad de Informes de Control (SPIC) de la Contraloría el 16/12/2026<sup class="fn"><a href="#ref5">5</a></sup>. "Monto señalado" reproduce lo que la ficha consigna como perjuicio, pago, riesgo o mayor costo; no lo hemos auditado.</p>
+
+  <h3 class="ct-mt">Todos los informes posteriores que pueden identificar responsabilidades</h3>
+  <p><span id="post-count"></span> Filtra por texto:</p>
+  <input type="search" id="q-post" placeholder="Ej.: hospital, Piura, Provías" aria-label="Filtrar informes posteriores" class="ct-input">
+  <div class="card table-scroll ct-mt">
+    <table class="data ct-table" id="tb-post">
+      <thead><tr><th>Informe</th><th>Año</th><th>Tipo</th><th>Materia</th><th>Entidad auditada</th><th class="num">Inversión (S/ M)</th><th>Enlaces</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <button type="button" class="ct-more" id="more-post">Ver más</button>
+</div></section>
+
+<section class="ct-sec" aria-labelledby="h-mod"><div class="wrap">
+  <div class="eyebrow">7 · Modalidad de ejecución</div>
+  <h2 id="h-mod">Contrata vs. administración directa</h2>
+  <p class="lead" id="mod-lead"></p>
+  <fieldset class="ct-tog" aria-label="Medir el tamaño de la obra por"><legend>Medir el tamaño por:</legend>
+    <label><input type="radio" name="medida3" value="act" checked> Costo actualizado de la inversión (oficial)</label>
+    <label><input type="radio" name="medida3" value="et"> Costo de la obra según expediente técnico</label></fieldset>
+  <div class="grid g2">
+    <div class="card"><h3>% de obras con control, por tamaño y modalidad</h3><div class="chart" id="ch-mod" role="img" aria-label="Porcentaje con control por rango y modalidad"></div>
+      <p class="note">Solo contrata y administración directa (2,193 obras); se omiten los rangos con menos de 9 obras por administración directa (los de más de S/ 100 M). Comparar dentro de cada rango evita confundir "modalidad" con "tamaño".</p></div>
+    <div class="card table-scroll"><h3>Resumen</h3>
+      <table class="data" id="tb-mod"><thead><tr><th>Modalidad</th><th class="num">Obras</th><th class="num">% con control</th><th class="num">Servicios por obra</th><th class="num">Costo mediano (S/ M)</th><th class="num">% del costo con control</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</div></section>
+
+<section class="ct-sec" aria-labelledby="h-esc"><div class="wrap">
+  <div class="eyebrow">8 · Escala</div>
+  <h2 id="h-esc">¿Se puede vigilar todo con personas?</h2>
+  <p class="lead" id="esc-lead"></p>
+  <div class="grid g2">
+    <div class="card"><h3>Servicios de control por obra (obras con control)</h3><div class="chart" id="ch-carga" role="img" aria-label="Distribución de servicios de control por obra"></div>
+      <p class="note" id="carga-note"></p></div>
+    <div class="card"><h3>Una cuenta gruesa (estimación propia)</h3><div id="escala"></div></div>
+  </div>
+  <div class="callout ct-mt" id="auto"></div>
+</div></section>
+
+<section class="ct-sec" aria-labelledby="h-refs"><div class="wrap">
+  <h2 id="h-refs">Notas y referencias</h2>
+  <ol class="refs">
+    <li id="ref1">Contraloría General de la República, Subgerencia de Seguimiento y Evaluación del SNC. <i>Informe de obras paralizadas en el territorio nacional a setiembre de 2026</i>, Anexo 01 (2,238 obras) y Anexo 02 (servicios de control). El informe reporta 3,581 servicios concluidos (Tabla 14); el Anexo 02 tiene 3,975 filas porque un mismo informe puede vincularse a varias obras. La Directiva N.° 004-2025-CG/VCST se cita en su nota 5. <a href="https://www.gob.pe/institucion/contraloria/informes-publicaciones" target="_blank" rel="noopener">gob.pe/institucion/contraloria/informes-publicaciones</a> <a href="#fn1">↩</a></li>
+    <li id="ref2">Infobras — Sistema Nacional de Información de Obras Públicas. <a href="https://infobras.contraloria.gob.pe/InfobrasWeb/" target="_blank" rel="noopener">infobras.contraloria.gob.pe</a></li>
+    <li id="ref3">Ley N.° 27785, Ley Orgánica del Sistema Nacional de Control y de la Contraloría General de la República. <a href="https://www.leyes.congreso.gob.pe/Documentos/Leyes/27785.pdf" target="_blank" rel="noopener">leyes.congreso.gob.pe</a></li>
+    <li id="ref4">Gobierno del Perú. "Expansión del Control Concurrente — Ley N.° 31358" (alcance: inversiones que superen los S/ 10 millones). <a href="https://www.gob.pe/28606-expansion-del-control-concurrente-ley-n-31358" target="_blank" rel="noopener">gob.pe/28606</a></li>
+    <li id="ref5">Contraloría — fichas resumen del SPIC, enlazadas en el Anexo 02 (columna url_spic_resumen). Cada enlace de las tablas apunta a apps8.contraloria.gob.pe.</li>
+    <li id="ref6">El Peruano (21/02/2026). "Plan de control 2026 proyecta la ejecución de 28,579 servicios" (Resolución de Contraloría N.° 104-2026-CG). <a href="https://elperuano.pe/noticia/289660-plan-de-control-2026-proyecta-la-ejecucion-de-28579-servicios" target="_blank" rel="noopener">elperuano.pe</a></li>
+    <li id="ref7">Contraloría, nota de prensa (23/10/2026). "Contraloría ejecutará más de 30 mil servicios de control en 2027 y requiere más recursos…" (presupuesto 2027: S/ 988.7 millones; meta: 30,600 servicios). <a href="https://www.gob.pe/institucion/contraloria/noticias/1462011-contraloria-ejecutara-mas-de-30-mil-servicios-de-control-en-2027-y-requiere-mas-recursos-para-restituir-su-capacidad-operativa" target="_blank" rel="noopener">gob.pe</a>. Ver también Gestión: <a href="https://gestion.pe/peru/contraloria-pide-s-163-millones-adicionales-para-recuperar-capacidad-operativa-en-2027-noticia/" target="_blank" rel="noopener">gestion.pe</a> (600 previos, 21,000 simultáneos, 9,000 posteriores).</li>
+  </ol>
+  <p class="note">Método y código: <code>etl/control_build.py</code> (cruces) y <code>etl/control_spic_muestra.py</code> (muestreo). No encontramos una cifra oficial reciente del número de auditores de la Contraloría y los OCI; por eso no estimamos "auditores necesarios", sino costo por servicio.</p>
+</div></section>
+</main>
+
+<footer class="site-foot"><div class="wrap">Fuente: Contraloría General de la República — Informe de obras paralizadas a setiembre 2026 (corte 30/09/2026), Infobras. Elaboración propia. Datos y código abiertos.</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<script src="assets/control.js"></script>
+<script>(function(){var b=document.getElementById('themeBtn');if(!b)return;b.addEventListener('click',function(){var h=document.documentElement,d=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',d);try{localStorage.setItem('op_theme',d);}catch(e){}document.dispatchEvent(new CustomEvent('op:theme',{detail:d}));});})();</script>
+</body>
+</html>

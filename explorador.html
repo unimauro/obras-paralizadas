@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorador — Obras paralizadas en tu distrito | Obras Paralizadas</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="canonical" href="https://unimauro.github.io/obras-paralizadas/explorador.html">
+<meta name="description" content="Busca las 2,238 obras públicas paralizadas del Perú (Contraloría, corte 30-sep-2026) por distrito, entidad, CUI o código Infobras. Filtra, comparte el enlace y descarga CSV.">
+<meta property="og:title" content="Explorador: las obras paralizadas de tu distrito">
+<meta property="og:description" content="2,238 obras públicas paralizadas en el Perú según la Contraloría (corte 30/09/2026). Busca la tuya.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://unimauro.github.io/obras-paralizadas/explorador.html">
+<meta property="og:image" content="https://unimauro.github.io/obras-paralizadas/assets/og.png">
+<meta property="og:locale" content="es_PE">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){try{var t=localStorage.getItem('op_theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/explorador.css">
+</head>
+<body>
+<a class="sr-only skip" href="#resultados">Saltar a los resultados</a>
+<div class="tape"></div>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="index.html">Obras <b>Paralizadas</b></a>
+  <nav class="nav">
+    <a href="index.html">Panorama</a><a href="explorador.html" aria-current="page">Explorador</a><a href="contratistas.html">Contratistas</a>
+    <a href="costo.html">Costo de oportunidad</a><a href="control.html">Control</a><a href="informe.html">Lo que dice la Contraloría</a>
+    <a href="propuestas.html">Qué hacer</a><a href="metodologia.html">Metodología</a>
+  </nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Cambiar tema">◐</button>
+</div></header>
+
+<main class="wrap">
+  <div class="xp-hero">
+    <div class="eyebrow">Explorador</div>
+    <h1>Las obras paralizadas de tu distrito</h1>
+    <p class="lead">Las 2,238 obras públicas que la Contraloría reportó paralizadas al 30 de setiembre de 2026<sup class="fn"><a href="#ref1" id="fn1">1</a></sup>. Elige tu departamento, provincia y distrito, o busca por nombre de obra, entidad, CUI o código Infobras. El enlace de esta página guarda tus filtros: compártelo.</p>
+  </div>
+
+  <form class="card xp-filters" id="filtros" role="search" aria-label="Filtrar obras paralizadas" onsubmit="return false">
+    <div class="xp-field xp-search">
+      <label for="f-q">Buscar obra, entidad, CUI o código Infobras</label>
+      <input id="f-q" name="q" type="search" autocomplete="off" placeholder="Ej.: hospital, Municipalidad de Juliaca, 2031099" enterkeyhint="search">
+    </div>
+    <div class="xp-row xp-geo">
+      <div class="xp-field"><label for="f-dep">Departamento</label><select id="f-dep" name="dep"></select></div>
+      <div class="xp-field"><label for="f-prov">Provincia</label><select id="f-prov" name="prov"></select></div>
+      <div class="xp-field"><label for="f-dist">Distrito</label><select id="f-dist" name="dist"></select></div>
+    </div>
+    <div class="xp-quick" role="group" aria-label="Filtros rápidos">
+      <button type="button" class="chip contrata" id="q-contrata" aria-pressed="false">Solo por Contrata</button>
+      <button type="button" class="chip" id="q-ctl" aria-pressed="false">Con servicio de control</button>
+      <button type="button" class="chip" id="q-pim" aria-pressed="false">Con presupuesto (PIM) 2026</button>
+    </div>
+    <details class="xp-more" id="masFiltros">
+      <summary>Más filtros <span class="pill" id="advCount" hidden></span></summary>
+      <div class="xp-row xp-adv">
+        <div class="xp-field"><label for="f-niv">Nivel de gobierno</label><select id="f-niv" name="niv"></select></div>
+        <div class="xp-field"><label for="f-mod">Modalidad de ejecución</label><select id="f-mod" name="mod"></select></div>
+        <div class="xp-field wide"><label for="f-cau">Causal de paralización</label><select id="f-cau" name="cau"></select></div>
+        <div class="xp-field wide"><label for="f-tipo">Tipo de obra</label><select id="f-tipo" name="tipo"></select></div>
+        <div class="xp-field wide"><label for="f-rg">Monto (rango de inversión)</label><select id="f-rg" name="rg"></select></div>
+        <div class="xp-field wide">
+          <span class="lbl" id="lbl-av">Avance físico (%)</span>
+          <div class="xp-range" role="group" aria-labelledby="lbl-av">
+            <label class="sr-only" for="f-avmin">Avance mínimo</label>
+            <input id="f-avmin" name="avmin" type="number" inputmode="decimal" min="0" max="100" step="1" placeholder="desde 0">
+            <span aria-hidden="true">–</span>
+            <label class="sr-only" for="f-avmax">Avance máximo</label>
+            <input id="f-avmax" name="avmax" type="number" inputmode="decimal" min="0" max="100" step="1" placeholder="hasta 100">
+          </div>
+        </div>
+        <div class="xp-field"><label for="f-pim">¿Tiene PIM 2026?</label><select id="f-pim" name="pim"><option value="">Todas</option><option value="si">Sí</option><option value="no">No</option></select></div>
+        <div class="xp-field"><label for="f-prio">¿Priorizada (MEF)?</label><select id="f-prio" name="prio"><option value="">Todas</option><option value="si">Sí</option><option value="no">No</option></select></div>
+        <div class="xp-field"><label for="f-ctl">Servicio de control</label><select id="f-ctl" name="ctl"><option value="">Todas</option><option value="con">Con al menos uno</option><option value="sin">Sin servicio de control</option></select></div>
+        <div class="xp-field"><label for="f-inv">¿En inventario MEF?</label><select id="f-inv" name="inv"><option value="">Todas</option><option value="si">Sí</option><option value="no">No</option></select></div>
+      </div>
+    </details>
+    <div class="xp-actions">
+      <button type="button" class="btn" id="btnCopy">Copiar enlace</button>
+      <button type="button" class="btn" id="btnCsv">Descargar CSV</button>
+      <button type="button" class="btn" id="btnReset">Limpiar filtros</button>
+    </div>
+    <p class="xp-status" id="status" role="status" aria-live="polite"></p>
+  </form>
+
+  <div class="xp-kpis" id="kpis" aria-live="polite" aria-atomic="true">
+    <div class="card kpi alert"><div class="v" id="k-n">…</div><div class="l">obras paralizadas</div></div>
+    <div class="card kpi"><div class="v" id="k-cet">…</div><div class="l">costo de las obras según expediente</div></div>
+    <div class="card kpi"><div class="v" id="k-ca">…</div><div class="l">costo de la inversión (CUI)<sup class="fn"><a href="#ref2">2</a></sup></div></div>
+    <div class="card kpi"><div class="v" id="k-si">…</div><div class="l">saldo de la inversión por ejecutar</div></div>
+  </div>
+  <p class="xp-sub" id="k-sub"></p>
+
+  <section id="resultados" style="padding:0" aria-labelledby="resTitle">
+    <div class="xp-bar">
+      <h2 id="resTitle" tabindex="-1">Resultados</h2>
+      <div class="xp-field">
+        <label for="f-ord">Ordenar por</label>
+        <select id="f-ord">
+          <option value="ca:desc">Mayor costo de la inversión (CUI)</option>
+          <option value="cet:desc">Mayor costo de la obra (expediente)</option>
+          <option value="si:desc">Mayor saldo de la inversión</option>
+          <option value="av:desc">Mayor avance físico</option>
+          <option value="av:asc">Menor avance físico</option>
+          <option value="ai:asc">Más antiguas (año de inicio)</option>
+          <option value="nc:desc">Más servicios de control</option>
+          <option value="o:asc">Nombre (A–Z)</option>
+          <option value="lug:asc">Ubicación (A–Z)</option>
+        </select>
+      </div>
+    </div>
+    <div id="loading" class="xp-loading">Cargando 2,238 obras…</div>
+    <ul class="xp-cards" id="cards" aria-label="Obras (vista de tarjetas)"></ul>
+    <div class="xp-table table-scroll" id="tableWrap">
+      <table class="data xp" aria-describedby="resTitle">
+        <caption class="sr-only">Obras paralizadas filtradas. Los encabezados con flecha permiten ordenar.</caption>
+        <thead><tr>
+          <th scope="col" data-k="o" aria-sort="none"><button type="button">Obra / entidad</button></th>
+          <th scope="col" data-k="lug" aria-sort="none"><button type="button">Ubicación</button></th>
+          <th scope="col">Modalidad</th>
+          <th scope="col">Causal</th>
+          <th scope="col" data-k="av" aria-sort="none"><button type="button">Avance</button></th>
+          <th scope="col" class="num" data-k="cet" aria-sort="none"><button type="button">Costo obra (expediente)</button></th>
+          <th scope="col" class="num" data-k="ca" aria-sort="none"><button type="button">Costo inversión (CUI)</button></th>
+          <th scope="col" class="num" data-k="si" aria-sort="none"><button type="button">Saldo</button></th>
+          <th scope="col" class="num" data-k="ai" aria-sort="none"><button type="button">Inicio</button></th>
+          <th scope="col" class="num" data-k="nc" aria-sort="none"><button type="button">Control</button></th>
+        </tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <nav class="xp-pager" id="pager" aria-label="Paginación de resultados"></nav>
+  </section>
+
+  <section aria-labelledby="notasT" style="padding-top:24px">
+    <h2 id="notasT" style="font-size:1.3rem">Cómo leer estos datos</h2>
+    <ul class="note" style="font-size:.88rem;color:var(--ink-2);max-width:75ch">
+      <li><b>Paralizada no es lo mismo que corrupta.</b> La Contraloría clasifica cada obra por una causal (falta de recursos, incumplimiento de contrato, arbitraje, deficiencias del expediente, etc.). Esa causal no atribuye responsabilidad a nadie.</li>
+      <li><b>Dos costos distintos.</b> El <b>costo de la obra según expediente</b> es el de la obra paralizada. El <b>costo de la inversión (CUI)</b> y su saldo son los de toda la inversión en Invierte.pe, que puede incluir varias obras o componentes<sup class="fn"><a href="#ref2">2</a></sup>. Cuando varias obras comparten CUI, el Anexo 01 registra el monto de la inversión en una sola fila; en total 26 filas aparecen vacías («monto registrado en otra obra del mismo CUI»), así que sumar no lo duplica.</li>
+      <li><b>Caso Línea 2.</b> La obra con código Infobras 514406 (CUI 2233850, ATU) concentra S/ 17,105 M de costo de inversión, la cuarta parte del total nacional, aunque lo paralizado es la reubicación de instalaciones de la DIRANDRO, con un costo según expediente de S/ 19.1 M. Las cifras oficiales la incluyen; cuando tus filtros la abarcan, el contador lo advierte y muestra el total sin ella.</li>
+      <li><b>Años desde el inicio</b> se calcula como 2026 menos el año de inicio de obra. El Anexo 01 no registra la fecha en que cada obra se paralizó, así que no es «años paralizada». 38 obras tienen el año «No declarado».</li>
+      <li><b>Servicio de control</b> significa que la obra figura en el Anexo 02 (3,581 servicios de control, que generan 3,975 vínculos obra-servicio, sobre 1,185 códigos Infobras). Un servicio de control —incluido el control concurrente u orientación de oficio— no implica por sí mismo que haya responsables ni delito<sup class="fn"><a href="#ref3">3</a></sup>.</li>
+      <li><b>Inventario MEF:</b> en el Excel original la columna «está en el inventario» viene vacía y el SÍ/NO aparece en la columna contigua («fecha de registro»). Lo leemos como el indicador de inventario; no hay fecha de registro disponible.</li>
+      <li>Los enlaces a informes situacionales y resoluciones de priorización son los publicados por el MEF en el Anexo 01; algunos pueden no abrir fuera del navegador.</li>
+      <li>Dos códigos Infobras (26346 y 539557) aparecen dos veces en el Anexo 01 como filas distintas; se muestran tal cual.</li>
+    </ul>
+    <h3 style="font-size:1rem;margin-top:24px">Referencias</h3>
+    <ol class="refs">
+      <li id="ref1">Contraloría General de la República, «Informe de obras paralizadas en el territorio nacional a setiembre de 2026», Anexo 01 (obras) y Anexo 02 (servicios de control). Publicaciones: <a href="https://www.gob.pe/institucion/contraloria/informes-publicaciones" rel="noopener" target="_blank">gob.pe/institucion/contraloria/informes-publicaciones</a>. <a href="#fn1" aria-label="Volver al texto">↩</a></li>
+      <li id="ref2">Ministerio de Economía y Finanzas, Invierte.pe — consulta pública de inversiones por CUI: <a href="https://ofi5.mef.gob.pe/invierte/consultapublica/consultainversiones" rel="noopener" target="_blank">ofi5.mef.gob.pe/invierte/consultapublica/consultainversiones</a>. Cada ficha enlaza al formato de ejecución público de su CUI.</li>
+      <li id="ref3">Contraloría, Infobras — sistema de información de obras públicas: <a href="https://infobras.contraloria.gob.pe/InfobrasWeb/" rel="noopener" target="_blank">infobras.contraloria.gob.pe/InfobrasWeb</a>. Los informes de control se enlazan al Sistema de Publicación de Informes de Control (SPIC) según las URL del Anexo 02.</li>
+    </ol>
+    <p class="note">Datos procesados: <a href="data/obras_lite.json">data/obras_lite.json</a> (generado por etl/build_obras_lite.py a partir de los anexos oficiales).</p>
+  </section>
+</main>
+
+<footer class="site-foot"><div class="wrap">Fuente: Contraloría General de la República — Informe de obras paralizadas a setiembre 2026 (corte 30/09/2026), Infobras. Elaboración propia. Datos y código abiertos.</div></footer>
+
+<script>
+(function(){var b=document.getElementById('themeBtn');if(!b)return;b.addEventListener('click',function(){var h=document.documentElement,d=h.getAttribute('data-theme')==='dark'?'light':'dark';h.setAttribute('data-theme',d);try{localStorage.setItem('op_theme',d);}catch(e){}});})();
+</script>
+<script src="assets/explorador.js" defer></script>
+</body>
+</html>
