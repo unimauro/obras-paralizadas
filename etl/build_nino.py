@@ -9,12 +9,15 @@ import json, re, pathlib, unicodedata, collections as C
 R = pathlib.Path(__file__).resolve().parent.parent
 O = json.loads((R/'data/obras.json').read_text())
 n = lambda s: unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().upper()
-KW = r'FENOMENO DEL? NINO|NINO COSTERO|DEFENSAS? RIBERE|ENCAUZAMIENTO|ENCAUSAMIENTO|DRENAJE PLUVIAL|EVACUACION PLUVIAL|HUAICO|INUNDACI|DESCOLMATACI|CONTROL DE AVENIDAS|PROTECCION (CONTRA|ANTE|FRENTE)|AGUAS PLUVIALES|ALCANTARILLADO PLUVIAL'
-EXCL = r'COSECHA|DESCARGAS ATMOSF|PENITENC'
+# Protección: solo obras cuyo objeto ES proteger frente a lluvias, ríos o huaicos. "Afectada por el Fenómeno del Niño"
+# no se usa aquí: esas obras ya están marcadas como Reconstrucción con Cambios (evento oficial del anexo).
+KW = r'DEFENSAS? RIBERE|ENCAUZAMIENTO|ENCAUSAMIENTO|DRENAJE PLUVIAL|EVACUACION PLUVIAL|HUAICO|INUNDACI|DESCOLMATACI|CONTROL DE AVENIDAS|PROTECCION (CONTRA|ANTE|FRENTE)|PROTECCION (EN|DE) (LAS? )?(RIBERAS?|MARGEN)|PROTECCION PARA REDUCIR EL RIESGO|ESPIGON|AGUAS PLUVIALES|ALCANTARILLADO PLUVIAL'
+EXCL = r'COSECHA|DESCARGAS ATMOSF|PENITENC|ACUEDUCTO DEL CANAL'
 COSTA_NORTE = {'TUMBES', 'PIURA', 'LAMBAYEQUE', 'LA LIBERTAD', 'ANCASH'}
 rows = []
 for r in O:
     txt = n((r['obra'] or '') + ' ' + (r['inversion'] or ''))
+    if r['evento'] != 'Reconstrucción con Cambios': txt = re.sub(r'AFECTAD[AO]S? POR EL FENOMENO DEL? NINO( COSTERO)?', '', txt)
     g = []
     if r['evento'] == 'Reconstrucción con Cambios': g.append('rcc')
     if (re.search(KW, txt) or r['tipo3'] in ('Defensa Ribereña', 'Drenaje')) and not re.search(EXCL, txt): g.append('proteccion')
@@ -66,3 +69,15 @@ out['costa_norte'] = {'resumen': agg(cn), 'por_tipo2': cnt(cn, 'tipo2', 12), 'po
 print(json.dumps({k: out[k] for k in ('total', 'grupos')}, ensure_ascii=False))
 print('rcc dep', out['rcc']['por_dep'][:6]); print('rcc causal', out['rcc']['por_causal'][:4]); print('rcc anio', out['rcc']['por_anio_inicio'])
 print('rcc nivel', out['rcc']['por_nivel']); print('costa norte', out['costa_norte']['resumen'], out['costa_norte']['por_tipo2'][:6])
+
+# Etiqueta por obra en data/obras_lite.json (Explorador): campo "nino" = suma de 1 Reconstrucción, 2 Protección, 4 Clima
+import json as _j
+LP = R/'data/obras_lite.json'; L = _j.loads(LP.read_text())
+bit = {'rcc': 1, 'proteccion': 2, 'climaticos': 4}
+tag = {x['n']: sum(bit[g] for g in x['grupos']) for x in rows}
+if 'nino' not in L['f']: L['f'].append('nino'); [a.append(0) for a in L['r']]
+i_n, i_k = L['f'].index('n'), L['f'].index('nino')
+for a in L['r']: a[i_k] = tag.get(a[i_n], 0)
+L['meta']['nino'] = 'Etiqueta El Niño (etl/build_nino.py): 1 Reconstrucción con Cambios (El Niño Costero 2017), 2 protección contra inundaciones/lluvias, 4 paralizada por eventos climáticos; se suman.'
+LP.write_text(_j.dumps(L, ensure_ascii=False, separators=(',', ':')))
+print('obras_lite etiquetadas:', sum(1 for a in L['r'] if a[i_k]))

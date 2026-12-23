@@ -43,12 +43,13 @@
   // ---------- estado ----------
   var D, O = [], CTL = {}, filtered = [];
   var S = defaults();
-  function defaults() { return { q: '', dep: '', prov: '', dist: '', niv: '', mod: '', cau: '', tipo: '', rg: '', avmin: '', avmax: '', pim: '', prio: '', ctl: '', inv: '', ord: 'ca', dir: 'desc', p: 1, ficha: '' }; }
+  function defaults() { return { q: '', dep: '', prov: '', dist: '', niv: '', mod: '', cau: '', tipo: '', rg: '', avmin: '', avmax: '', pim: '', prio: '', ctl: '', inv: '', nino: '', ord: 'ca', dir: 'desc', p: 1, ficha: '' }; }
   var KEYS = Object.keys(defaults());
+  var NINO_BIT = { todas: 7, rcc: 1, proteccion: 2, clima: 4 };
   var open = {}; // índices k abiertos
 
   var els = {};
-  ['f-q', 'f-dep', 'f-prov', 'f-dist', 'f-niv', 'f-mod', 'f-cau', 'f-tipo', 'f-rg', 'f-avmin', 'f-avmax', 'f-pim', 'f-prio', 'f-ctl', 'f-inv', 'f-ord']
+  ['f-q', 'f-dep', 'f-prov', 'f-dist', 'f-niv', 'f-mod', 'f-cau', 'f-tipo', 'f-rg', 'f-avmin', 'f-avmax', 'f-pim', 'f-prio', 'f-ctl', 'f-inv', 'f-nino', 'f-ord']
     .forEach(function (id) { els[id.slice(2)] = $(id); });
 
   // ---------- carga ----------
@@ -96,6 +97,7 @@
     if (S.prio && skip !== 'prio' && (S.prio === 'si') !== !!o.pr) return false;
     if (S.ctl && skip !== 'ctl' && (S.ctl === 'con') !== (o.nc > 0)) return false;
     if (S.inv && skip !== 'inv' && (S.inv === 'si') !== !!o.einv) return false;
+    if (S.nino && skip !== 'nino' && !(o.nino & NINO_BIT[S.nino])) return false;
     return true;
   }
   function counts(key, field, extra) {
@@ -152,9 +154,10 @@
       .forEach(function (a) { if (S[a[0]] && D[a[1]].indexOf(S[a[0]]) < 0) S[a[0]] = ''; });
     ['pim', 'prio', 'inv'].forEach(function (k) { if (S[k] !== 'si' && S[k] !== 'no') S[k] = ''; });
     if (S.ctl !== 'con' && S.ctl !== 'sin') S.ctl = '';
+    if (!NINO_BIT[S.nino]) S.nino = '';
     ['avmin', 'avmax'].forEach(function (k) { if (S[k] !== '' && !isFinite(+S[k])) S[k] = ''; });
     if (!S.dep) { S.prov = ''; S.dist = ''; } if (!S.prov) S.dist = '';
-    var hasAdv = S.niv || S.mod || S.cau || S.tipo || S.rg || S.avmin || S.avmax || S.prio || S.inv;
+    var hasAdv = S.niv || S.mod || S.cau || S.tipo || S.rg || S.avmin || S.avmax || S.prio || S.inv || (S.nino && S.nino !== 'todas');
     if (hasAdv || window.matchMedia('(min-width: 900px)').matches) $('masFiltros').open = true;
   }
   function writeUrl() {
@@ -167,7 +170,7 @@
   // ---------- aplicar ----------
   function syncInputs() {
     els.q.value = S.q; els.avmin.value = S.avmin; els.avmax.value = S.avmax;
-    els.pim.value = S.pim; els.prio.value = S.prio; els.ctl.value = S.ctl; els.inv.value = S.inv;
+    els.pim.value = S.pim; els.prio.value = S.prio; els.ctl.value = S.ctl; els.inv.value = S.inv; els.nino.value = S.nino;
     var ov = S.ord + ':' + S.dir; els.ord.value = ov;
     if (els.ord.value !== ov) {
       var lab = { ca: 'Costo de la inversión (CUI)', cet: 'Costo de la obra (expediente)', si: 'Saldo por ejecutar', av: 'Avance físico', ai: 'Año de inicio', nc: 'Servicios de control', o: 'Nombre', lug: 'Ubicación' };
@@ -177,7 +180,8 @@
     $('q-contrata').setAttribute('aria-pressed', S.mod === 'Contrata');
     $('q-ctl').setAttribute('aria-pressed', S.ctl === 'con');
     $('q-pim').setAttribute('aria-pressed', S.pim === 'si');
-    var nAdv = ['niv', 'mod', 'cau', 'tipo', 'rg', 'pim', 'prio', 'ctl', 'inv'].filter(function (k) { return S[k]; }).length + ((S.avmin || S.avmax) ? 1 : 0);
+    $('q-nino').setAttribute('aria-pressed', S.nino === 'todas');
+    var nAdv = ['niv', 'mod', 'cau', 'tipo', 'rg', 'pim', 'prio', 'ctl', 'inv', 'nino'].filter(function (k) { return S[k]; }).length + ((S.avmin || S.avmax) ? 1 : 0);
     var b = $('advCount'); b.hidden = !nAdv; b.textContent = nAdv + ' activo' + (nAdv === 1 ? '' : 's');
   }
   function apply(keepPage) {
@@ -235,6 +239,9 @@
     if (o.nc) h += '<span class="pill steel">' + o.nc + ' servicio' + (o.nc > 1 ? 's' : '') + ' de control</span>';
     if (o.tp) h += '<span class="pill ok">PIM 2026</span>';
     if (o.pr) h += '<span class="pill ok">Priorizada</span>';
+    if (o.nino & 1) h += '<span class="pill nino" title="Marcada en el anexo de la Contraloría como Reconstrucción con Cambios (El Niño Costero 2017)">El Niño 2017 · Reconstrucción</span>';
+    if (o.nino & 2) h += '<span class="pill nino" title="Obra de defensa ribereña, encauzamiento, drenaje pluvial o protección contra inundaciones (clasificación por nombre)">Protección contra inundaciones</span>';
+    if (o.nino & 4) h += '<span class="pill nino" title="La Contraloría registra «eventos climáticos» como causal de paralización">Parada por clima</span>';
     return '<div class="pills">' + h + '</div>';
   }
   function causal(o) { return o.cau ? o.cau.charAt(0) + o.cau.slice(1).toLowerCase() : ''; }
@@ -372,7 +379,7 @@
     els.dep.addEventListener('change', function () { S.dep = els.dep.value; S.prov = ''; S.dist = ''; apply(); });
     els.prov.addEventListener('change', function () { S.prov = els.prov.value; S.dist = ''; apply(); });
     els.dist.addEventListener('change', function () { S.dist = els.dist.value; apply(); });
-    [['niv', 'niv'], ['mod', 'mod'], ['cau', 'cau'], ['tipo', 'tipo'], ['rg', 'rg'], ['pim', 'pim'], ['prio', 'prio'], ['ctl', 'ctl'], ['inv', 'inv']]
+    [['niv', 'niv'], ['mod', 'mod'], ['cau', 'cau'], ['tipo', 'tipo'], ['rg', 'rg'], ['pim', 'pim'], ['prio', 'prio'], ['ctl', 'ctl'], ['inv', 'inv'], ['nino', 'nino']]
       .forEach(function (a) { els[a[0]].addEventListener('change', function () { S[a[1]] = els[a[0]].value; apply(); }); });
     ['avmin', 'avmax'].forEach(function (k) {
       els[k].addEventListener('change', function () {
@@ -384,6 +391,7 @@
     $('q-contrata').addEventListener('click', function () { S.mod = S.mod === 'Contrata' ? '' : 'Contrata'; apply(); });
     $('q-ctl').addEventListener('click', function () { S.ctl = S.ctl === 'con' ? '' : 'con'; apply(); });
     $('q-pim').addEventListener('click', function () { S.pim = S.pim === 'si' ? '' : 'si'; apply(); });
+    $('q-nino').addEventListener('click', function () { S.nino = S.nino === 'todas' ? '' : 'todas'; apply(); });
     $('btnReset').addEventListener('click', function () { S = defaults(); open = {}; apply(); els.q.focus(); status('Filtros borrados.'); });
     $('btnCopy').addEventListener('click', function () { writeUrl(); copy(location.href, 'Enlace copiado: pégalo donde quieras compartirlo.'); });
     $('btnCsv').addEventListener('click', downloadCsv);
@@ -435,12 +443,13 @@
       ['costo_obra_segun_expediente', 'cet'], ['saldo_obra', 'sob'], ['costo_inversion_cui_actualizado', 'ca'], ['rango_inversion', 'rg'], ['saldo_inversion_cui', 'si'],
       ['pim_2026', 'pim'], ['tiene_pim_2026', 'tp'], ['en_inventario_mef', 'einv'], ['tiene_informe_situacional', 'tis'], ['fecha_informe_situacional', 'fis'],
       ['url_informe_situacional', 'uis'], ['priorizada', 'pr'], ['fecha_resolucion_priorizacion', 'fpr'], ['url_resolucion', 'upr'],
-      ['n_servicios_control', 'nc'], ['unidad_organica_cgr', 'ucgr']
+      ['n_servicios_control', 'nc'], ['unidad_organica_cgr', 'ucgr'], ['etiqueta_nino', 'nino']
     ];
     var yn = { tp: 1, einv: 1, tis: 1, pr: 1 };
+    var ninoTxt = function (b) { return [b & 1 ? 'Reconstruccion El Nino 2017' : '', b & 2 ? 'Proteccion inundaciones' : '', b & 4 ? 'Parada por clima' : ''].filter(Boolean).join(' + '); };
     var lines = [cols.map(function (c) { return c[0]; }).join(',')];
     filtered.forEach(function (o) {
-      lines.push(cols.map(function (c) { var v = o[c[1]]; if (yn[c[1]]) v = v ? 'SI' : 'NO'; return csvCell(v); }).join(','));
+      lines.push(cols.map(function (c) { var v = o[c[1]]; if (yn[c[1]]) v = v ? 'SI' : 'NO'; if (c[1] === 'nino') v = ninoTxt(v || 0); return csvCell(v); }).join(','));
     });
     var blob = new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
     var slug = [S.dep, S.prov, S.dist].filter(Boolean).map(function (s) { return norm(s).replace(/[^a-z0-9]+/g, '-'); }).join('_') || 'peru';

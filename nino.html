@@ -108,6 +108,7 @@
 <section id="lista"><div class="wrap">
   <div class="eyebrow">7 · Lista completa</div>
   <h2>Busca las obras de tu zona</h2>
+  <p class="note">También puedes verlas en el <b>Explorador</b>, con todos sus filtros y la descarga en CSV: <a href="explorador.html?nino=todas">todas las vinculadas</a> · <a href="explorador.html?nino=rcc">Reconstrucción</a> · <a href="explorador.html?nino=proteccion">protección contra inundaciones</a> · <a href="explorador.html?nino=clima">paradas por clima</a>.</p>
   <div class="filtros">
     <label>Buscar <input id="q" type="search" placeholder="Obra, entidad, distrito…"></label>
     <label>Grupo <select id="fGrupo"><option value="">Todos</option><option value="rcc">Reconstrucción con Cambios</option><option value="proteccion">Protección contra inundaciones</option><option value="climaticos">Paradas por eventos climáticos</option></select></label>
@@ -122,8 +123,10 @@
   <h2>Cómo se hizo</h2>
   <ul class="metodo">
     <li><b>Reconstrucción con Cambios:</b> obras cuyo campo «evento» del Anexo 01 de la Contraloría dice «Reconstrucción con Cambios», el programa creado tras El Niño Costero de 2017. Es el marcador oficial.<sup class="fn"><a href="#r1">1</a></sup></li>
-    <li><b>Protección contra inundaciones:</b> clasificación propia por palabras del nombre de la obra (defensa ribereña, encauzamiento, drenaje pluvial, protección contra inundaciones, huaicos) o tipo de obra «Defensa Ribereña»/«Drenaje»; se revisó la lista y se excluyeron falsos positivos (cosecha de agua de lluvia, pararrayos). Incluye obras de la sierra y la selva: no todas responden a El Niño.</li>
-    <li><b>Paradas por el clima:</b> causal de paralización «Eventos climáticos» reportada por las entidades.</li>
+    <li><b>Protección contra inundaciones:</b> clasificación propia. Entran las obras cuyo <em>objetivo</em> es proteger frente a ríos, lluvias o huaicos: defensa ribereña, encauzamiento, espigones, drenaje pluvial, protección contra inundaciones o en riberas. También entran por el tipo de obra «Defensa Ribereña» o «Drenaje». Incluye obras de la sierra y la selva: no todas responden a El Niño.</li>
+    <li><b>Cómo se validó (22/12/2026):</b> se leyó a mano la lista de protección y se buscaron obras que se hubieran escapado (ríos, márgenes, quebradas, muros, emergencias). Se <b>agregaron 5</b> defensas ribereñas que la primera versión no captaba: ríos Ilave (2), Vilcanota, Mantaro y Azul Mayo. Se <b>quitó 1</b> canal de riego. Además, 3 obras de saneamiento «afectadas por el Fenómeno del Niño Costero» salieron de protección, porque no son defensas; siguen contadas en Reconstrucción. Quedaron fuera, por dudosas, obras de estabilización de taludes y de maquinaria para emergencias. Si conoces una obra mal clasificada, <a href="https://wa.me/51940584307" target="_blank" rel="noopener">avísanos</a>.</li>
+    <li><b>Paradas por el clima:</b> obras en las que la entidad registró «Eventos climáticos» como causal de paralización. <b>Ojo:</b> el anexo no dice qué evento fue. La mayoría está en la sierra (Áncash, Junín, Huánuco, Cusco, Puno), donde suele tratarse de la temporada de lluvias andina, no necesariamente de El Niño.</li>
+    <li><b>Etiqueta en el Explorador:</b> cada obra lleva las marcas «El Niño 2017 · Reconstrucción», «Protección contra inundaciones» o «Parada por clima», y se pueden filtrar. Solo la primera es un dato oficial de la Contraloría.</li>
     <li>Los grupos se superponen; el total cuenta cada obra una vez. Los montos son el <b>costo de la obra según expediente técnico</b>; cuando varias filas comparten código de inversión y el mismo costo, se cuenta una vez. El «costo actualizado» del anexo es el de la inversión completa y aquí se informa solo como referencia (ver <a href="metodologia.html">Metodología</a>).</li>
     <li>Paralizada no significa corrupta. Esta página no evalúa el riesgo climático actual; para escenarios de El Niño, ver el <a href="https://unimauro.github.io/nino-2046/" target="_blank" rel="noopener">Observatorio El Niño 2046</a>.</li>
   </ul>

@@ -119,3 +119,7 @@ tr.ficha-row .ficha{margin:0 10px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .skip:focus{position:fixed!important;top:8px;left:8px;width:auto;height:auto;clip:auto;margin:0;padding:10px 14px;background:var(--ink);color:var(--paper);z-index:100;border-radius:8px}
+
+.pill.nino{background:color-mix(in srgb,#1f7a9c 15%,transparent);color:#1f7a9c}
+[data-theme=dark] .pill.nino{color:#7cc6e0}
+.chip.nino[aria-pressed=true]{background:#1f7a9c;border-color:#1f7a9c;color:#fff}
